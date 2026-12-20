@@ -21,13 +21,13 @@
     "minSamplesForSignificance": 200,
     "alpha": 0.05,
     "auditSchemaVersion": 2,
-    "algorithmVersion": 18,
-    "commitHash": "632035e14360d873823484dff9fca62273e2d103",
+    "algorithmVersion": 19,
+    "commitHash": "63a55e5a794eefc826165b7579a2fa51e713121d",
     "payoutPercent": 80,
     "breakevenRate": 0.5555555555555556,
     "dedupeScope": "pool",
     "indicators": "live",
-    "generatedAt": "2026-10-04T23:23:05.067Z"
+    "generatedAt": "2026-12-20T07:29:34.089Z"
   },
   "poolMeta": {
     "symbols": [
@@ -333,722 +333,20 @@
   },
   "results": [
     {
-      "patternName": "bullish-engulfing",
-      "setupType": null,
-      "totalOccurrences": 45,
-      "trainValCount": 32,
-      "testCount": 12,
-      "bestExpiryBars": 2,
-      "testAccuracy": 0.5833333333333334,
-      "testWinCount": 7,
-      "testDecidedCount": 12,
-      "baselineMean": null,
-      "baselineStd": null,
-      "pValue": null,
-      "significant": null,
-      "wilsonLowerBound": 0.3195073356553728,
-      "passesWilsonGate": false,
-      "status": "insufficient-data",
-      "independentCount": null,
-      "independentTestDecided": null,
-      "testAccuracyDeduped": null,
-      "pValueDeduped": null,
-      "independentTestWins": null,
-      "wilsonLowerBoundDeduped": null,
-      "passesWilsonGateDeduped": null,
-      "driftBaseline": null,
-      "requiredWinRate": null,
-      "passesBreakevenGate": null,
-      "significantDeduped": null,
-      "verdict": null,
-      "verdictNote": null,
-      "perSymbol": [
-        {
-          "symbolId": "BTCUSDT",
-          "totalOccurrences": 16,
-          "testCount": 15,
-          "testDecided": 15,
-          "testAccuracy": 0.5333333333333333
-        },
-        {
-          "symbolId": "BNBUSDT",
-          "totalOccurrences": 13,
-          "testCount": 13,
-          "testDecided": 11,
-          "testAccuracy": 0.6363636363636364
-        },
-        {
-          "symbolId": "ETHUSDT",
-          "totalOccurrences": 9,
-          "testCount": 8,
-          "testDecided": 7,
-          "testAccuracy": 0.7142857142857143
-        },
-        {
-          "symbolId": "SOLUSDT",
-          "totalOccurrences": 7,
-          "testCount": 6,
-          "testDecided": 4,
-          "testAccuracy": 0.5
-        }
-      ],
-      "perExpiry": [
-        {
-          "expiryBars": 1,
-          "trainValAccuracy": 0.5,
-          "testAccuracy": 0.4411764705882353,
-          "testDecided": 34
-        },
-        {
-          "expiryBars": 2,
-          "trainValAccuracy": 1,
-          "testAccuracy": 0.5945945945945946,
-          "testDecided": 37
-        },
-        {
-          "expiryBars": 3,
-          "trainValAccuracy": 1,
-          "testAccuracy": 0.5454545454545454,
-          "testDecided": 33
-        },
-        {
-          "expiryBars": 5,
-          "trainValAccuracy": 1,
-          "testAccuracy": 0.5135135135135135,
-          "testDecided": 37
-        }
-      ],
-      "perFold": [
-        {
-          "fold": 1,
-          "trainCount": 3,
-          "bestExpiryBars": null,
-          "testDecided": 0,
-          "testWins": 0
-        },
-        {
-          "fold": 2,
-          "trainCount": 17,
-          "bestExpiryBars": null,
-          "testDecided": 0,
-          "testWins": 0
-        },
-        {
-          "fold": 3,
-          "trainCount": 21,
-          "bestExpiryBars": null,
-          "testDecided": 0,
-          "testWins": 0
-        },
-        {
-          "fold": 4,
-          "trainCount": 32,
-          "bestExpiryBars": 2,
-          "testDecided": 12,
-          "testWins": 7
-        }
-      ]
-    },
-    {
-      "patternName": "liquidity-sweep",
-      "setupType": "reversal-at-key-level",
-      "totalOccurrences": 266,
-      "trainValCount": 556,
-      "testCount": 149,
-      "bestExpiryBars": 1,
-      "testAccuracy": 0.5637583892617449,
-      "testWinCount": 84,
-      "testDecidedCount": 149,
-      "baselineMean": null,
-      "baselineStd": null,
-      "pValue": null,
-      "significant": null,
-      "wilsonLowerBound": 0.4835172963417453,
-      "passesWilsonGate": false,
-      "status": "insufficient-data",
-      "independentCount": null,
-      "independentTestDecided": null,
-      "testAccuracyDeduped": null,
-      "pValueDeduped": null,
-      "independentTestWins": null,
-      "wilsonLowerBoundDeduped": null,
-      "passesWilsonGateDeduped": null,
-      "driftBaseline": null,
-      "requiredWinRate": null,
-      "passesBreakevenGate": null,
-      "significantDeduped": null,
-      "verdict": null,
-      "verdictNote": null,
-      "perSymbol": [
-        {
-          "symbolId": "ETHUSDT",
-          "totalOccurrences": 78,
-          "testCount": 52,
-          "testDecided": 40,
-          "testAccuracy": 0.5
-        },
-        {
-          "symbolId": "BTCUSDT",
-          "totalOccurrences": 69,
-          "testCount": 51,
-          "testDecided": 51,
-          "testAccuracy": 0.6862745098039216
-        },
-        {
-          "symbolId": "BNBUSDT",
-          "totalOccurrences": 60,
-          "testCount": 49,
-          "testDecided": 37,
-          "testAccuracy": 0.5405405405405406
-        },
-        {
-          "symbolId": "SOLUSDT",
-          "totalOccurrences": 59,
-          "testCount": 45,
-          "testDecided": 21,
-          "testAccuracy": 0.42857142857142855
-        }
-      ],
-      "perExpiry": [
-        {
-          "expiryBars": 1,
-          "trainValAccuracy": 0.5357142857142857,
-          "testAccuracy": 0.5637583892617449,
-          "testDecided": 149
-        },
-        {
-          "expiryBars": 2,
-          "trainValAccuracy": 0.4576271186440678,
-          "testAccuracy": 0.5548780487804879,
-          "testDecided": 164
-        },
-        {
-          "expiryBars": 3,
-          "trainValAccuracy": 0.4166666666666667,
-          "testAccuracy": 0.5370370370370371,
-          "testDecided": 162
-        }
-      ],
-      "perFold": [
-        {
-          "fold": 1,
-          "trainCount": 69,
-          "bestExpiryBars": 1,
-          "testDecided": 41,
-          "testWins": 24
-        },
-        {
-          "fold": 2,
-          "trainCount": 118,
-          "bestExpiryBars": 1,
-          "testDecided": 33,
-          "testWins": 17
-        },
-        {
-          "fold": 3,
-          "trainCount": 161,
-          "bestExpiryBars": 1,
-          "testDecided": 32,
-          "testWins": 20
-        },
-        {
-          "fold": 4,
-          "trainCount": 208,
-          "bestExpiryBars": 1,
-          "testDecided": 43,
-          "testWins": 23
-        }
-      ]
-    },
-    {
-      "patternName": "harmonic-pattern",
-      "setupType": null,
-      "totalOccurrences": 12366,
-      "trainValCount": 25334,
-      "testCount": 9109,
-      "bestExpiryBars": 30,
-      "testAccuracy": 0.5569217257657262,
-      "testWinCount": 5073,
-      "testDecidedCount": 9109,
-      "baselineMean": 0.5,
-      "baselineStd": null,
-      "pValue": 1.664276619998545e-27,
-      "significant": true,
-      "wilsonLowerBound": 0.54669849321069,
-      "passesWilsonGate": true,
-      "status": "ok",
-      "independentCount": 1012,
-      "independentTestDecided": 750,
-      "testAccuracyDeduped": 0.5333333333333333,
-      "pValueDeduped": 0.07350777405843507,
-      "independentTestWins": 400,
-      "wilsonLowerBoundDeduped": 0.49754922277825814,
-      "passesWilsonGateDeduped": false,
-      "driftBaseline": 0.501792,
-      "requiredWinRate": 0.5555555555555556,
-      "passesBreakevenGate": false,
-      "significantDeduped": false,
-      "verdict": "no-evidence",
-      "verdictNote": "not distinguishable from baseline (deduplicated)",
-      "perSymbol": [
-        {
-          "symbolId": "BTCUSDT",
-          "totalOccurrences": 3449,
-          "testCount": 2774,
-          "testDecided": 2769,
-          "testAccuracy": 0.5695196821957386
-        },
-        {
-          "symbolId": "BNBUSDT",
-          "totalOccurrences": 3177,
-          "testCount": 2536,
-          "testDecided": 2310,
-          "testAccuracy": 0.5298701298701298
-        },
-        {
-          "symbolId": "SOLUSDT",
-          "totalOccurrences": 2892,
-          "testCount": 2284,
-          "testDecided": 1829,
-          "testAccuracy": 0.5822854018589393
-        },
-        {
-          "symbolId": "ETHUSDT",
-          "totalOccurrences": 2848,
-          "testCount": 2308,
-          "testDecided": 2201,
-          "testAccuracy": 0.5483870967741935
-        }
-      ],
-      "perExpiry": [
-        {
-          "expiryBars": 10,
-          "trainValAccuracy": 0.5246575342465754,
-          "testAccuracy": 0.5217391304347826,
-          "testDecided": 8556
-        },
-        {
-          "expiryBars": 20,
-          "trainValAccuracy": 0.5489601386481803,
-          "testAccuracy": 0.5498320268756999,
-          "testDecided": 8930
-        },
-        {
-          "expiryBars": 30,
-          "trainValAccuracy": 0.560156931124673,
-          "testAccuracy": 0.5569217257657262,
-          "testDecided": 9109
-        }
-      ],
-      "perFold": [
-        {
-          "fold": 1,
-          "trainCount": 2464,
-          "bestExpiryBars": 30,
-          "testDecided": 2402,
-          "testWins": 1342
-        },
-        {
-          "fold": 2,
-          "trainCount": 5085,
-          "bestExpiryBars": 30,
-          "testDecided": 2392,
-          "testWins": 1457
-        },
-        {
-          "fold": 3,
-          "trainCount": 7578,
-          "bestExpiryBars": 30,
-          "testDecided": 2319,
-          "testWins": 1122
-        },
-        {
-          "fold": 4,
-          "trainCount": 10207,
-          "bestExpiryBars": 30,
-          "testDecided": 1996,
-          "testWins": 1152
-        }
-      ]
-    },
-    {
-      "patternName": "pin-bar",
-      "setupType": null,
-      "totalOccurrences": 264,
-      "trainValCount": 492,
-      "testCount": 189,
-      "bestExpiryBars": 5,
-      "testAccuracy": 0.5026455026455027,
-      "testWinCount": 95,
-      "testDecidedCount": 189,
-      "baselineMean": null,
-      "baselineStd": null,
-      "pValue": null,
-      "significant": null,
-      "wilsonLowerBound": 0.4320228605025087,
-      "passesWilsonGate": false,
-      "status": "insufficient-data",
-      "independentCount": null,
-      "independentTestDecided": null,
-      "testAccuracyDeduped": null,
-      "pValueDeduped": null,
-      "independentTestWins": null,
-      "wilsonLowerBoundDeduped": null,
-      "passesWilsonGateDeduped": null,
-      "driftBaseline": null,
-      "requiredWinRate": null,
-      "passesBreakevenGate": null,
-      "significantDeduped": null,
-      "verdict": null,
-      "verdictNote": null,
-      "perSymbol": [
-        {
-          "symbolId": "BNBUSDT",
-          "totalOccurrences": 81,
-          "testCount": 71,
-          "testDecided": 61,
-          "testAccuracy": 0.5409836065573771
-        },
-        {
-          "symbolId": "BTCUSDT",
-          "totalOccurrences": 66,
-          "testCount": 50,
-          "testDecided": 50,
-          "testAccuracy": 0.48
-        },
-        {
-          "symbolId": "ETHUSDT",
-          "totalOccurrences": 62,
-          "testCount": 56,
-          "testDecided": 52,
-          "testAccuracy": 0.46153846153846156
-        },
-        {
-          "symbolId": "SOLUSDT",
-          "totalOccurrences": 55,
-          "testCount": 45,
-          "testDecided": 29,
-          "testAccuracy": 0.5862068965517241
-        }
-      ],
-      "perExpiry": [
-        {
-          "expiryBars": 1,
-          "trainValAccuracy": 0.3888888888888889,
-          "testAccuracy": 0.4666666666666667,
-          "testDecided": 165
-        },
-        {
-          "expiryBars": 2,
-          "trainValAccuracy": 0.4864864864864865,
-          "testAccuracy": 0.4581005586592179,
-          "testDecided": 179
-        },
-        {
-          "expiryBars": 3,
-          "trainValAccuracy": 0.4634146341463415,
-          "testAccuracy": 0.4602272727272727,
-          "testDecided": 176
-        },
-        {
-          "expiryBars": 5,
-          "trainValAccuracy": 0.5135135135135135,
-          "testAccuracy": 0.5104166666666666,
-          "testDecided": 192
-        }
-      ],
-      "perFold": [
-        {
-          "fold": 1,
-          "trainCount": 42,
-          "bestExpiryBars": 5,
-          "testDecided": 49,
-          "testWins": 24
-        },
-        {
-          "fold": 2,
-          "trainCount": 100,
-          "bestExpiryBars": 2,
-          "testDecided": 41,
-          "testWins": 17
-        },
-        {
-          "fold": 3,
-          "trainCount": 148,
-          "bestExpiryBars": 5,
-          "testDecided": 47,
-          "testWins": 25
-        },
-        {
-          "fold": 4,
-          "trainCount": 202,
-          "bestExpiryBars": 5,
-          "testDecided": 52,
-          "testWins": 29
-        }
-      ]
-    },
-    {
-      "patternName": "fvg-htf-mss",
-      "setupType": null,
-      "totalOccurrences": 1571,
-      "trainValCount": 2984,
-      "testCount": 886,
-      "bestExpiryBars": 1,
-      "testAccuracy": 0.49435665914221216,
-      "testWinCount": 438,
-      "testDecidedCount": 886,
-      "baselineMean": 0.5,
-      "baselineStd": null,
-      "pValue": 0.7623966783477706,
-      "significant": false,
-      "wilsonLowerBound": 0.4615305077085081,
-      "passesWilsonGate": false,
-      "status": "ok",
-      "independentCount": 1255,
-      "independentTestDecided": 772,
-      "testAccuracyDeduped": 0.5025906735751295,
-      "pValueDeduped": 0.9140267701028372,
-      "independentTestWins": 388,
-      "wilsonLowerBoundDeduped": 0.4673947748737034,
-      "passesWilsonGateDeduped": false,
-      "driftBaseline": 0.5015940025235577,
-      "requiredWinRate": 0.5555555555555556,
-      "passesBreakevenGate": false,
-      "significantDeduped": false,
-      "verdict": "no-evidence",
-      "verdictNote": "not distinguishable from baseline (deduplicated)",
-      "perSymbol": [
-        {
-          "symbolId": "BTCUSDT",
-          "totalOccurrences": 457,
-          "testCount": 374,
-          "testDecided": 352,
-          "testAccuracy": 0.5028409090909091
-        },
-        {
-          "symbolId": "BNBUSDT",
-          "totalOccurrences": 433,
-          "testCount": 338,
-          "testDecided": 221,
-          "testAccuracy": 0.4796380090497738
-        },
-        {
-          "symbolId": "ETHUSDT",
-          "totalOccurrences": 349,
-          "testCount": 297,
-          "testDecided": 220,
-          "testAccuracy": 0.4818181818181818
-        },
-        {
-          "symbolId": "SOLUSDT",
-          "totalOccurrences": 332,
-          "testCount": 254,
-          "testDecided": 93,
-          "testAccuracy": 0.5268817204301075
-        }
-      ],
-      "perExpiry": [
-        {
-          "expiryBars": 1,
-          "trainValAccuracy": 0.48372093023255813,
-          "testAccuracy": 0.49435665914221216,
-          "testDecided": 886
-        },
-        {
-          "expiryBars": 2,
-          "trainValAccuracy": 0.46443514644351463,
-          "testAccuracy": 0.47565922920892495,
-          "testDecided": 986
-        },
-        {
-          "expiryBars": 3,
-          "trainValAccuracy": 0.44787644787644787,
-          "testAccuracy": 0.46890424481737414,
-          "testDecided": 1013
-        },
-        {
-          "expiryBars": 5,
-          "trainValAccuracy": 0.4548872180451128,
-          "testAccuracy": 0.4676524953789279,
-          "testDecided": 1082
-        },
-        {
-          "expiryBars": 10,
-          "trainValAccuracy": 0.44814814814814813,
-          "testAccuracy": 0.46126447016918964,
-          "testDecided": 1123
-        },
-        {
-          "expiryBars": 20,
-          "trainValAccuracy": 0.47586206896551725,
-          "testAccuracy": 0.4500846023688663,
-          "testDecided": 1182
-        }
-      ],
-      "perFold": [
-        {
-          "fold": 1,
-          "trainCount": 308,
-          "bestExpiryBars": 1,
-          "testDecided": 196,
-          "testWins": 101
-        },
-        {
-          "fold": 2,
-          "trainCount": 595,
-          "bestExpiryBars": 1,
-          "testDecided": 209,
-          "testWins": 104
-        },
-        {
-          "fold": 3,
-          "trainCount": 874,
-          "bestExpiryBars": 1,
-          "testDecided": 227,
-          "testWins": 111
-        },
-        {
-          "fold": 4,
-          "trainCount": 1207,
-          "bestExpiryBars": 1,
-          "testDecided": 254,
-          "testWins": 122
-        }
-      ]
-    },
-    {
-      "patternName": "inside-bar",
-      "setupType": null,
-      "totalOccurrences": 110558,
-      "trainValCount": 211972,
-      "testCount": 54394,
-      "bestExpiryBars": 1,
-      "testAccuracy": 0.5010479096959224,
-      "testWinCount": 27254,
-      "testDecidedCount": 54394,
-      "baselineMean": 0.5,
-      "baselineStd": null,
-      "pValue": 0.6280242138504861,
-      "significant": false,
-      "wilsonLowerBound": 0.4968460462264522,
-      "passesWilsonGate": false,
-      "status": "ok",
-      "independentCount": 46393,
-      "independentTestDecided": 24270,
-      "testAccuracyDeduped": 0.5017717346518336,
-      "pValueDeduped": 0.5853334713722133,
-      "independentTestWins": 12178,
-      "wilsonLowerBoundDeduped": 0.4954814043268885,
-      "passesWilsonGateDeduped": false,
-      "driftBaseline": 0.5000119891435606,
-      "requiredWinRate": 0.5555555555555556,
-      "passesBreakevenGate": false,
-      "significantDeduped": false,
-      "verdict": "no-evidence",
-      "verdictNote": "not distinguishable from baseline (deduplicated)",
-      "perSymbol": [
-        {
-          "symbolId": "BTCUSDT",
-          "totalOccurrences": 30063,
-          "testCount": 25068,
-          "testDecided": 22161,
-          "testAccuracy": 0.513965976264609
-        },
-        {
-          "symbolId": "BNBUSDT",
-          "totalOccurrences": 28686,
-          "testCount": 23169,
-          "testDecided": 13569,
-          "testAccuracy": 0.5019529810597686
-        },
-        {
-          "symbolId": "SOLUSDT",
-          "totalOccurrences": 26600,
-          "testCount": 21761,
-          "testDecided": 5078,
-          "testAccuracy": 0.48759354076408035
-        },
-        {
-          "symbolId": "ETHUSDT",
-          "totalOccurrences": 25209,
-          "testCount": 20780,
-          "testDecided": 13586,
-          "testAccuracy": 0.4841012807301634
-        }
-      ],
-      "perExpiry": [
-        {
-          "expiryBars": 1,
-          "trainValAccuracy": 0.4912440300204685,
-          "testAccuracy": 0.5010479096959224,
-          "testDecided": 54394
-        },
-        {
-          "expiryBars": 2,
-          "trainValAccuracy": 0.47344451141919497,
-          "testAccuracy": 0.4908172925213001,
-          "testDecided": 63380
-        },
-        {
-          "expiryBars": 3,
-          "trainValAccuracy": 0.4753848110927363,
-          "testAccuracy": 0.4907427897027366,
-          "testDecided": 67785
-        },
-        {
-          "expiryBars": 5,
-          "trainValAccuracy": 0.4787317722514673,
-          "testAccuracy": 0.48918669003684945,
-          "testDecided": 72457
-        }
-      ],
-      "perFold": [
-        {
-          "fold": 1,
-          "trainCount": 19769,
-          "bestExpiryBars": 1,
-          "testDecided": 13913,
-          "testWins": 6811
-        },
-        {
-          "fold": 2,
-          "trainCount": 42582,
-          "bestExpiryBars": 1,
-          "testDecided": 13474,
-          "testWins": 6645
-        },
-        {
-          "fold": 3,
-          "trainCount": 62929,
-          "bestExpiryBars": 1,
-          "testDecided": 13323,
-          "testWins": 6711
-        },
-        {
-          "fold": 4,
-          "trainCount": 86692,
-          "bestExpiryBars": 1,
-          "testDecided": 13684,
-          "testWins": 7087
-        }
-      ]
-    },
-    {
       "patternName": "bearish-engulfing",
       "setupType": null,
       "totalOccurrences": 51,
       "trainValCount": 43,
-      "testCount": 6,
-      "bestExpiryBars": 2,
-      "testAccuracy": 0.5,
-      "testWinCount": 3,
-      "testDecidedCount": 6,
+      "testCount": 8,
+      "bestExpiryBars": 3,
+      "testAccuracy": 0.625,
+      "testWinCount": 5,
+      "testDecidedCount": 8,
       "baselineMean": null,
       "baselineStd": null,
       "pValue": null,
       "significant": null,
-      "wilsonLowerBound": 0.1876128068994087,
+      "wilsonLowerBound": 0.3057378545838018,
       "passesWilsonGate": false,
       "status": "insufficient-data",
       "independentCount": null,
@@ -1070,54 +368,54 @@
           "totalOccurrences": 16,
           "testCount": 14,
           "testDecided": 14,
-          "testAccuracy": 0.5
+          "testAccuracy": 0.35714285714285715
         },
         {
           "symbolId": "BNBUSDT",
           "totalOccurrences": 16,
           "testCount": 14,
           "testDecided": 14,
-          "testAccuracy": 0.5714285714285714
+          "testAccuracy": 0.7142857142857143
         },
         {
           "symbolId": "SOLUSDT",
           "totalOccurrences": 10,
           "testCount": 7,
-          "testDecided": 4,
+          "testDecided": 6,
           "testAccuracy": 0.5
         },
         {
           "symbolId": "ETHUSDT",
           "totalOccurrences": 9,
           "testCount": 9,
-          "testDecided": 8,
-          "testAccuracy": 0.375
+          "testDecided": 9,
+          "testAccuracy": 0.5555555555555556
         }
       ],
       "perExpiry": [
         {
           "expiryBars": 1,
-          "trainValAccuracy": 0.8,
-          "testAccuracy": 0.4857142857142857,
-          "testDecided": 35
+          "trainValAccuracy": 0.5714285714285714,
+          "testAccuracy": 0.4772727272727273,
+          "testDecided": 44
         },
         {
           "expiryBars": 2,
           "trainValAccuracy": 0.7142857142857143,
           "testAccuracy": 0.5,
-          "testDecided": 40
+          "testDecided": 44
         },
         {
           "expiryBars": 3,
           "trainValAccuracy": 0.7142857142857143,
-          "testAccuracy": 0.4864864864864865,
-          "testDecided": 37
+          "testAccuracy": 0.5348837209302325,
+          "testDecided": 43
         },
         {
           "expiryBars": 5,
           "trainValAccuracy": 0.5714285714285714,
-          "testAccuracy": 0.5588235294117647,
-          "testDecided": 34
+          "testAccuracy": 0.5348837209302325,
+          "testDecided": 43
         }
       ],
       "perFold": [
@@ -1145,9 +443,477 @@
         {
           "fold": 4,
           "trainCount": 43,
-          "bestExpiryBars": 2,
-          "testDecided": 6,
-          "testWins": 3
+          "bestExpiryBars": 3,
+          "testDecided": 8,
+          "testWins": 5
+        }
+      ]
+    },
+    {
+      "patternName": "liquidity-sweep",
+      "setupType": "reversal-at-key-level",
+      "totalOccurrences": 266,
+      "trainValCount": 556,
+      "testCount": 195,
+      "bestExpiryBars": 1,
+      "testAccuracy": 0.558974358974359,
+      "testWinCount": 109,
+      "testDecidedCount": 195,
+      "baselineMean": null,
+      "baselineStd": null,
+      "pValue": null,
+      "significant": null,
+      "wilsonLowerBound": 0.48881267027659064,
+      "passesWilsonGate": false,
+      "status": "insufficient-data",
+      "independentCount": null,
+      "independentTestDecided": null,
+      "testAccuracyDeduped": null,
+      "pValueDeduped": null,
+      "independentTestWins": null,
+      "wilsonLowerBoundDeduped": null,
+      "passesWilsonGateDeduped": null,
+      "driftBaseline": null,
+      "requiredWinRate": null,
+      "passesBreakevenGate": null,
+      "significantDeduped": null,
+      "verdict": null,
+      "verdictNote": null,
+      "perSymbol": [
+        {
+          "symbolId": "ETHUSDT",
+          "totalOccurrences": 78,
+          "testCount": 52,
+          "testDecided": 52,
+          "testAccuracy": 0.5384615384615384
+        },
+        {
+          "symbolId": "BTCUSDT",
+          "totalOccurrences": 69,
+          "testCount": 51,
+          "testDecided": 51,
+          "testAccuracy": 0.6862745098039216
+        },
+        {
+          "symbolId": "BNBUSDT",
+          "totalOccurrences": 60,
+          "testCount": 49,
+          "testDecided": 48,
+          "testAccuracy": 0.5416666666666666
+        },
+        {
+          "symbolId": "SOLUSDT",
+          "totalOccurrences": 59,
+          "testCount": 45,
+          "testDecided": 44,
+          "testAccuracy": 0.45454545454545453
+        }
+      ],
+      "perExpiry": [
+        {
+          "expiryBars": 1,
+          "trainValAccuracy": 0.5147058823529411,
+          "testAccuracy": 0.558974358974359,
+          "testDecided": 195
+        },
+        {
+          "expiryBars": 2,
+          "trainValAccuracy": 0.45588235294117646,
+          "testAccuracy": 0.5567010309278351,
+          "testDecided": 194
+        },
+        {
+          "expiryBars": 3,
+          "trainValAccuracy": 0.4057971014492754,
+          "testAccuracy": 0.5282051282051282,
+          "testDecided": 195
+        }
+      ],
+      "perFold": [
+        {
+          "fold": 1,
+          "trainCount": 69,
+          "bestExpiryBars": 1,
+          "testDecided": 48,
+          "testWins": 27
+        },
+        {
+          "fold": 2,
+          "trainCount": 118,
+          "bestExpiryBars": 1,
+          "testDecided": 43,
+          "testWins": 22
+        },
+        {
+          "fold": 3,
+          "trainCount": 161,
+          "bestExpiryBars": 1,
+          "testDecided": 46,
+          "testWins": 31
+        },
+        {
+          "fold": 4,
+          "trainCount": 208,
+          "bestExpiryBars": 1,
+          "testDecided": 58,
+          "testWins": 29
+        }
+      ]
+    },
+    {
+      "patternName": "harmonic-pattern",
+      "setupType": null,
+      "totalOccurrences": 12366,
+      "trainValCount": 25334,
+      "testCount": 9850,
+      "bestExpiryBars": 30,
+      "testAccuracy": 0.5526903553299493,
+      "testWinCount": 5444,
+      "testDecidedCount": 9850,
+      "baselineMean": 0.5,
+      "baselineStd": null,
+      "pValue": 1.3429668070699403e-25,
+      "significant": true,
+      "wilsonLowerBound": 0.5428523497844036,
+      "passesWilsonGate": true,
+      "status": "ok",
+      "independentCount": 1012,
+      "independentTestDecided": 824,
+      "testAccuracyDeduped": 0.5315533980582524,
+      "pValueDeduped": 0.07555886502956213,
+      "independentTestWins": 438,
+      "wilsonLowerBoundDeduped": 0.49741393699756437,
+      "passesWilsonGateDeduped": false,
+      "driftBaseline": 0.5011929729474974,
+      "requiredWinRate": 0.5555555555555556,
+      "passesBreakevenGate": false,
+      "significantDeduped": false,
+      "verdict": "no-evidence",
+      "verdictNote": "not distinguishable from baseline (deduplicated)",
+      "perSymbol": [
+        {
+          "symbolId": "BTCUSDT",
+          "totalOccurrences": 3449,
+          "testCount": 2774,
+          "testDecided": 2774,
+          "testAccuracy": 0.5692141312184571
+        },
+        {
+          "symbolId": "BNBUSDT",
+          "totalOccurrences": 3177,
+          "testCount": 2536,
+          "testDecided": 2524,
+          "testAccuracy": 0.527337559429477
+        },
+        {
+          "symbolId": "SOLUSDT",
+          "totalOccurrences": 2892,
+          "testCount": 2284,
+          "testDecided": 2247,
+          "testAccuracy": 0.5692033822874945
+        },
+        {
+          "symbolId": "ETHUSDT",
+          "totalOccurrences": 2848,
+          "testCount": 2308,
+          "testDecided": 2305,
+          "testAccuracy": 0.544468546637744
+        }
+      ],
+      "perExpiry": [
+        {
+          "expiryBars": 10,
+          "trainValAccuracy": 0.5170291341813705,
+          "testAccuracy": 0.5202854230377166,
+          "testDecided": 9810
+        },
+        {
+          "expiryBars": 20,
+          "trainValAccuracy": 0.5504065040650407,
+          "testAccuracy": 0.5475826972010178,
+          "testDecided": 9825
+        },
+        {
+          "expiryBars": 30,
+          "trainValAccuracy": 0.5533387622149837,
+          "testAccuracy": 0.5526903553299493,
+          "testDecided": 9850
+        }
+      ],
+      "perFold": [
+        {
+          "fold": 1,
+          "trainCount": 2464,
+          "bestExpiryBars": 30,
+          "testDecided": 2600,
+          "testWins": 1451
+        },
+        {
+          "fold": 2,
+          "trainCount": 5085,
+          "bestExpiryBars": 30,
+          "testDecided": 2484,
+          "testWins": 1502
+        },
+        {
+          "fold": 3,
+          "trainCount": 7578,
+          "bestExpiryBars": 30,
+          "testDecided": 2612,
+          "testWins": 1263
+        },
+        {
+          "fold": 4,
+          "trainCount": 10207,
+          "bestExpiryBars": 30,
+          "testDecided": 2154,
+          "testWins": 1228
+        }
+      ]
+    },
+    {
+      "patternName": "fvg-htf-mss",
+      "setupType": null,
+      "totalOccurrences": 1571,
+      "trainValCount": 2984,
+      "testCount": 1218,
+      "bestExpiryBars": 1,
+      "testAccuracy": 0.4917898193760263,
+      "testWinCount": 599,
+      "testDecidedCount": 1218,
+      "baselineMean": 0.5,
+      "baselineStd": null,
+      "pValue": 0.58617409615714,
+      "significant": false,
+      "wilsonLowerBound": 0.4637832351487428,
+      "passesWilsonGate": false,
+      "status": "ok",
+      "independentCount": 1255,
+      "independentTestDecided": 975,
+      "testAccuracyDeduped": 0.5097435897435898,
+      "pValueDeduped": 0.5643256647139142,
+      "independentTestWins": 497,
+      "wilsonLowerBoundDeduped": 0.478387804466294,
+      "passesWilsonGateDeduped": false,
+      "driftBaseline": 0.5011871137409599,
+      "requiredWinRate": 0.5555555555555556,
+      "passesBreakevenGate": false,
+      "significantDeduped": false,
+      "verdict": "no-evidence",
+      "verdictNote": "not distinguishable from baseline (deduplicated)",
+      "perSymbol": [
+        {
+          "symbolId": "BTCUSDT",
+          "totalOccurrences": 457,
+          "testCount": 374,
+          "testDecided": 368,
+          "testAccuracy": 0.5027173913043478
+        },
+        {
+          "symbolId": "BNBUSDT",
+          "totalOccurrences": 433,
+          "testCount": 338,
+          "testDecided": 326,
+          "testAccuracy": 0.48466257668711654
+        },
+        {
+          "symbolId": "ETHUSDT",
+          "totalOccurrences": 349,
+          "testCount": 297,
+          "testDecided": 293,
+          "testAccuracy": 0.4948805460750853
+        },
+        {
+          "symbolId": "SOLUSDT",
+          "totalOccurrences": 332,
+          "testCount": 254,
+          "testDecided": 231,
+          "testAccuracy": 0.4805194805194805
+        }
+      ],
+      "perExpiry": [
+        {
+          "expiryBars": 1,
+          "trainValAccuracy": 0.5133333333333333,
+          "testAccuracy": 0.4917898193760263,
+          "testDecided": 1218
+        },
+        {
+          "expiryBars": 2,
+          "trainValAccuracy": 0.4682274247491639,
+          "testAccuracy": 0.46774193548387094,
+          "testDecided": 1240
+        },
+        {
+          "expiryBars": 3,
+          "trainValAccuracy": 0.4485049833887043,
+          "testAccuracy": 0.47592295345104335,
+          "testDecided": 1246
+        },
+        {
+          "expiryBars": 5,
+          "trainValAccuracy": 0.4592833876221498,
+          "testAccuracy": 0.4696,
+          "testDecided": 1250
+        },
+        {
+          "expiryBars": 10,
+          "trainValAccuracy": 0.46078431372549017,
+          "testAccuracy": 0.46172248803827753,
+          "testDecided": 1254
+        },
+        {
+          "expiryBars": 20,
+          "trainValAccuracy": 0.4869281045751634,
+          "testAccuracy": 0.4578696343402226,
+          "testDecided": 1258
+        }
+      ],
+      "perFold": [
+        {
+          "fold": 1,
+          "trainCount": 308,
+          "bestExpiryBars": 1,
+          "testDecided": 280,
+          "testWins": 135
+        },
+        {
+          "fold": 2,
+          "trainCount": 595,
+          "bestExpiryBars": 1,
+          "testDecided": 273,
+          "testWins": 133
+        },
+        {
+          "fold": 3,
+          "trainCount": 874,
+          "bestExpiryBars": 1,
+          "testDecided": 318,
+          "testWins": 158
+        },
+        {
+          "fold": 4,
+          "trainCount": 1207,
+          "bestExpiryBars": 1,
+          "testDecided": 347,
+          "testWins": 173
+        }
+      ]
+    },
+    {
+      "patternName": "inside-bar",
+      "setupType": null,
+      "totalOccurrences": 110558,
+      "trainValCount": 211972,
+      "testCount": 85139,
+      "bestExpiryBars": 1,
+      "testAccuracy": 0.5022727539670422,
+      "testWinCount": 42763,
+      "testDecidedCount": 85139,
+      "baselineMean": 0.5,
+      "baselineStd": null,
+      "pValue": 0.18587234881828243,
+      "significant": false,
+      "wilsonLowerBound": 0.49891413466848133,
+      "passesWilsonGate": false,
+      "status": "ok",
+      "independentCount": 46393,
+      "independentTestDecided": 35729,
+      "testAccuracyDeduped": 0.5030367488594699,
+      "pValueDeduped": 0.25315070859845096,
+      "independentTestWins": 17973,
+      "wilsonLowerBoundDeduped": 0.4978521920425597,
+      "passesWilsonGateDeduped": false,
+      "driftBaseline": 0.5000213734326635,
+      "requiredWinRate": 0.5555555555555556,
+      "passesBreakevenGate": false,
+      "significantDeduped": false,
+      "verdict": "no-evidence",
+      "verdictNote": "not distinguishable from baseline (deduplicated)",
+      "perSymbol": [
+        {
+          "symbolId": "BTCUSDT",
+          "totalOccurrences": 30063,
+          "testCount": 25068,
+          "testDecided": 23863,
+          "testAccuracy": 0.5121736579642123
+        },
+        {
+          "symbolId": "BNBUSDT",
+          "totalOccurrences": 28686,
+          "testCount": 23169,
+          "testDecided": 21994,
+          "testAccuracy": 0.5064563062653451
+        },
+        {
+          "symbolId": "SOLUSDT",
+          "totalOccurrences": 26600,
+          "testCount": 21761,
+          "testDecided": 19089,
+          "testAccuracy": 0.49504950495049505
+        },
+        {
+          "symbolId": "ETHUSDT",
+          "totalOccurrences": 25209,
+          "testCount": 20780,
+          "testDecided": 20193,
+          "testAccuracy": 0.4928440548704997
+        }
+      ],
+      "perExpiry": [
+        {
+          "expiryBars": 1,
+          "trainValAccuracy": 0.4865234786270794,
+          "testAccuracy": 0.5022727539670422,
+          "testDecided": 85139
+        },
+        {
+          "expiryBars": 2,
+          "trainValAccuracy": 0.4735970180161524,
+          "testAccuracy": 0.4922618979733814,
+          "testDecided": 87683
+        },
+        {
+          "expiryBars": 3,
+          "trainValAccuracy": 0.47434974812377917,
+          "testAccuracy": 0.49227639979659865,
+          "testDecided": 88495
+        },
+        {
+          "expiryBars": 5,
+          "trainValAccuracy": 0.4791474536325443,
+          "testAccuracy": 0.49105612742078203,
+          "testDecided": 89279
+        }
+      ],
+      "perFold": [
+        {
+          "fold": 1,
+          "trainCount": 19769,
+          "bestExpiryBars": 1,
+          "testDecided": 21497,
+          "testWins": 10621
+        },
+        {
+          "fold": 2,
+          "trainCount": 42582,
+          "bestExpiryBars": 1,
+          "testDecided": 19514,
+          "testWins": 9619
+        },
+        {
+          "fold": 3,
+          "trainCount": 62929,
+          "bestExpiryBars": 1,
+          "testDecided": 22192,
+          "testWins": 11145
+        },
+        {
+          "fold": 4,
+          "trainCount": 86692,
+          "bestExpiryBars": 1,
+          "testDecided": 21936,
+          "testWins": 11378
         }
       ]
     },
@@ -1156,26 +922,26 @@
       "setupType": null,
       "totalOccurrences": 38680,
       "trainValCount": 76132,
-      "testCount": 18808,
+      "testCount": 29227,
       "bestExpiryBars": 1,
-      "testAccuracy": 0.4929817099106763,
-      "testWinCount": 9272,
-      "testDecidedCount": 18808,
+      "testAccuracy": 0.4979642111745988,
+      "testWinCount": 14554,
+      "testDecidedCount": 29227,
       "baselineMean": 0.5,
       "baselineStd": null,
-      "pValue": 0.05514406197456183,
+      "pValue": 0.4900541493984213,
       "significant": false,
-      "wilsonLowerBound": 0.48583871223011754,
+      "wilsonLowerBound": 0.49223253633673036,
       "passesWilsonGate": false,
       "status": "ok",
       "independentCount": 6635,
-      "independentTestDecided": 3295,
-      "testAccuracyDeduped": 0.49893778452200305,
-      "pValueDeduped": 0.9167541629346083,
-      "independentTestWins": 1644,
-      "wilsonLowerBoundDeduped": 0.4818764546702603,
+      "independentTestDecided": 5051,
+      "testAccuracyDeduped": 0.502672738071669,
+      "pValueDeduped": 0.7144924741669891,
+      "independentTestWins": 2539,
+      "wilsonLowerBoundDeduped": 0.4888869976968428,
       "passesWilsonGateDeduped": false,
-      "driftBaseline": 0.49999774339655656,
+      "driftBaseline": 0.5000118568859365,
       "requiredWinRate": 0.5555555555555556,
       "passesBreakevenGate": false,
       "significantDeduped": false,
@@ -1186,73 +952,73 @@
           "symbolId": "SOLUSDT",
           "totalOccurrences": 10528,
           "testCount": 8430,
-          "testDecided": 2069,
-          "testAccuracy": 0.49250845819236344
+          "testDecided": 7427,
+          "testAccuracy": 0.5051837888784166
         },
         {
           "symbolId": "ETHUSDT",
           "totalOccurrences": 9818,
           "testCount": 7773,
-          "testDecided": 5456,
-          "testAccuracy": 0.4902859237536657
+          "testDecided": 7636,
+          "testAccuracy": 0.49698795180722893
         },
         {
           "symbolId": "BNBUSDT",
           "totalOccurrences": 9238,
           "testCount": 7435,
-          "testDecided": 4546,
-          "testAccuracy": 0.4947206335239771
+          "testDecided": 7126,
+          "testAccuracy": 0.4959303957339321
         },
         {
           "symbolId": "BTCUSDT",
           "totalOccurrences": 9096,
           "testCount": 7247,
-          "testDecided": 6737,
-          "testAccuracy": 0.4941368561674336
+          "testDecided": 7038,
+          "testAccuracy": 0.4934640522875817
         }
       ],
       "perExpiry": [
         {
           "expiryBars": 1,
-          "trainValAccuracy": 0.511380880121396,
-          "testAccuracy": 0.4929817099106763,
-          "testDecided": 18808
+          "trainValAccuracy": 0.5078813785733369,
+          "testAccuracy": 0.4979642111745988,
+          "testDecided": 29227
         },
         {
           "expiryBars": 2,
-          "trainValAccuracy": 0.49779810298102983,
-          "testAccuracy": 0.4928381232210082,
-          "testDecided": 21782
+          "trainValAccuracy": 0.4983615152706777,
+          "testAccuracy": 0.4944206868902846,
+          "testDecided": 29932
         },
         {
           "expiryBars": 3,
-          "trainValAccuracy": 0.4928710304601426,
-          "testAccuracy": 0.49198162274618584,
-          "testDecided": 23072
+          "trainValAccuracy": 0.49281984334203655,
+          "testAccuracy": 0.4962690279574172,
+          "testDecided": 30153
         },
         {
           "expiryBars": 5,
-          "trainValAccuracy": 0.4943454686289698,
-          "testAccuracy": 0.48658180638884385,
-          "testDecided": 24668
+          "trainValAccuracy": 0.4953161592505855,
+          "testAccuracy": 0.4868399380702968,
+          "testDecided": 30357
         },
         {
           "expiryBars": 10,
-          "trainValAccuracy": 0.49537170957477583,
-          "testAccuracy": 0.47618139517144054,
-          "testDecided": 26219
+          "trainValAccuracy": 0.49676501035196685,
+          "testAccuracy": 0.4772436842622629,
+          "testDecided": 30519
         },
         {
           "expiryBars": 20,
-          "trainValAccuracy": 0.5017455662616953,
-          "testAccuracy": 0.477429171799145,
-          "testDecided": 27602
+          "trainValAccuracy": 0.5010325245224574,
+          "testAccuracy": 0.47540234387751773,
+          "testDecided": 30633
         },
         {
           "expiryBars": 30,
-          "trainValAccuracy": 0.49890650628758887,
-          "testAccuracy": 0.47561235356762516,
-          "testDecided": 28170
+          "trainValAccuracy": 0.4977451359360907,
+          "testAccuracy": 0.47790784882773013,
+          "testDecided": 30667
         }
       ],
       "perFold": [
@@ -1260,29 +1026,146 @@
           "fold": 1,
           "trainCount": 7787,
           "bestExpiryBars": 1,
-          "testDecided": 4361,
-          "testWins": 2159
+          "testDecided": 6789,
+          "testWins": 3380
         },
         {
           "fold": 2,
           "trainCount": 14976,
           "bestExpiryBars": 1,
-          "testDecided": 5097,
-          "testWins": 2535
+          "testDecided": 7448,
+          "testWins": 3755
         },
         {
           "fold": 3,
           "trainCount": 22713,
           "bestExpiryBars": 1,
-          "testDecided": 4395,
-          "testWins": 2149
+          "testDecided": 7453,
+          "testWins": 3723
         },
         {
           "fold": 4,
           "trainCount": 30656,
           "bestExpiryBars": 1,
-          "testDecided": 4955,
-          "testWins": 2429
+          "testDecided": 7537,
+          "testWins": 3696
+        }
+      ]
+    },
+    {
+      "patternName": "bearish-harami",
+      "setupType": null,
+      "totalOccurrences": 41,
+      "trainValCount": 33,
+      "testCount": 8,
+      "bestExpiryBars": 2,
+      "testAccuracy": 0.5,
+      "testWinCount": 4,
+      "testDecidedCount": 8,
+      "baselineMean": null,
+      "baselineStd": null,
+      "pValue": null,
+      "significant": null,
+      "wilsonLowerBound": 0.2152125268244419,
+      "passesWilsonGate": false,
+      "status": "insufficient-data",
+      "independentCount": null,
+      "independentTestDecided": null,
+      "testAccuracyDeduped": null,
+      "pValueDeduped": null,
+      "independentTestWins": null,
+      "wilsonLowerBoundDeduped": null,
+      "passesWilsonGateDeduped": null,
+      "driftBaseline": null,
+      "requiredWinRate": null,
+      "passesBreakevenGate": null,
+      "significantDeduped": null,
+      "verdict": null,
+      "verdictNote": null,
+      "perSymbol": [
+        {
+          "symbolId": "ETHUSDT",
+          "totalOccurrences": 15,
+          "testCount": 13,
+          "testDecided": 13,
+          "testAccuracy": 0.5384615384615384
+        },
+        {
+          "symbolId": "BTCUSDT",
+          "totalOccurrences": 10,
+          "testCount": 8,
+          "testDecided": 8,
+          "testAccuracy": 0.375
+        },
+        {
+          "symbolId": "BNBUSDT",
+          "totalOccurrences": 9,
+          "testCount": 7,
+          "testDecided": 7,
+          "testAccuracy": 0.2857142857142857
+        },
+        {
+          "symbolId": "SOLUSDT",
+          "totalOccurrences": 7,
+          "testCount": 5,
+          "testDecided": 5,
+          "testAccuracy": 0.8
+        }
+      ],
+      "perExpiry": [
+        {
+          "expiryBars": 2,
+          "trainValAccuracy": 0.625,
+          "testAccuracy": 0.48484848484848486,
+          "testDecided": 33
+        },
+        {
+          "expiryBars": 3,
+          "trainValAccuracy": 0.625,
+          "testAccuracy": 0.45454545454545453,
+          "testDecided": 33
+        },
+        {
+          "expiryBars": 5,
+          "trainValAccuracy": 0.5,
+          "testAccuracy": 0.46875,
+          "testDecided": 32
+        },
+        {
+          "expiryBars": 10,
+          "trainValAccuracy": 0.625,
+          "testAccuracy": 0.42424242424242425,
+          "testDecided": 33
+        }
+      ],
+      "perFold": [
+        {
+          "fold": 1,
+          "trainCount": 8,
+          "bestExpiryBars": null,
+          "testDecided": 0,
+          "testWins": 0
+        },
+        {
+          "fold": 2,
+          "trainCount": 17,
+          "bestExpiryBars": null,
+          "testDecided": 0,
+          "testWins": 0
+        },
+        {
+          "fold": 3,
+          "trainCount": 25,
+          "bestExpiryBars": null,
+          "testDecided": 0,
+          "testWins": 0
+        },
+        {
+          "fold": 4,
+          "trainCount": 33,
+          "bestExpiryBars": 2,
+          "testDecided": 8,
+          "testWins": 4
         }
       ]
     },
@@ -1291,26 +1174,26 @@
       "setupType": null,
       "totalOccurrences": 2914,
       "trainValCount": 5607,
-      "testCount": 1993,
+      "testCount": 2432,
       "bestExpiryBars": 5,
-      "testAccuracy": 0.5052684395383843,
-      "testWinCount": 1007,
-      "testDecidedCount": 1993,
+      "testAccuracy": 0.4995888157894737,
+      "testWinCount": 1215,
+      "testDecidedCount": 2432,
       "baselineMean": 0.5,
       "baselineStd": null,
-      "pValue": 0.654165253815416,
+      "pValue": 0.9838224171578291,
       "significant": false,
-      "wilsonLowerBound": 0.48332872947407535,
+      "wilsonLowerBound": 0.4797330233754652,
       "passesWilsonGate": false,
       "status": "ok",
       "independentCount": 1188,
-      "independentTestDecided": 823,
-      "testAccuracyDeduped": 0.49696233292831105,
-      "pValueDeduped": 0.8891203497746129,
-      "independentTestWins": 409,
-      "wilsonLowerBoundDeduped": 0.4628958693033795,
+      "independentTestDecided": 981,
+      "testAccuracyDeduped": 0.4984709480122324,
+      "pValueDeduped": 0.9490899235149265,
+      "independentTestWins": 489,
+      "wilsonLowerBoundDeduped": 0.46724915046089804,
       "passesWilsonGateDeduped": false,
-      "driftBaseline": 0.4997231773628473,
+      "driftBaseline": 0.49989868666747717,
       "requiredWinRate": 0.5555555555555556,
       "passesBreakevenGate": false,
       "significantDeduped": false,
@@ -1321,55 +1204,55 @@
           "symbolId": "SOLUSDT",
           "totalOccurrences": 810,
           "testCount": 677,
-          "testDecided": 389,
-          "testAccuracy": 0.46272493573264784
+          "testDecided": 648,
+          "testAccuracy": 0.4567901234567901
         },
         {
           "symbolId": "BNBUSDT",
           "totalOccurrences": 773,
           "testCount": 647,
-          "testDecided": 552,
-          "testAccuracy": 0.5289855072463768
+          "testDecided": 644,
+          "testAccuracy": 0.5248447204968945
         },
         {
           "symbolId": "ETHUSDT",
           "totalOccurrences": 715,
           "testCount": 613,
-          "testDecided": 527,
-          "testAccuracy": 0.5275142314990512
+          "testDecided": 611,
+          "testAccuracy": 0.5286415711947627
         },
         {
           "symbolId": "BTCUSDT",
           "totalOccurrences": 616,
           "testCount": 531,
-          "testDecided": 525,
-          "testAccuracy": 0.4895238095238095
+          "testDecided": 529,
+          "testAccuracy": 0.4877126654064272
         }
       ],
       "perExpiry": [
         {
           "expiryBars": 5,
-          "trainValAccuracy": 0.4948186528497409,
-          "testAccuracy": 0.5052684395383843,
-          "testDecided": 1993
+          "trainValAccuracy": 0.5079006772009029,
+          "testAccuracy": 0.4995888157894737,
+          "testDecided": 2432
         },
         {
           "expiryBars": 10,
-          "trainValAccuracy": 0.46943765281173594,
-          "testAccuracy": 0.4666977177456917,
-          "testDecided": 2147
+          "trainValAccuracy": 0.48314606741573035,
+          "testAccuracy": 0.47217675941080195,
+          "testDecided": 2444
         },
         {
           "expiryBars": 20,
-          "trainValAccuracy": 0.47368421052631576,
-          "testAccuracy": 0.5048098946404032,
-          "testDecided": 2183
+          "trainValAccuracy": 0.4786516853932584,
+          "testAccuracy": 0.5079365079365079,
+          "testDecided": 2457
         },
         {
           "expiryBars": 30,
-          "trainValAccuracy": 0.45584725536992843,
-          "testAccuracy": 0.4910873440285205,
-          "testDecided": 2244
+          "trainValAccuracy": 0.449438202247191,
+          "testAccuracy": 0.49247049247049246,
+          "testDecided": 2457
         }
       ],
       "perFold": [
@@ -1377,749 +1260,29 @@
           "fold": 1,
           "trainCount": 446,
           "bestExpiryBars": 5,
-          "testDecided": 561,
-          "testWins": 277
+          "testDecided": 670,
+          "testWins": 325
         },
         {
           "fold": 2,
           "trainCount": 1129,
           "bestExpiryBars": 5,
-          "testDecided": 455,
-          "testWins": 238
+          "testDecided": 559,
+          "testWins": 288
         },
         {
           "fold": 3,
           "trainCount": 1692,
           "bestExpiryBars": 5,
-          "testDecided": 508,
-          "testWins": 261
+          "testDecided": 640,
+          "testWins": 322
         },
         {
           "fold": 4,
           "trainCount": 2340,
           "bestExpiryBars": 5,
-          "testDecided": 469,
-          "testWins": 231
-        }
-      ]
-    },
-    {
-      "patternName": "marubozu-bullish",
-      "setupType": null,
-      "totalOccurrences": 5689,
-      "trainValCount": 10051,
-      "testCount": 3748,
-      "bestExpiryBars": 1,
-      "testAccuracy": 0.4823906083244397,
-      "testWinCount": 1808,
-      "testDecidedCount": 3748,
-      "baselineMean": 0.5,
-      "baselineStd": null,
-      "pValue": 0.032357833420711406,
-      "significant": false,
-      "wilsonLowerBound": 0.4664191495773424,
-      "passesWilsonGate": false,
-      "status": "ok",
-      "independentCount": 4196,
-      "independentTestDecided": 2708,
-      "testAccuracyDeduped": 0.48929098966026585,
-      "pValueDeduped": 0.27336302409156954,
-      "independentTestWins": 1325,
-      "wilsonLowerBoundDeduped": 0.47049158463702623,
-      "passesWilsonGateDeduped": false,
-      "driftBaseline": 0.48929098966026585,
-      "requiredWinRate": 0.5555555555555556,
-      "passesBreakevenGate": false,
-      "significantDeduped": false,
-      "verdict": "no-evidence",
-      "verdictNote": "not distinguishable from baseline (deduplicated)",
-      "perSymbol": [
-        {
-          "symbolId": "BTCUSDT",
-          "totalOccurrences": 2028,
-          "testCount": 1808,
-          "testDecided": 1709,
-          "testAccuracy": 0.4874195435927443
-        },
-        {
-          "symbolId": "BNBUSDT",
-          "totalOccurrences": 1571,
-          "testCount": 1291,
-          "testDecided": 874,
-          "testAccuracy": 0.482837528604119
-        },
-        {
-          "symbolId": "ETHUSDT",
-          "totalOccurrences": 1310,
-          "testCount": 1133,
-          "testDecided": 848,
-          "testAccuracy": 0.49764150943396224
-        },
-        {
-          "symbolId": "SOLUSDT",
-          "totalOccurrences": 780,
-          "testCount": 655,
-          "testDecided": 217,
-          "testAccuracy": 0.4700460829493088
-        }
-      ],
-      "perExpiry": [
-        {
-          "expiryBars": 1,
-          "trainValAccuracy": 0.44390243902439025,
-          "testAccuracy": 0.4876644736842105,
-          "testDecided": 3648
-        },
-        {
-          "expiryBars": 2,
-          "trainValAccuracy": 0.44702467343976776,
-          "testAccuracy": 0.4796402697976518,
-          "testDecided": 4003
-        },
-        {
-          "expiryBars": 3,
-          "trainValAccuracy": 0.43723554301833567,
-          "testAccuracy": 0.4658129983087702,
-          "testDecided": 4139
-        }
-      ],
-      "perFold": [
-        {
-          "fold": 1,
-          "trainCount": 802,
-          "bestExpiryBars": 2,
-          "testDecided": 995,
-          "testWins": 456
-        },
-        {
-          "fold": 2,
-          "trainCount": 1991,
-          "bestExpiryBars": 1,
-          "testDecided": 772,
-          "testWins": 343
-        },
-        {
-          "fold": 3,
-          "trainCount": 2973,
-          "bestExpiryBars": 1,
-          "testDecided": 944,
-          "testWins": 453
-        },
-        {
-          "fold": 4,
-          "trainCount": 4285,
-          "bestExpiryBars": 1,
-          "testDecided": 1037,
-          "testWins": 556
-        }
-      ]
-    },
-    {
-      "patternName": "marubozu-bearish",
-      "setupType": null,
-      "totalOccurrences": 5637,
-      "trainValCount": 10244,
-      "testCount": 3716,
-      "bestExpiryBars": 1,
-      "testAccuracy": 0.47981700753498385,
-      "testWinCount": 1783,
-      "testDecidedCount": 3716,
-      "baselineMean": 0.5,
-      "baselineStd": null,
-      "pValue": 0.01450375881372176,
-      "significant": false,
-      "wilsonLowerBound": 0.4637828586550149,
-      "passesWilsonGate": false,
-      "status": "ok",
-      "independentCount": 4128,
-      "independentTestDecided": 2763,
-      "testAccuracyDeduped": 0.4846181686572566,
-      "pValueDeduped": 0.11001642912719355,
-      "independentTestWins": 1339,
-      "wilsonLowerBoundDeduped": 0.4660174274857407,
-      "passesWilsonGateDeduped": false,
-      "driftBaseline": 0.4846181686572566,
-      "requiredWinRate": 0.5555555555555556,
-      "passesBreakevenGate": false,
-      "significantDeduped": false,
-      "verdict": "no-evidence",
-      "verdictNote": "not distinguishable from baseline (deduplicated)",
-      "perSymbol": [
-        {
-          "symbolId": "BTCUSDT",
-          "totalOccurrences": 2144,
-          "testCount": 1898,
-          "testDecided": 1789,
-          "testAccuracy": 0.48630519843487985
-        },
-        {
-          "symbolId": "BNBUSDT",
-          "totalOccurrences": 1530,
-          "testCount": 1238,
-          "testDecided": 819,
-          "testAccuracy": 0.46764346764346765
-        },
-        {
-          "symbolId": "ETHUSDT",
-          "totalOccurrences": 1266,
-          "testCount": 1098,
-          "testDecided": 829,
-          "testAccuracy": 0.4764776839565742
-        },
-        {
-          "symbolId": "SOLUSDT",
-          "totalOccurrences": 697,
-          "testCount": 591,
-          "testDecided": 204,
-          "testAccuracy": 0.46078431372549017
-        }
-      ],
-      "perExpiry": [
-        {
-          "expiryBars": 1,
-          "trainValAccuracy": 0.49074074074074076,
-          "testAccuracy": 0.47843998901400714,
-          "testDecided": 3641
-        },
-        {
-          "expiryBars": 2,
-          "trainValAccuracy": 0.47435897435897434,
-          "testAccuracy": 0.48454913880445794,
-          "testDecided": 3948
-        },
-        {
-          "expiryBars": 3,
-          "trainValAccuracy": 0.47441217150760717,
-          "testAccuracy": 0.4795968534906588,
-          "testDecided": 4068
-        }
-      ],
-      "perFold": [
-        {
-          "fold": 1,
-          "trainCount": 812,
-          "bestExpiryBars": 1,
-          "testDecided": 911,
-          "testWins": 429
-        },
-        {
-          "fold": 2,
-          "trainCount": 1986,
-          "bestExpiryBars": 1,
-          "testDecided": 875,
-          "testWins": 404
-        },
-        {
-          "fold": 3,
-          "trainCount": 3090,
-          "bestExpiryBars": 1,
-          "testDecided": 883,
-          "testWins": 414
-        },
-        {
-          "fold": 4,
-          "trainCount": 4356,
-          "bestExpiryBars": 2,
-          "testDecided": 1047,
-          "testWins": 536
-        }
-      ]
-    },
-    {
-      "patternName": "fvg-inversion-retest",
-      "setupType": null,
-      "totalOccurrences": 25901,
-      "trainValCount": 50666,
-      "testCount": 14575,
-      "bestExpiryBars": 2,
-      "testAccuracy": 0.4848713550600343,
-      "testWinCount": 7067,
-      "testDecidedCount": 14575,
-      "baselineMean": 0.5,
-      "baselineStd": null,
-      "pValue": 0.00026755440619716855,
-      "significant": false,
-      "wilsonLowerBound": 0.4767626356921123,
-      "passesWilsonGate": false,
-      "status": "ok",
-      "independentCount": 10155,
-      "independentTestDecided": 6494,
-      "testAccuracyDeduped": 0.4827533107483831,
-      "pValueDeduped": 0.005649002392864141,
-      "independentTestWins": 3135,
-      "wilsonLowerBoundDeduped": 0.4706133148126234,
-      "passesWilsonGateDeduped": false,
-      "driftBaseline": 0.4999027791781264,
-      "requiredWinRate": 0.5555555555555556,
-      "passesBreakevenGate": false,
-      "significantDeduped": false,
-      "verdict": "rejected",
-      "verdictNote": "significant below baseline (deduplicated)",
-      "perSymbol": [
-        {
-          "symbolId": "BTCUSDT",
-          "totalOccurrences": 7272,
-          "testCount": 6023,
-          "testDecided": 5794,
-          "testAccuracy": 0.4825681739730756
-        },
-        {
-          "symbolId": "BNBUSDT",
-          "totalOccurrences": 6882,
-          "testCount": 5516,
-          "testDecided": 3983,
-          "testAccuracy": 0.48004017072558375
-        },
-        {
-          "symbolId": "ETHUSDT",
-          "totalOccurrences": 6397,
-          "testCount": 5251,
-          "testDecided": 4078,
-          "testAccuracy": 0.47719470328592445
-        },
-        {
-          "symbolId": "SOLUSDT",
-          "totalOccurrences": 5350,
-          "testCount": 4312,
-          "testDecided": 1711,
-          "testAccuracy": 0.4915254237288136
-        }
-      ],
-      "perExpiry": [
-        {
-          "expiryBars": 1,
-          "trainValAccuracy": 0.48274836406900656,
-          "testAccuracy": 0.488316226250273,
-          "testDecided": 13737
-        },
-        {
-          "expiryBars": 2,
-          "trainValAccuracy": 0.48937315039009954,
-          "testAccuracy": 0.4814981369651805,
-          "testDecided": 15566
-        },
-        {
-          "expiryBars": 3,
-          "trainValAccuracy": 0.4879053010808029,
-          "testAccuracy": 0.4786340394448503,
-          "testDecided": 16428
-        },
-        {
-          "expiryBars": 5,
-          "trainValAccuracy": 0.4853412170485341,
-          "testAccuracy": 0.47429357482661777,
-          "testDecided": 17447
-        },
-        {
-          "expiryBars": 10,
-          "trainValAccuracy": 0.4746116392302342,
-          "testAccuracy": 0.47611810681719496,
-          "testDecided": 18424
-        },
-        {
-          "expiryBars": 20,
-          "trainValAccuracy": 0.46951631046119235,
-          "testAccuracy": 0.47451963241436923,
-          "testDecided": 19152
-        }
-      ],
-      "perFold": [
-        {
-          "fold": 1,
-          "trainCount": 4796,
-          "bestExpiryBars": 2,
-          "testDecided": 3836,
-          "testWins": 1880
-        },
-        {
-          "fold": 2,
-          "trainCount": 10075,
-          "bestExpiryBars": 2,
-          "testDecided": 4046,
-          "testWins": 1904
-        },
-        {
-          "fold": 3,
-          "trainCount": 15222,
-          "bestExpiryBars": 1,
-          "testDecided": 3244,
-          "testWins": 1578
-        },
-        {
-          "fold": 4,
-          "trainCount": 20573,
-          "bestExpiryBars": 1,
-          "testDecided": 3449,
-          "testWins": 1705
-        }
-      ]
-    },
-    {
-      "patternName": "fvg-breaker-block",
-      "setupType": null,
-      "totalOccurrences": 5611,
-      "trainValCount": 11327,
-      "testCount": 4040,
-      "bestExpiryBars": 30,
-      "testAccuracy": 0.46633663366336636,
-      "testWinCount": 1884,
-      "testDecidedCount": 4040,
-      "baselineMean": 0.5,
-      "baselineStd": null,
-      "pValue": 0.00001997819118875333,
-      "significant": false,
-      "wilsonLowerBound": 0.45099261221290404,
-      "passesWilsonGate": false,
-      "status": "ok",
-      "independentCount": 3471,
-      "independentTestDecided": 2335,
-      "testAccuracyDeduped": 0.48265524625267664,
-      "pValueDeduped": 0.09778885801143397,
-      "independentTestWins": 1127,
-      "wilsonLowerBoundDeduped": 0.4624318884608189,
-      "passesWilsonGateDeduped": false,
-      "driftBaseline": 0.49997771551981074,
-      "requiredWinRate": 0.5555555555555556,
-      "passesBreakevenGate": false,
-      "significantDeduped": false,
-      "verdict": "no-evidence",
-      "verdictNote": "not distinguishable from baseline (deduplicated)",
-      "perSymbol": [
-        {
-          "symbolId": "BNBUSDT",
-          "totalOccurrences": 1543,
-          "testCount": 1226,
-          "testDecided": 1132,
-          "testAccuracy": 0.47703180212014135
-        },
-        {
-          "symbolId": "BTCUSDT",
-          "totalOccurrences": 1492,
-          "testCount": 1193,
-          "testDecided": 1187,
-          "testAccuracy": 0.42965459140690815
-        },
-        {
-          "symbolId": "ETHUSDT",
-          "totalOccurrences": 1373,
-          "testCount": 1095,
-          "testDecided": 1037,
-          "testAccuracy": 0.4445515911282546
-        },
-        {
-          "symbolId": "SOLUSDT",
-          "totalOccurrences": 1203,
-          "testCount": 962,
-          "testDecided": 790,
-          "testAccuracy": 0.4506329113924051
-        }
-      ],
-      "perExpiry": [
-        {
-          "expiryBars": 5,
-          "trainValAccuracy": 0.4502032520325203,
-          "testAccuracy": 0.4675118858954041,
-          "testDecided": 3786
-        },
-        {
-          "expiryBars": 10,
-          "trainValAccuracy": 0.4494163424124514,
-          "testAccuracy": 0.46999495713565304,
-          "testDecided": 3966
-        },
-        {
-          "expiryBars": 20,
-          "trainValAccuracy": 0.43209876543209874,
-          "testAccuracy": 0.4518808011724475,
-          "testDecided": 4094
-        },
-        {
-          "expiryBars": 30,
-          "trainValAccuracy": 0.46111111111111114,
-          "testAccuracy": 0.45031355523396044,
-          "testDecided": 4146
-        }
-      ],
-      "perFold": [
-        {
-          "fold": 1,
-          "trainCount": 1135,
-          "bestExpiryBars": 30,
-          "testDecided": 1045,
-          "testWins": 484
-        },
-        {
-          "fold": 2,
-          "trainCount": 2268,
-          "bestExpiryBars": 30,
-          "testDecided": 1056,
-          "testWins": 465
-        },
-        {
-          "fold": 3,
-          "trainCount": 3405,
-          "bestExpiryBars": 10,
-          "testDecided": 963,
-          "testWins": 457
-        },
-        {
-          "fold": 4,
-          "trainCount": 4519,
-          "bestExpiryBars": 10,
-          "testDecided": 976,
-          "testWins": 478
-        }
-      ]
-    },
-    {
-      "patternName": "fvg-return",
-      "setupType": null,
-      "totalOccurrences": 45959,
-      "trainValCount": 90993,
-      "testCount": 25681,
-      "bestExpiryBars": 1,
-      "testAccuracy": 0.4752540788910089,
-      "testWinCount": 12205,
-      "testDecidedCount": 25681,
-      "baselineMean": 0.5,
-      "baselineStd": null,
-      "pValue": 2.2529412521841796e-15,
-      "significant": false,
-      "wilsonLowerBound": 0.46915039689749755,
-      "passesWilsonGate": false,
-      "status": "ok",
-      "independentCount": 8093,
-      "independentTestDecided": 5183,
-      "testAccuracyDeduped": 0.4806096855103222,
-      "pValueDeduped": 0.005463641581668807,
-      "independentTestWins": 2491,
-      "wilsonLowerBoundDeduped": 0.46702689321732427,
-      "passesWilsonGateDeduped": false,
-      "driftBaseline": 0.49989362885811295,
-      "requiredWinRate": 0.5555555555555556,
-      "passesBreakevenGate": false,
-      "significantDeduped": false,
-      "verdict": "rejected",
-      "verdictNote": "significant below baseline (deduplicated)",
-      "perSymbol": [
-        {
-          "symbolId": "BTCUSDT",
-          "totalOccurrences": 13258,
-          "testCount": 10937,
-          "testDecided": 10138,
-          "testAccuracy": 0.4763266916551588
-        },
-        {
-          "symbolId": "BNBUSDT",
-          "totalOccurrences": 12311,
-          "testCount": 9891,
-          "testDecided": 6428,
-          "testAccuracy": 0.47977598008711886
-        },
-        {
-          "symbolId": "ETHUSDT",
-          "totalOccurrences": 11738,
-          "testCount": 9587,
-          "testDecided": 6844,
-          "testAccuracy": 0.4652250146113384
-        },
-        {
-          "symbolId": "SOLUSDT",
-          "totalOccurrences": 8652,
-          "testCount": 6947,
-          "testDecided": 2271,
-          "testAccuracy": 0.48789079700572435
-        }
-      ],
-      "perExpiry": [
-        {
-          "expiryBars": 1,
-          "trainValAccuracy": 0.47442820838627703,
-          "testAccuracy": 0.4752540788910089,
-          "testDecided": 25681
-        },
-        {
-          "expiryBars": 2,
-          "trainValAccuracy": 0.47142237013456806,
-          "testAccuracy": 0.47027630477253696,
-          "testDecided": 28664
-        },
-        {
-          "expiryBars": 3,
-          "trainValAccuracy": 0.4680321062828674,
-          "testAccuracy": 0.469342362978455,
-          "testDecided": 30123
-        },
-        {
-          "expiryBars": 5,
-          "trainValAccuracy": 0.4628387442983633,
-          "testAccuracy": 0.4630011091744573,
-          "testDecided": 31555
-        },
-        {
-          "expiryBars": 10,
-          "trainValAccuracy": 0.4541389882473173,
-          "testAccuracy": 0.45521376276701514,
-          "testDecided": 33191
-        },
-        {
-          "expiryBars": 20,
-          "trainValAccuracy": 0.4501927620942669,
-          "testAccuracy": 0.45025005815305885,
-          "testDecided": 34392
-        },
-        {
-          "expiryBars": 30,
-          "trainValAccuracy": 0.4613395715341049,
-          "testAccuracy": 0.4588184685976484,
-          "testDecided": 34870
-        }
-      ],
-      "perFold": [
-        {
-          "fold": 1,
-          "trainCount": 8595,
-          "bestExpiryBars": 1,
-          "testDecided": 6584,
-          "testWins": 3116
-        },
-        {
-          "fold": 2,
-          "trainCount": 18138,
-          "bestExpiryBars": 1,
-          "testDecided": 6656,
-          "testWins": 3092
-        },
-        {
-          "fold": 3,
-          "trainCount": 27330,
-          "bestExpiryBars": 1,
-          "testDecided": 6255,
-          "testWins": 2951
-        },
-        {
-          "fold": 4,
-          "trainCount": 36930,
-          "bestExpiryBars": 1,
-          "testDecided": 6186,
-          "testWins": 3046
-        }
-      ]
-    },
-    {
-      "patternName": "order-block-continuation",
-      "setupType": null,
-      "totalOccurrences": 12919,
-      "trainValCount": 25307,
-      "testCount": 9245,
-      "bestExpiryBars": 5,
-      "testAccuracy": 0.4803677663601947,
-      "testWinCount": 4441,
-      "testDecidedCount": 9245,
-      "baselineMean": 0.5,
-      "baselineStd": null,
-      "pValue": 0.00016630808978537203,
-      "significant": false,
-      "wilsonLowerBound": 0.4701935827823338,
-      "passesWilsonGate": false,
-      "status": "ok",
-      "independentCount": 4753,
-      "independentTestDecided": 3594,
-      "testAccuracyDeduped": 0.4796883695047301,
-      "pValueDeduped": 0.015565156166898169,
-      "independentTestWins": 1724,
-      "wilsonLowerBoundDeduped": 0.4633852976060124,
-      "passesWilsonGateDeduped": false,
-      "driftBaseline": 0.5000086708540699,
-      "requiredWinRate": 0.5555555555555556,
-      "passesBreakevenGate": false,
-      "significantDeduped": false,
-      "verdict": "rejected",
-      "verdictNote": "significant below baseline (deduplicated)",
-      "perSymbol": [
-        {
-          "symbolId": "BTCUSDT",
-          "totalOccurrences": 3592,
-          "testCount": 2945,
-          "testDecided": 2902,
-          "testAccuracy": 0.46795313576843556
-        },
-        {
-          "symbolId": "BNBUSDT",
-          "totalOccurrences": 3478,
-          "testCount": 2835,
-          "testDecided": 2348,
-          "testAccuracy": 0.48807495741056217
-        },
-        {
-          "symbolId": "ETHUSDT",
-          "totalOccurrences": 3229,
-          "testCount": 2636,
-          "testDecided": 2249,
-          "testAccuracy": 0.46020453534904404
-        },
-        {
-          "symbolId": "SOLUSDT",
-          "totalOccurrences": 2620,
-          "testCount": 2100,
-          "testDecided": 1205,
-          "testAccuracy": 0.4597510373443983
-        }
-      ],
-      "perExpiry": [
-        {
-          "expiryBars": 5,
-          "trainValAccuracy": 0.49344341913550266,
-          "testAccuracy": 0.47024356617647056,
-          "testDecided": 8704
-        },
-        {
-          "expiryBars": 10,
-          "trainValAccuracy": 0.48362956033676335,
-          "testAccuracy": 0.4748719066826556,
-          "testDecided": 9173
-        },
-        {
-          "expiryBars": 20,
-          "trainValAccuracy": 0.4711924966502903,
-          "testAccuracy": 0.48584560743758487,
-          "testDecided": 9573
-        },
-        {
-          "expiryBars": 30,
-          "trainValAccuracy": 0.48986784140969164,
-          "testAccuracy": 0.48515970011297116,
-          "testDecided": 9737
-        }
-      ],
-      "perFold": [
-        {
-          "fold": 1,
-          "trainCount": 2403,
-          "bestExpiryBars": 5,
-          "testDecided": 2109,
-          "testWins": 999
-        },
-        {
-          "fold": 2,
-          "trainCount": 4926,
-          "bestExpiryBars": 5,
-          "testDecided": 2328,
-          "testWins": 1068
-        },
-        {
-          "fold": 3,
-          "trainCount": 7662,
-          "bestExpiryBars": 30,
-          "testDecided": 2409,
-          "testWins": 1175
-        },
-        {
-          "fold": 4,
-          "trainCount": 10316,
-          "bestExpiryBars": 30,
-          "testDecided": 2399,
-          "testWins": 1199
+          "testDecided": 563,
+          "testWins": 280
         }
       ]
     },
@@ -2128,26 +1291,26 @@
       "setupType": null,
       "totalOccurrences": 2838,
       "trainValCount": 5723,
-      "testCount": 1510,
+      "testCount": 2167,
       "bestExpiryBars": 1,
-      "testAccuracy": 0.48410596026490066,
-      "testWinCount": 731,
-      "testDecidedCount": 1510,
+      "testAccuracy": 0.498846331333641,
+      "testWinCount": 1081,
+      "testDecidedCount": 2167,
       "baselineMean": 0.5,
       "baselineStd": null,
-      "pValue": 0.22645520955223541,
+      "pValue": 0.9315269177238791,
       "significant": false,
-      "wilsonLowerBound": 0.4589714443814802,
+      "wilsonLowerBound": 0.4778149064146441,
       "passesWilsonGate": false,
       "status": "ok",
       "independentCount": 2484,
-      "independentTestDecided": 1332,
-      "testAccuracyDeduped": 0.47822822822822825,
-      "pValueDeduped": 0.11830424177452241,
-      "independentTestWins": 637,
-      "wilsonLowerBoundDeduped": 0.45150300093753887,
+      "independentTestDecided": 1915,
+      "testAccuracyDeduped": 0.4950391644908616,
+      "pValueDeduped": 0.6808430634246655,
+      "independentTestWins": 948,
+      "wilsonLowerBoundDeduped": 0.4726781075635431,
       "passesWilsonGateDeduped": false,
-      "driftBaseline": 0.50020516011507,
+      "driftBaseline": 0.5007301160959581,
       "requiredWinRate": 0.5555555555555556,
       "passesBreakevenGate": false,
       "significantDeduped": false,
@@ -2158,55 +1321,55 @@
           "symbolId": "BNBUSDT",
           "totalOccurrences": 763,
           "testCount": 595,
-          "testDecided": 397,
-          "testAccuracy": 0.48866498740554154
+          "testDecided": 582,
+          "testAccuracy": 0.5034364261168385
         },
         {
           "symbolId": "BTCUSDT",
           "totalOccurrences": 744,
           "testCount": 593,
-          "testDecided": 550,
-          "testAccuracy": 0.4763636363636364
+          "testDecided": 577,
+          "testAccuracy": 0.4852686308492201
         },
         {
           "symbolId": "ETHUSDT",
           "totalOccurrences": 667,
           "testCount": 544,
-          "testDecided": 385,
-          "testAccuracy": 0.4909090909090909
+          "testDecided": 534,
+          "testAccuracy": 0.50187265917603
         },
         {
           "symbolId": "SOLUSDT",
           "totalOccurrences": 664,
           "testCount": 523,
-          "testDecided": 178,
-          "testAccuracy": 0.48314606741573035
+          "testDecided": 474,
+          "testAccuracy": 0.5063291139240507
         }
       ],
       "perExpiry": [
         {
           "expiryBars": 1,
-          "trainValAccuracy": 0.5069767441860465,
-          "testAccuracy": 0.48410596026490066,
-          "testDecided": 1510
+          "trainValAccuracy": 0.4965034965034965,
+          "testAccuracy": 0.498846331333641,
+          "testDecided": 2167
         },
         {
           "expiryBars": 2,
-          "trainValAccuracy": 0.4819532908704883,
-          "testAccuracy": 0.4838709677419355,
-          "testDecided": 1643
+          "trainValAccuracy": 0.47304347826086957,
+          "testAccuracy": 0.4823529411764706,
+          "testDecided": 2210
         },
         {
           "expiryBars": 3,
-          "trainValAccuracy": 0.4735772357723577,
-          "testAccuracy": 0.4646067415730337,
-          "testDecided": 1780
+          "trainValAccuracy": 0.4688581314878893,
+          "testAccuracy": 0.47106690777576854,
+          "testDecided": 2212
         },
         {
           "expiryBars": 5,
-          "trainValAccuracy": 0.48502994011976047,
-          "testAccuracy": 0.4635306553911205,
-          "testDecided": 1892
+          "trainValAccuracy": 0.49137931034482757,
+          "testAccuracy": 0.4756975697569757,
+          "testDecided": 2222
         }
       ],
       "perFold": [
@@ -2214,29 +1377,29 @@
           "fold": 1,
           "trainCount": 583,
           "bestExpiryBars": 1,
-          "testDecided": 388,
-          "testWins": 179
+          "testDecided": 554,
+          "testWins": 270
         },
         {
           "fold": 2,
           "trainCount": 1150,
           "bestExpiryBars": 1,
-          "testDecided": 416,
-          "testWins": 202
+          "testDecided": 552,
+          "testWins": 266
         },
         {
           "fold": 3,
           "trainCount": 1723,
           "bestExpiryBars": 1,
-          "testDecided": 323,
-          "testWins": 158
+          "testDecided": 513,
+          "testWins": 261
         },
         {
           "fold": 4,
           "trainCount": 2267,
           "bestExpiryBars": 1,
-          "testDecided": 383,
-          "testWins": 192
+          "testDecided": 548,
+          "testWins": 284
         }
       ]
     },
@@ -2245,26 +1408,26 @@
       "setupType": null,
       "totalOccurrences": 3838,
       "trainValCount": 7705,
-      "testCount": 2445,
+      "testCount": 2996,
       "bestExpiryBars": 3,
-      "testAccuracy": 0.4695296523517382,
-      "testWinCount": 1148,
-      "testDecidedCount": 2445,
+      "testAccuracy": 0.47763684913217624,
+      "testWinCount": 1431,
+      "testDecidedCount": 2996,
       "baselineMean": 0.5,
       "baselineStd": null,
-      "pValue": 0.002754179323804015,
+      "pValue": 0.015090959786754605,
       "significant": false,
-      "wilsonLowerBound": 0.4498105298167961,
+      "wilsonLowerBound": 0.45979062753322697,
       "passesWilsonGate": false,
       "status": "ok",
       "independentCount": 2644,
-      "independentTestDecided": 1644,
-      "testAccuracyDeduped": 0.4781021897810219,
-      "pValueDeduped": 0.07989952666844713,
-      "independentTestWins": 786,
-      "wilsonLowerBoundDeduped": 0.45403462210203155,
+      "independentTestDecided": 2072,
+      "testAccuracyDeduped": 0.49276061776061775,
+      "pValueDeduped": 0.5240739187787041,
+      "independentTestWins": 1021,
+      "wilsonLowerBoundDeduped": 0.4712668322427589,
       "passesWilsonGateDeduped": false,
-      "driftBaseline": 0.49979650250708907,
+      "driftBaseline": 0.5007686602763822,
       "requiredWinRate": 0.5555555555555556,
       "passesBreakevenGate": false,
       "significantDeduped": false,
@@ -2275,67 +1438,67 @@
           "symbolId": "BTCUSDT",
           "totalOccurrences": 1197,
           "testCount": 993,
-          "testDecided": 962,
-          "testAccuracy": 0.498960498960499
+          "testDecided": 984,
+          "testAccuracy": 0.4969512195121951
         },
         {
           "symbolId": "BNBUSDT",
           "totalOccurrences": 1030,
           "testCount": 809,
-          "testDecided": 625,
-          "testAccuracy": 0.4352
+          "testDecided": 801,
+          "testAccuracy": 0.4581772784019975
         },
         {
           "symbolId": "ETHUSDT",
           "totalOccurrences": 909,
           "testCount": 739,
-          "testDecided": 602,
-          "testAccuracy": 0.4318936877076412
+          "testDecided": 733,
+          "testAccuracy": 0.4392905866302865
         },
         {
           "symbolId": "SOLUSDT",
           "totalOccurrences": 702,
           "testCount": 540,
-          "testDecided": 256,
-          "testAccuracy": 0.53125
+          "testDecided": 512,
+          "testAccuracy": 0.5078125
         }
       ],
       "perExpiry": [
         {
           "expiryBars": 1,
-          "trainValAccuracy": 0.43875685557586835,
-          "testAccuracy": 0.4844509232264334,
-          "testDecided": 2058
+          "trainValAccuracy": 0.451831750339213,
+          "testAccuracy": 0.4935593220338983,
+          "testDecided": 2950
         },
         {
           "expiryBars": 2,
-          "trainValAccuracy": 0.4219269102990033,
-          "testAccuracy": 0.4645021645021645,
-          "testDecided": 2310
+          "trainValAccuracy": 0.42112299465240643,
+          "testAccuracy": 0.47050983005664776,
+          "testDecided": 3001
         },
         {
           "expiryBars": 3,
-          "trainValAccuracy": 0.4784,
-          "testAccuracy": 0.4695296523517382,
-          "testDecided": 2445
+          "trainValAccuracy": 0.48,
+          "testAccuracy": 0.4745874587458746,
+          "testDecided": 3030
         },
         {
           "expiryBars": 5,
-          "trainValAccuracy": 0.4625,
-          "testAccuracy": 0.45836545875096374,
-          "testDecided": 2594
+          "trainValAccuracy": 0.4605087014725569,
+          "testAccuracy": 0.461715412421952,
+          "testDecided": 3043
         },
         {
           "expiryBars": 10,
-          "trainValAccuracy": 0.42962962962962964,
-          "testAccuracy": 0.4625228519195612,
-          "testDecided": 2735
+          "trainValAccuracy": 0.425531914893617,
+          "testAccuracy": 0.46496398166339226,
+          "testDecided": 3054
         },
         {
           "expiryBars": 20,
-          "trainValAccuracy": 0.4147398843930636,
-          "testAccuracy": 0.47094691535150646,
-          "testDecided": 2788
+          "trainValAccuracy": 0.42572944297082227,
+          "testAccuracy": 0.47774869109947643,
+          "testDecided": 3056
         }
       ],
       "perFold": [
@@ -2343,57 +1506,57 @@
           "fold": 1,
           "trainCount": 757,
           "bestExpiryBars": 3,
-          "testDecided": 659,
-          "testWins": 322
+          "testDecided": 818,
+          "testWins": 400
         },
         {
           "fold": 2,
           "trainCount": 1590,
           "bestExpiryBars": 3,
-          "testDecided": 575,
-          "testWins": 258
+          "testDecided": 687,
+          "testWins": 321
         },
         {
           "fold": 3,
           "trainCount": 2284,
           "bestExpiryBars": 3,
-          "testDecided": 596,
-          "testWins": 277
+          "testDecided": 774,
+          "testWins": 361
         },
         {
           "fold": 4,
           "trainCount": 3074,
-          "bestExpiryBars": 3,
-          "testDecided": 615,
-          "testWins": 291
+          "bestExpiryBars": 1,
+          "testDecided": 717,
+          "testWins": 349
         }
       ]
     },
     {
-      "patternName": "mean-reversion",
+      "patternName": "marubozu-bullish",
       "setupType": null,
-      "totalOccurrences": 600,
-      "trainValCount": 1207,
-      "testCount": 436,
-      "bestExpiryBars": 5,
-      "testAccuracy": 0.45871559633027525,
-      "testWinCount": 200,
-      "testDecidedCount": 436,
+      "totalOccurrences": 5689,
+      "trainValCount": 10051,
+      "testCount": 4762,
+      "bestExpiryBars": 1,
+      "testAccuracy": 0.4892902141957161,
+      "testWinCount": 2330,
+      "testDecidedCount": 4762,
       "baselineMean": 0.5,
       "baselineStd": null,
-      "pValue": 0.09358623250580332,
+      "pValue": 0.14329133458170612,
       "significant": false,
-      "wilsonLowerBound": 0.41250626114284283,
+      "wilsonLowerBound": 0.47510641886938015,
       "passesWilsonGate": false,
       "status": "ok",
-      "independentCount": 524,
-      "independentTestDecided": 388,
-      "testAccuracyDeduped": 0.4690721649484536,
-      "pValueDeduped": 0.2429122511399538,
-      "independentTestWins": 182,
-      "wilsonLowerBoundDeduped": 0.4199617733572142,
+      "independentCount": 4196,
+      "independentTestDecided": 3519,
+      "testAccuracyDeduped": 0.49104859335038364,
+      "pValueDeduped": 0.2959487801923555,
+      "independentTestWins": 1728,
+      "wilsonLowerBoundDeduped": 0.47454976460925924,
       "passesWilsonGateDeduped": false,
-      "driftBaseline": 0.5013152300988415,
+      "driftBaseline": 0.49104859335038364,
       "requiredWinRate": 0.5555555555555556,
       "passesBreakevenGate": false,
       "significantDeduped": false,
@@ -2402,432 +1565,690 @@
       "perSymbol": [
         {
           "symbolId": "BTCUSDT",
-          "totalOccurrences": 181,
-          "testCount": 150,
-          "testDecided": 148,
-          "testAccuracy": 0.6013513513513513
+          "totalOccurrences": 2028,
+          "testCount": 1808,
+          "testDecided": 1777,
+          "testAccuracy": 0.48564997186268993
         },
         {
           "symbolId": "BNBUSDT",
-          "totalOccurrences": 158,
-          "testCount": 126,
-          "testDecided": 106,
-          "testAccuracy": 0.41509433962264153
+          "totalOccurrences": 1571,
+          "testCount": 1291,
+          "testDecided": 1263,
+          "testAccuracy": 0.4932699920823436
         },
         {
           "symbolId": "ETHUSDT",
-          "totalOccurrences": 157,
-          "testCount": 142,
-          "testDecided": 118,
-          "testAccuracy": 0.4406779661016949
+          "totalOccurrences": 1310,
+          "testCount": 1133,
+          "testDecided": 1120,
+          "testAccuracy": 0.48392857142857143
         },
         {
           "symbolId": "SOLUSDT",
-          "totalOccurrences": 104,
-          "testCount": 87,
-          "testDecided": 54,
-          "testAccuracy": 0.5740740740740741
-        }
-      ],
-      "perExpiry": [
-        {
-          "expiryBars": 5,
-          "trainValAccuracy": 0.48717948717948717,
-          "testAccuracy": 0.5070422535211268,
-          "testDecided": 426
-        },
-        {
-          "expiryBars": 10,
-          "trainValAccuracy": 0.4883720930232558,
-          "testAccuracy": 0.4720357941834452,
-          "testDecided": 447
-        },
-        {
-          "expiryBars": 15,
-          "trainValAccuracy": 0.43529411764705883,
-          "testAccuracy": 0.4388646288209607,
-          "testDecided": 458
-        },
-        {
-          "expiryBars": 20,
-          "trainValAccuracy": 0.5294117647058824,
-          "testAccuracy": 0.43103448275862066,
-          "testDecided": 464
-        }
-      ],
-      "perFold": [
-        {
-          "fold": 1,
-          "trainCount": 95,
-          "bestExpiryBars": 20,
-          "testDecided": 135,
-          "testWins": 50
-        },
-        {
-          "fold": 2,
-          "trainCount": 245,
-          "bestExpiryBars": 10,
-          "testDecided": 110,
-          "testWins": 41
-        },
-        {
-          "fold": 3,
-          "trainCount": 369,
-          "bestExpiryBars": 5,
-          "testDecided": 103,
-          "testWins": 62
-        },
-        {
-          "fold": 4,
-          "trainCount": 498,
-          "bestExpiryBars": 5,
-          "testDecided": 88,
-          "testWins": 47
-        }
-      ]
-    },
-    {
-      "patternName": "order-block-breaker",
-      "setupType": null,
-      "totalOccurrences": 4676,
-      "trainValCount": 9411,
-      "testCount": 3396,
-      "bestExpiryBars": 30,
-      "testAccuracy": 0.4628975265017668,
-      "testWinCount": 1572,
-      "testDecidedCount": 3396,
-      "baselineMean": 0.5,
-      "baselineStd": null,
-      "pValue": 0.00001639887555209151,
-      "significant": false,
-      "wilsonLowerBound": 0.44617848198299015,
-      "passesWilsonGate": false,
-      "status": "ok",
-      "independentCount": 2799,
-      "independentTestDecided": 2033,
-      "testAccuracyDeduped": 0.4663059517953763,
-      "pValueDeduped": 0.0025506013726730946,
-      "independentTestWins": 948,
-      "wilsonLowerBoundDeduped": 0.44470438709898324,
-      "passesWilsonGateDeduped": false,
-      "driftBaseline": 0.5007010495055877,
-      "requiredWinRate": 0.5555555555555556,
-      "passesBreakevenGate": false,
-      "significantDeduped": false,
-      "verdict": "rejected",
-      "verdictNote": "significant below baseline (deduplicated)",
-      "perSymbol": [
-        {
-          "symbolId": "SOLUSDT",
-          "totalOccurrences": 1308,
-          "testCount": 1035,
-          "testDecided": 849,
-          "testAccuracy": 0.4534746760895171
-        },
-        {
-          "symbolId": "ETHUSDT",
-          "totalOccurrences": 1165,
-          "testCount": 924,
-          "testDecided": 870,
-          "testAccuracy": 0.47586206896551725
-        },
-        {
-          "symbolId": "BNBUSDT",
-          "totalOccurrences": 1140,
-          "testCount": 931,
-          "testDecided": 866,
-          "testAccuracy": 0.4653579676674365
-        },
-        {
-          "symbolId": "BTCUSDT",
-          "totalOccurrences": 1063,
-          "testCount": 813,
-          "testDecided": 811,
-          "testAccuracy": 0.4562268803945746
-        }
-      ],
-      "perExpiry": [
-        {
-          "expiryBars": 5,
-          "trainValAccuracy": 0.42840095465393796,
-          "testAccuracy": 0.46272073250490514,
-          "testDecided": 3058
-        },
-        {
-          "expiryBars": 10,
-          "trainValAccuracy": 0.41743119266055045,
-          "testAccuracy": 0.4671441918405481,
-          "testDecided": 3211
-        },
-        {
-          "expiryBars": 20,
-          "trainValAccuracy": 0.4175084175084175,
-          "testAccuracy": 0.47287983218459695,
-          "testDecided": 3337
-        },
-        {
-          "expiryBars": 30,
-          "trainValAccuracy": 0.4410480349344978,
-          "testAccuracy": 0.4628975265017668,
-          "testDecided": 3396
-        }
-      ],
-      "perFold": [
-        {
-          "fold": 1,
-          "trainCount": 973,
-          "bestExpiryBars": 30,
-          "testDecided": 768,
-          "testWins": 363
-        },
-        {
-          "fold": 2,
-          "trainCount": 1799,
-          "bestExpiryBars": 30,
-          "testDecided": 980,
-          "testWins": 459
-        },
-        {
-          "fold": 3,
-          "trainCount": 2854,
-          "bestExpiryBars": 30,
-          "testDecided": 831,
-          "testWins": 350
-        },
-        {
-          "fold": 4,
-          "trainCount": 3785,
-          "bestExpiryBars": 30,
-          "testDecided": 817,
-          "testWins": 400
-        }
-      ]
-    },
-    {
-      "patternName": "fvg-nested",
-      "setupType": null,
-      "totalOccurrences": 7769,
-      "trainValCount": 15564,
-      "testCount": 5135,
-      "bestExpiryBars": 5,
-      "testAccuracy": 0.47400194741966895,
-      "testWinCount": 2434,
-      "testDecidedCount": 5135,
-      "baselineMean": 0.5,
-      "baselineStd": null,
-      "pValue": 0.00020497885328790556,
-      "significant": false,
-      "wilsonLowerBound": 0.46036907615218287,
-      "passesWilsonGate": false,
-      "status": "ok",
-      "independentCount": 3154,
-      "independentTestDecided": 2163,
-      "testAccuracyDeduped": 0.4637078132223763,
-      "pValueDeduped": 0.000791975346610919,
-      "independentTestWins": 1003,
-      "wilsonLowerBoundDeduped": 0.4427746615648639,
-      "passesWilsonGateDeduped": false,
-      "driftBaseline": 0.5000838931733186,
-      "requiredWinRate": 0.5555555555555556,
-      "passesBreakevenGate": false,
-      "significantDeduped": false,
-      "verdict": "rejected",
-      "verdictNote": "significant below baseline (deduplicated)",
-      "perSymbol": [
-        {
-          "symbolId": "BTCUSDT",
-          "totalOccurrences": 2435,
-          "testCount": 2034,
-          "testDecided": 1989,
-          "testAccuracy": 0.4796380090497738
-        },
-        {
-          "symbolId": "ETHUSDT",
-          "totalOccurrences": 2015,
-          "testCount": 1576,
-          "testDecided": 1301,
-          "testAccuracy": 0.4865488086087625
-        },
-        {
-          "symbolId": "BNBUSDT",
-          "totalOccurrences": 1968,
-          "testCount": 1585,
-          "testDecided": 1271,
-          "testAccuracy": 0.45397324940991346
-        },
-        {
-          "symbolId": "SOLUSDT",
-          "totalOccurrences": 1351,
-          "testCount": 1052,
-          "testDecided": 574,
-          "testAccuracy": 0.47038327526132406
-        }
-      ],
-      "perExpiry": [
-        {
-          "expiryBars": 5,
-          "trainValAccuracy": 0.48134044173648133,
-          "testAccuracy": 0.47400194741966895,
-          "testDecided": 5135
-        },
-        {
-          "expiryBars": 10,
-          "trainValAccuracy": 0.4646840148698885,
-          "testAccuracy": 0.4656880733944954,
-          "testDecided": 5450
-        },
-        {
-          "expiryBars": 20,
-          "trainValAccuracy": 0.47280638143582304,
-          "testAccuracy": 0.45973799126637555,
-          "testDecided": 5725
-        },
-        {
-          "expiryBars": 30,
-          "trainValAccuracy": 0.46030640668523676,
-          "testAccuracy": 0.4635326650535776,
-          "testDecided": 5786
-        }
-      ],
-      "perFold": [
-        {
-          "fold": 1,
-          "trainCount": 1520,
-          "bestExpiryBars": 5,
-          "testDecided": 1435,
-          "testWins": 673
-        },
-        {
-          "fold": 2,
-          "trainCount": 3245,
-          "bestExpiryBars": 5,
-          "testDecided": 1130,
-          "testWins": 547
-        },
-        {
-          "fold": 3,
-          "trainCount": 4589,
-          "bestExpiryBars": 5,
-          "testDecided": 1315,
-          "testWins": 603
-        },
-        {
-          "fold": 4,
-          "trainCount": 6210,
-          "bestExpiryBars": 5,
-          "testDecided": 1255,
-          "testWins": 611
-        }
-      ]
-    },
-    {
-      "patternName": "impulse-breakout",
-      "setupType": null,
-      "totalOccurrences": 24327,
-      "trainValCount": 49450,
-      "testCount": 14660,
-      "bestExpiryBars": 1,
-      "testAccuracy": 0.44590723055934517,
-      "testWinCount": 6537,
-      "testDecidedCount": 14660,
-      "baselineMean": 0.5,
-      "baselineStd": null,
-      "pValue": 3.147770848757506e-39,
-      "significant": false,
-      "wilsonLowerBound": 0.4378760253292774,
-      "passesWilsonGate": false,
-      "status": "ok",
-      "independentCount": 12145,
-      "independentTestDecided": 7455,
-      "testAccuracyDeduped": 0.4552649228705567,
-      "pValueDeduped": 1.1767044329869188e-14,
-      "independentTestWins": 3394,
-      "wilsonLowerBoundDeduped": 0.44398620407072376,
-      "passesWilsonGateDeduped": false,
-      "driftBaseline": 0.5000410151496955,
-      "requiredWinRate": 0.5555555555555556,
-      "passesBreakevenGate": false,
-      "significantDeduped": false,
-      "verdict": "rejected",
-      "verdictNote": "significant below baseline (deduplicated)",
-      "perSymbol": [
-        {
-          "symbolId": "BTCUSDT",
-          "totalOccurrences": 6997,
-          "testCount": 5769,
-          "testDecided": 5441,
-          "testAccuracy": 0.44918213563683146
-        },
-        {
-          "symbolId": "ETHUSDT",
-          "totalOccurrences": 6696,
-          "testCount": 5264,
-          "testDecided": 4277,
-          "testAccuracy": 0.4397942483048866
-        },
-        {
-          "symbolId": "BNBUSDT",
-          "totalOccurrences": 5684,
-          "testCount": 4374,
-          "testDecided": 3204,
-          "testAccuracy": 0.45630461922596754
-        },
-        {
-          "symbolId": "SOLUSDT",
-          "totalOccurrences": 4950,
-          "testCount": 3859,
-          "testDecided": 1738,
-          "testAccuracy": 0.4315304948216341
+          "totalOccurrences": 780,
+          "testCount": 655,
+          "testDecided": 602,
+          "testAccuracy": 0.5016611295681063
         }
       ],
       "perExpiry": [
         {
           "expiryBars": 1,
-          "trainValAccuracy": 0.46085889570552147,
-          "testAccuracy": 0.44590723055934517,
-          "testDecided": 14660
+          "trainValAccuracy": 0.45663265306122447,
+          "testAccuracy": 0.4892902141957161,
+          "testDecided": 4762
         },
         {
           "expiryBars": 2,
-          "trainValAccuracy": 0.4473378284119972,
-          "testAccuracy": 0.44311034877072614,
-          "testDecided": 15741
+          "trainValAccuracy": 0.4431818181818182,
+          "testAccuracy": 0.4816590245935807,
+          "testDecided": 4798
         },
         {
           "expiryBars": 3,
-          "trainValAccuracy": 0.4399277326106594,
-          "testAccuracy": 0.4376731301939058,
-          "testDecided": 16245
+          "trainValAccuracy": 0.4448621553884712,
+          "testAccuracy": 0.4712215320910973,
+          "testDecided": 4830
         }
       ],
       "perFold": [
         {
           "fold": 1,
-          "trainCount": 5058,
+          "trainCount": 802,
           "bestExpiryBars": 1,
-          "testDecided": 3819,
-          "testWins": 1730
+          "testDecided": 1165,
+          "testWins": 562
         },
         {
           "fold": 2,
-          "trainCount": 10044,
+          "trainCount": 1991,
           "bestExpiryBars": 1,
-          "testDecided": 3785,
-          "testWins": 1625
+          "testDecided": 966,
+          "testWins": 424
         },
         {
           "fold": 3,
-          "trainCount": 14793,
+          "trainCount": 2973,
           "bestExpiryBars": 1,
-          "testDecided": 3511,
-          "testWins": 1505
+          "testDecided": 1272,
+          "testWins": 619
         },
         {
           "fold": 4,
-          "trainCount": 19555,
+          "trainCount": 4285,
           "bestExpiryBars": 1,
-          "testDecided": 3545,
-          "testWins": 1677
+          "testDecided": 1359,
+          "testWins": 725
+        }
+      ]
+    },
+    {
+      "patternName": "marubozu-bearish",
+      "setupType": null,
+      "totalOccurrences": 5637,
+      "trainValCount": 10244,
+      "testCount": 4671,
+      "bestExpiryBars": 1,
+      "testAccuracy": 0.4904731320916292,
+      "testWinCount": 2291,
+      "testDecidedCount": 4671,
+      "baselineMean": 0.5,
+      "baselineStd": null,
+      "pValue": 0.19788331207977175,
+      "significant": false,
+      "wilsonLowerBound": 0.47615037845084796,
+      "passesWilsonGate": false,
+      "status": "ok",
+      "independentCount": 4128,
+      "independentTestDecided": 3403,
+      "testAccuracyDeduped": 0.4904496032912136,
+      "pValueDeduped": 0.27259221852399584,
+      "independentTestWins": 1669,
+      "wilsonLowerBoundDeduped": 0.47367345496001595,
+      "passesWilsonGateDeduped": false,
+      "driftBaseline": 0.4904496032912137,
+      "requiredWinRate": 0.5555555555555556,
+      "passesBreakevenGate": false,
+      "significantDeduped": false,
+      "verdict": "no-evidence",
+      "verdictNote": "not distinguishable from baseline (deduplicated)",
+      "perSymbol": [
+        {
+          "symbolId": "BTCUSDT",
+          "totalOccurrences": 2144,
+          "testCount": 1898,
+          "testDecided": 1862,
+          "testAccuracy": 0.48872180451127817
+        },
+        {
+          "symbolId": "BNBUSDT",
+          "totalOccurrences": 1530,
+          "testCount": 1238,
+          "testDecided": 1189,
+          "testAccuracy": 0.47771236333052985
+        },
+        {
+          "symbolId": "ETHUSDT",
+          "totalOccurrences": 1266,
+          "testCount": 1098,
+          "testDecided": 1083,
+          "testAccuracy": 0.5041551246537396
+        },
+        {
+          "symbolId": "SOLUSDT",
+          "totalOccurrences": 697,
+          "testCount": 591,
+          "testDecided": 537,
+          "testAccuracy": 0.4972067039106145
+        }
+      ],
+      "perExpiry": [
+        {
+          "expiryBars": 1,
+          "trainValAccuracy": 0.4880803011292346,
+          "testAccuracy": 0.4904731320916292,
+          "testDecided": 4671
+        },
+        {
+          "expiryBars": 2,
+          "trainValAccuracy": 0.47761194029850745,
+          "testAccuracy": 0.4866231303981462,
+          "testDecided": 4747
+        },
+        {
+          "expiryBars": 3,
+          "trainValAccuracy": 0.48271604938271606,
+          "testAccuracy": 0.48612862547288777,
+          "testDecided": 4758
+        }
+      ],
+      "perFold": [
+        {
+          "fold": 1,
+          "trainCount": 812,
+          "bestExpiryBars": 1,
+          "testDecided": 1149,
+          "testWins": 563
+        },
+        {
+          "fold": 2,
+          "trainCount": 1986,
+          "bestExpiryBars": 1,
+          "testDecided": 1088,
+          "testWins": 517
+        },
+        {
+          "fold": 3,
+          "trainCount": 3090,
+          "bestExpiryBars": 1,
+          "testDecided": 1210,
+          "testWins": 575
+        },
+        {
+          "fold": 4,
+          "trainCount": 4356,
+          "bestExpiryBars": 1,
+          "testDecided": 1224,
+          "testWins": 636
+        }
+      ]
+    },
+    {
+      "patternName": "fvg-inversion-retest",
+      "setupType": null,
+      "totalOccurrences": 25901,
+      "trainValCount": 50666,
+      "testCount": 20230,
+      "bestExpiryBars": 2,
+      "testAccuracy": 0.48823529411764705,
+      "testWinCount": 9877,
+      "testDecidedCount": 20230,
+      "baselineMean": 0.5,
+      "baselineStd": null,
+      "pValue": 0.0008385412567916352,
+      "significant": false,
+      "wilsonLowerBound": 0.48134994751037613,
+      "passesWilsonGate": false,
+      "status": "ok",
+      "independentCount": 10155,
+      "independentTestDecided": 8073,
+      "testAccuracyDeduped": 0.48618852966679055,
+      "pValueDeduped": 0.01347665987271966,
+      "independentTestWins": 3925,
+      "wilsonLowerBoundDeduped": 0.47529476951028843,
+      "passesWilsonGateDeduped": false,
+      "driftBaseline": 0.49985442664744034,
+      "requiredWinRate": 0.5555555555555556,
+      "passesBreakevenGate": false,
+      "significantDeduped": false,
+      "verdict": "rejected",
+      "verdictNote": "significant below baseline (deduplicated)",
+      "perSymbol": [
+        {
+          "symbolId": "BTCUSDT",
+          "totalOccurrences": 7272,
+          "testCount": 6023,
+          "testDecided": 5949,
+          "testAccuracy": 0.4831064044377206
+        },
+        {
+          "symbolId": "BNBUSDT",
+          "totalOccurrences": 6882,
+          "testCount": 5516,
+          "testDecided": 5408,
+          "testAccuracy": 0.48354289940828404
+        },
+        {
+          "symbolId": "ETHUSDT",
+          "totalOccurrences": 6397,
+          "testCount": 5251,
+          "testDecided": 5207,
+          "testAccuracy": 0.4830036489341271
+        },
+        {
+          "symbolId": "SOLUSDT",
+          "totalOccurrences": 5350,
+          "testCount": 4312,
+          "testDecided": 3976,
+          "testAccuracy": 0.4891851106639839
+        }
+      ],
+      "perExpiry": [
+        {
+          "expiryBars": 1,
+          "trainValAccuracy": 0.48071536306830426,
+          "testAccuracy": 0.4900609329737289,
+          "testDecided": 20022
+        },
+        {
+          "expiryBars": 2,
+          "trainValAccuracy": 0.48760330578512395,
+          "testAccuracy": 0.4843719571567673,
+          "testDecided": 20540
+        },
+        {
+          "expiryBars": 3,
+          "trainValAccuracy": 0.4866412213740458,
+          "testAccuracy": 0.48045476536042575,
+          "testDecided": 20670
+        },
+        {
+          "expiryBars": 5,
+          "trainValAccuracy": 0.4847464759099516,
+          "testAccuracy": 0.4766072029619657,
+          "testDecided": 20797
+        },
+        {
+          "expiryBars": 10,
+          "trainValAccuracy": 0.47358450852452116,
+          "testAccuracy": 0.47767835781616347,
+          "testDecided": 20899
+        },
+        {
+          "expiryBars": 20,
+          "trainValAccuracy": 0.46876310272536686,
+          "testAccuracy": 0.47545441534277944,
+          "testDecided": 20961
+        }
+      ],
+      "perFold": [
+        {
+          "fold": 1,
+          "trainCount": 4796,
+          "bestExpiryBars": 2,
+          "testDecided": 5132,
+          "testWins": 2537
+        },
+        {
+          "fold": 2,
+          "trainCount": 10075,
+          "bestExpiryBars": 2,
+          "testDecided": 5052,
+          "testWins": 2394
+        },
+        {
+          "fold": 3,
+          "trainCount": 15222,
+          "bestExpiryBars": 1,
+          "testDecided": 5046,
+          "testWins": 2470
+        },
+        {
+          "fold": 4,
+          "trainCount": 20573,
+          "bestExpiryBars": 1,
+          "testDecided": 5000,
+          "testWins": 2476
+        }
+      ]
+    },
+    {
+      "patternName": "fvg-return",
+      "setupType": null,
+      "totalOccurrences": 45959,
+      "trainValCount": 90993,
+      "testCount": 35839,
+      "bestExpiryBars": 1,
+      "testAccuracy": 0.4786126845057061,
+      "testWinCount": 17153,
+      "testDecidedCount": 35839,
+      "baselineMean": 0.5,
+      "baselineStd": null,
+      "pValue": 5.788905646588446e-16,
+      "significant": false,
+      "wilsonLowerBound": 0.47344334934559656,
+      "passesWilsonGate": false,
+      "status": "ok",
+      "independentCount": 8093,
+      "independentTestDecided": 6398,
+      "testAccuracyDeduped": 0.48374492028758986,
+      "pValueDeduped": 0.009650794035356923,
+      "independentTestWins": 3095,
+      "wilsonLowerBoundDeduped": 0.4715129071512975,
+      "passesWilsonGateDeduped": false,
+      "driftBaseline": 0.49998905566085683,
+      "requiredWinRate": 0.5555555555555556,
+      "passesBreakevenGate": false,
+      "significantDeduped": false,
+      "verdict": "rejected",
+      "verdictNote": "significant below baseline (deduplicated)",
+      "perSymbol": [
+        {
+          "symbolId": "BTCUSDT",
+          "totalOccurrences": 13258,
+          "testCount": 10937,
+          "testDecided": 10612,
+          "testAccuracy": 0.47700716170373164
+        },
+        {
+          "symbolId": "BNBUSDT",
+          "totalOccurrences": 12311,
+          "testCount": 9891,
+          "testDecided": 9548,
+          "testAccuracy": 0.48774612484289903
+        },
+        {
+          "symbolId": "ETHUSDT",
+          "totalOccurrences": 11738,
+          "testCount": 9587,
+          "testDecided": 9412,
+          "testAccuracy": 0.47088822779430517
+        },
+        {
+          "symbolId": "SOLUSDT",
+          "totalOccurrences": 8652,
+          "testCount": 6947,
+          "testDecided": 6267,
+          "testAccuracy": 0.479017073559917
+        }
+      ],
+      "perExpiry": [
+        {
+          "expiryBars": 1,
+          "trainValAccuracy": 0.4790519511611204,
+          "testAccuracy": 0.4786126845057061,
+          "testDecided": 35839
+        },
+        {
+          "expiryBars": 2,
+          "trainValAccuracy": 0.473404882651256,
+          "testAccuracy": 0.4739262544140593,
+          "testDecided": 36531
+        },
+        {
+          "expiryBars": 3,
+          "trainValAccuracy": 0.4696666274001649,
+          "testAccuracy": 0.4708396863428447,
+          "testDecided": 36728
+        },
+        {
+          "expiryBars": 5,
+          "trainValAccuracy": 0.4619539689995303,
+          "testAccuracy": 0.46533419997833386,
+          "testDecided": 36924
+        },
+        {
+          "expiryBars": 10,
+          "trainValAccuracy": 0.45634595101371145,
+          "testAccuracy": 0.457465746035171,
+          "testDecided": 37076
+        },
+        {
+          "expiryBars": 20,
+          "trainValAccuracy": 0.45341905318527176,
+          "testAccuracy": 0.4525899203101443,
+          "testDecided": 37144
+        },
+        {
+          "expiryBars": 30,
+          "trainValAccuracy": 0.46147560121410225,
+          "testAccuracy": 0.46021887015675833,
+          "testDecided": 37191
+        }
+      ],
+      "perFold": [
+        {
+          "fold": 1,
+          "trainCount": 8595,
+          "bestExpiryBars": 1,
+          "testDecided": 9168,
+          "testWins": 4334
+        },
+        {
+          "fold": 2,
+          "trainCount": 18138,
+          "bestExpiryBars": 1,
+          "testDecided": 8924,
+          "testWins": 4178
+        },
+        {
+          "fold": 3,
+          "trainCount": 27330,
+          "bestExpiryBars": 1,
+          "testDecided": 9170,
+          "testWins": 4376
+        },
+        {
+          "fold": 4,
+          "trainCount": 36930,
+          "bestExpiryBars": 1,
+          "testDecided": 8577,
+          "testWins": 4265
+        }
+      ]
+    },
+    {
+      "patternName": "order-block-continuation",
+      "setupType": null,
+      "totalOccurrences": 12919,
+      "trainValCount": 25307,
+      "testCount": 10460,
+      "bestExpiryBars": 30,
+      "testAccuracy": 0.48709369024856597,
+      "testWinCount": 5095,
+      "testDecidedCount": 10460,
+      "baselineMean": 0.5,
+      "baselineStd": null,
+      "pValue": 0.008530706777690567,
+      "significant": false,
+      "wilsonLowerBound": 0.477521288931695,
+      "passesWilsonGate": false,
+      "status": "ok",
+      "independentCount": 4753,
+      "independentTestDecided": 3872,
+      "testAccuracyDeduped": 0.4821797520661157,
+      "pValueDeduped": 0.02767549855331368,
+      "independentTestWins": 1867,
+      "wilsonLowerBoundDeduped": 0.4664660163243892,
+      "passesWilsonGateDeduped": false,
+      "driftBaseline": 0.49999546436377296,
+      "requiredWinRate": 0.5555555555555556,
+      "passesBreakevenGate": false,
+      "significantDeduped": false,
+      "verdict": "rejected",
+      "verdictNote": "significant below baseline (deduplicated)",
+      "perSymbol": [
+        {
+          "symbolId": "BTCUSDT",
+          "totalOccurrences": 3592,
+          "testCount": 2945,
+          "testDecided": 2944,
+          "testAccuracy": 0.48709239130434784
+        },
+        {
+          "symbolId": "BNBUSDT",
+          "totalOccurrences": 3478,
+          "testCount": 2835,
+          "testDecided": 2820,
+          "testAccuracy": 0.4836879432624113
+        },
+        {
+          "symbolId": "ETHUSDT",
+          "totalOccurrences": 3229,
+          "testCount": 2636,
+          "testDecided": 2632,
+          "testAccuracy": 0.4905015197568389
+        },
+        {
+          "symbolId": "SOLUSDT",
+          "totalOccurrences": 2620,
+          "testCount": 2100,
+          "testDecided": 2064,
+          "testAccuracy": 0.4874031007751938
+        }
+      ],
+      "perExpiry": [
+        {
+          "expiryBars": 5,
+          "trainValAccuracy": 0.4871578947368421,
+          "testAccuracy": 0.4737501204122917,
+          "testDecided": 10381
+        },
+        {
+          "expiryBars": 10,
+          "trainValAccuracy": 0.4832355406538139,
+          "testAccuracy": 0.47741007194244606,
+          "testDecided": 10425
+        },
+        {
+          "expiryBars": 20,
+          "trainValAccuracy": 0.4763894692854158,
+          "testAccuracy": 0.4843002106069309,
+          "testDecided": 10446
+        },
+        {
+          "expiryBars": 30,
+          "trainValAccuracy": 0.49079497907949793,
+          "testAccuracy": 0.48709369024856597,
+          "testDecided": 10460
+        }
+      ],
+      "perFold": [
+        {
+          "fold": 1,
+          "trainCount": 2403,
+          "bestExpiryBars": 30,
+          "testDecided": 2504,
+          "testWins": 1178
+        },
+        {
+          "fold": 2,
+          "trainCount": 4926,
+          "bestExpiryBars": 30,
+          "testDecided": 2728,
+          "testWins": 1325
+        },
+        {
+          "fold": 3,
+          "trainCount": 7662,
+          "bestExpiryBars": 30,
+          "testDecided": 2648,
+          "testWins": 1293
+        },
+        {
+          "fold": 4,
+          "trainCount": 10316,
+          "bestExpiryBars": 30,
+          "testDecided": 2580,
+          "testWins": 1299
+        }
+      ]
+    },
+    {
+      "patternName": "fvg-breaker-block",
+      "setupType": null,
+      "totalOccurrences": 5611,
+      "trainValCount": 11327,
+      "testCount": 4438,
+      "bestExpiryBars": 30,
+      "testAccuracy": 0.4668769716088328,
+      "testWinCount": 2072,
+      "testDecidedCount": 4438,
+      "baselineMean": 0.5,
+      "baselineStd": null,
+      "pValue": 0.00001083970381211082,
+      "significant": false,
+      "wilsonLowerBound": 0.45223358499016186,
+      "passesWilsonGate": false,
+      "status": "ok",
+      "independentCount": 3471,
+      "independentTestDecided": 2761,
+      "testAccuracyDeduped": 0.47555233611010506,
+      "pValueDeduped": 0.010753507609776542,
+      "independentTestWins": 1313,
+      "wilsonLowerBoundDeduped": 0.45697092491665814,
+      "passesWilsonGateDeduped": false,
+      "driftBaseline": 0.4992922190268264,
+      "requiredWinRate": 0.5555555555555556,
+      "passesBreakevenGate": false,
+      "significantDeduped": false,
+      "verdict": "rejected",
+      "verdictNote": "significant below baseline (deduplicated)",
+      "perSymbol": [
+        {
+          "symbolId": "BNBUSDT",
+          "totalOccurrences": 1543,
+          "testCount": 1226,
+          "testDecided": 1218,
+          "testAccuracy": 0.4819376026272578
+        },
+        {
+          "symbolId": "BTCUSDT",
+          "totalOccurrences": 1492,
+          "testCount": 1193,
+          "testDecided": 1193,
+          "testAccuracy": 0.4300083822296731
+        },
+        {
+          "symbolId": "ETHUSDT",
+          "totalOccurrences": 1373,
+          "testCount": 1095,
+          "testDecided": 1093,
+          "testAccuracy": 0.444647758462946
+        },
+        {
+          "symbolId": "SOLUSDT",
+          "totalOccurrences": 1203,
+          "testCount": 962,
+          "testDecided": 948,
+          "testAccuracy": 0.45042194092827004
+        }
+      ],
+      "perExpiry": [
+        {
+          "expiryBars": 5,
+          "trainValAccuracy": 0.4473214285714286,
+          "testAccuracy": 0.4716127572947297,
+          "testDecided": 4421
+        },
+        {
+          "expiryBars": 10,
+          "trainValAccuracy": 0.4501779359430605,
+          "testAccuracy": 0.4705087798289059,
+          "testDecided": 4442
+        },
+        {
+          "expiryBars": 20,
+          "trainValAccuracy": 0.43932683790965454,
+          "testAccuracy": 0.4548720251459362,
+          "testDecided": 4454
+        },
+        {
+          "expiryBars": 30,
+          "trainValAccuracy": 0.46024734982332155,
+          "testAccuracy": 0.45215633423180596,
+          "testDecided": 4452
+        }
+      ],
+      "perFold": [
+        {
+          "fold": 1,
+          "trainCount": 1135,
+          "bestExpiryBars": 30,
+          "testDecided": 1125,
+          "testWins": 529
+        },
+        {
+          "fold": 2,
+          "trainCount": 2268,
+          "bestExpiryBars": 30,
+          "testDecided": 1134,
+          "testWins": 502
+        },
+        {
+          "fold": 3,
+          "trainCount": 3405,
+          "bestExpiryBars": 10,
+          "testDecided": 1093,
+          "testWins": 516
+        },
+        {
+          "fold": 4,
+          "trainCount": 4519,
+          "bestExpiryBars": 10,
+          "testDecided": 1086,
+          "testWins": 525
         }
       ]
     },
@@ -2836,26 +2257,26 @@
       "setupType": null,
       "totalOccurrences": 2799,
       "trainValCount": 5283,
-      "testCount": 1751,
+      "testCount": 2227,
       "bestExpiryBars": 1,
-      "testAccuracy": 0.4597372929754426,
-      "testWinCount": 805,
-      "testDecidedCount": 1751,
+      "testAccuracy": 0.4625056129321958,
+      "testWinCount": 1030,
+      "testDecidedCount": 2227,
       "baselineMean": 0.5,
       "baselineStd": null,
-      "pValue": 0.0008159956168428396,
+      "pValue": 0.00043299315238807536,
       "significant": false,
-      "wilsonLowerBound": 0.4365070967573563,
+      "wilsonLowerBound": 0.44187976061754175,
       "passesWilsonGate": false,
       "status": "ok",
       "independentCount": 2018,
-      "independentTestDecided": 1369,
-      "testAccuracyDeduped": 0.4528853177501826,
-      "pValueDeduped": 0.0005366228176532888,
-      "independentTestWins": 620,
-      "wilsonLowerBoundDeduped": 0.426685111990991,
+      "independentTestDecided": 1624,
+      "testAccuracyDeduped": 0.47167487684729065,
+      "pValueDeduped": 0.023908119571354337,
+      "independentTestWins": 766,
+      "wilsonLowerBoundDeduped": 0.44749105721398885,
       "passesWilsonGateDeduped": false,
-      "driftBaseline": 0.49942774393448586,
+      "driftBaseline": 0.4995753354849669,
       "requiredWinRate": 0.5555555555555556,
       "passesBreakevenGate": false,
       "significantDeduped": false,
@@ -2866,55 +2287,55 @@
           "symbolId": "BTCUSDT",
           "totalOccurrences": 981,
           "testCount": 848,
-          "testDecided": 801,
-          "testAccuracy": 0.46192259675405745
+          "testDecided": 834,
+          "testAccuracy": 0.460431654676259
         },
         {
           "symbolId": "ETHUSDT",
           "totalOccurrences": 742,
           "testCount": 601,
-          "testDecided": 468,
-          "testAccuracy": 0.4551282051282051
+          "testDecided": 594,
+          "testAccuracy": 0.4562289562289562
         },
         {
           "symbolId": "BNBUSDT",
           "totalOccurrences": 689,
           "testCount": 537,
-          "testDecided": 358,
-          "testAccuracy": 0.46368715083798884
+          "testDecided": 524,
+          "testAccuracy": 0.4847328244274809
         },
         {
           "symbolId": "SOLUSDT",
           "totalOccurrences": 387,
           "testCount": 296,
-          "testDecided": 124,
-          "testAccuracy": 0.45161290322580644
+          "testDecided": 275,
+          "testAccuracy": 0.44
         }
       ],
       "perExpiry": [
         {
           "expiryBars": 1,
-          "trainValAccuracy": 0.5120772946859904,
-          "testAccuracy": 0.4597372929754426,
-          "testDecided": 1751
+          "trainValAccuracy": 0.5138339920948617,
+          "testAccuracy": 0.4625056129321958,
+          "testDecided": 2227
         },
         {
           "expiryBars": 2,
-          "trainValAccuracy": 0.47380410022779046,
-          "testAccuracy": 0.44973821989528795,
-          "testDecided": 1910
+          "trainValAccuracy": 0.46966731898238745,
+          "testAccuracy": 0.44810690423162586,
+          "testDecided": 2245
         },
         {
           "expiryBars": 3,
-          "trainValAccuracy": 0.49223946784922396,
-          "testAccuracy": 0.45220030349013657,
-          "testDecided": 1977
+          "trainValAccuracy": 0.4931237721021611,
+          "testAccuracy": 0.45285524568393093,
+          "testDecided": 2259
         },
         {
           "expiryBars": 5,
-          "trainValAccuracy": 0.47651006711409394,
-          "testAccuracy": 0.4576354679802956,
-          "testDecided": 2030
+          "trainValAccuracy": 0.4598825831702544,
+          "testAccuracy": 0.46551724137931033,
+          "testDecided": 2262
         }
       ],
       "perFold": [
@@ -2922,29 +2343,725 @@
           "fold": 1,
           "trainCount": 517,
           "bestExpiryBars": 1,
-          "testDecided": 402,
-          "testWins": 186
+          "testDecided": 508,
+          "testWins": 245
         },
         {
           "fold": 2,
           "trainCount": 1038,
           "bestExpiryBars": 1,
-          "testDecided": 420,
-          "testWins": 185
+          "testDecided": 512,
+          "testWins": 229
         },
         {
           "fold": 3,
           "trainCount": 1557,
           "bestExpiryBars": 1,
-          "testDecided": 469,
-          "testWins": 195
+          "testDecided": 601,
+          "testWins": 257
         },
         {
           "fold": 4,
           "trainCount": 2171,
           "bestExpiryBars": 1,
-          "testDecided": 460,
-          "testWins": 239
+          "testDecided": 606,
+          "testWins": 299
+        }
+      ]
+    },
+    {
+      "patternName": "order-block-breaker",
+      "setupType": null,
+      "totalOccurrences": 4676,
+      "trainValCount": 9411,
+      "testCount": 3681,
+      "bestExpiryBars": 30,
+      "testAccuracy": 0.46862265688671556,
+      "testWinCount": 1725,
+      "testDecidedCount": 3681,
+      "baselineMean": 0.5,
+      "baselineStd": null,
+      "pValue": 0.00014939568256881348,
+      "significant": false,
+      "wilsonLowerBound": 0.4525429513649806,
+      "passesWilsonGate": false,
+      "status": "ok",
+      "independentCount": 2799,
+      "independentTestDecided": 2205,
+      "testAccuracyDeduped": 0.46938775510204084,
+      "pValueDeduped": 0.004311548267416793,
+      "independentTestWins": 1035,
+      "wilsonLowerBoundDeduped": 0.44862823368630717,
+      "passesWilsonGateDeduped": false,
+      "driftBaseline": 0.5006138388840041,
+      "requiredWinRate": 0.5555555555555556,
+      "passesBreakevenGate": false,
+      "significantDeduped": false,
+      "verdict": "rejected",
+      "verdictNote": "significant below baseline (deduplicated)",
+      "perSymbol": [
+        {
+          "symbolId": "SOLUSDT",
+          "totalOccurrences": 1308,
+          "testCount": 1035,
+          "testDecided": 1017,
+          "testAccuracy": 0.45427728613569324
+        },
+        {
+          "symbolId": "ETHUSDT",
+          "totalOccurrences": 1165,
+          "testCount": 924,
+          "testDecided": 924,
+          "testAccuracy": 0.47835497835497837
+        },
+        {
+          "symbolId": "BNBUSDT",
+          "totalOccurrences": 1140,
+          "testCount": 931,
+          "testDecided": 926,
+          "testAccuracy": 0.46652267818574517
+        },
+        {
+          "symbolId": "BTCUSDT",
+          "totalOccurrences": 1063,
+          "testCount": 813,
+          "testDecided": 813,
+          "testAccuracy": 0.45633456334563344
+        }
+      ],
+      "perExpiry": [
+        {
+          "expiryBars": 5,
+          "trainValAccuracy": 0.42351716961498437,
+          "testAccuracy": 0.47024952015355087,
+          "testDecided": 3647
+        },
+        {
+          "expiryBars": 10,
+          "trainValAccuracy": 0.4312306101344364,
+          "testAccuracy": 0.46777264073973346,
+          "testDecided": 3677
+        },
+        {
+          "expiryBars": 20,
+          "trainValAccuracy": 0.4225206611570248,
+          "testAccuracy": 0.47576252723311546,
+          "testDecided": 3672
+        },
+        {
+          "expiryBars": 30,
+          "trainValAccuracy": 0.4431818181818182,
+          "testAccuracy": 0.4638586956521739,
+          "testDecided": 3680
+        }
+      ],
+      "perFold": [
+        {
+          "fold": 1,
+          "trainCount": 973,
+          "bestExpiryBars": 30,
+          "testDecided": 822,
+          "testWins": 384
+        },
+        {
+          "fold": 2,
+          "trainCount": 1799,
+          "bestExpiryBars": 30,
+          "testDecided": 1045,
+          "testWins": 491
+        },
+        {
+          "fold": 3,
+          "trainCount": 2854,
+          "bestExpiryBars": 30,
+          "testDecided": 925,
+          "testWins": 397
+        },
+        {
+          "fold": 4,
+          "trainCount": 3785,
+          "bestExpiryBars": 20,
+          "testDecided": 889,
+          "testWins": 453
+        }
+      ]
+    },
+    {
+      "patternName": "pin-bar",
+      "setupType": null,
+      "totalOccurrences": 264,
+      "trainValCount": 492,
+      "testCount": 220,
+      "bestExpiryBars": 5,
+      "testAccuracy": 0.4681818181818182,
+      "testWinCount": 103,
+      "testDecidedCount": 220,
+      "baselineMean": 0.5,
+      "baselineStd": null,
+      "pValue": 0.38082307757624917,
+      "significant": false,
+      "wilsonLowerBound": 0.4033562002215489,
+      "passesWilsonGate": false,
+      "status": "ok",
+      "independentCount": 234,
+      "independentTestDecided": 197,
+      "testAccuracyDeduped": null,
+      "pValueDeduped": null,
+      "independentTestWins": null,
+      "wilsonLowerBoundDeduped": null,
+      "passesWilsonGateDeduped": null,
+      "driftBaseline": null,
+      "requiredWinRate": null,
+      "passesBreakevenGate": null,
+      "significantDeduped": null,
+      "verdict": "no-evidence",
+      "verdictNote": "fewer independent observations than the significance threshold",
+      "perSymbol": [
+        {
+          "symbolId": "BNBUSDT",
+          "totalOccurrences": 81,
+          "testCount": 71,
+          "testDecided": 70,
+          "testAccuracy": 0.4857142857142857
+        },
+        {
+          "symbolId": "BTCUSDT",
+          "totalOccurrences": 66,
+          "testCount": 50,
+          "testDecided": 50,
+          "testAccuracy": 0.48
+        },
+        {
+          "symbolId": "ETHUSDT",
+          "totalOccurrences": 62,
+          "testCount": 56,
+          "testDecided": 56,
+          "testAccuracy": 0.4642857142857143
+        },
+        {
+          "symbolId": "SOLUSDT",
+          "totalOccurrences": 55,
+          "testCount": 45,
+          "testDecided": 43,
+          "testAccuracy": 0.5813953488372093
+        }
+      ],
+      "perExpiry": [
+        {
+          "expiryBars": 1,
+          "trainValAccuracy": 0.42857142857142855,
+          "testAccuracy": 0.4722222222222222,
+          "testDecided": 216
+        },
+        {
+          "expiryBars": 2,
+          "trainValAccuracy": 0.4523809523809524,
+          "testAccuracy": 0.4818181818181818,
+          "testDecided": 220
+        },
+        {
+          "expiryBars": 3,
+          "trainValAccuracy": 0.47619047619047616,
+          "testAccuracy": 0.4520547945205479,
+          "testDecided": 219
+        },
+        {
+          "expiryBars": 5,
+          "trainValAccuracy": 0.4878048780487805,
+          "testAccuracy": 0.4977168949771689,
+          "testDecided": 219
+        }
+      ],
+      "perFold": [
+        {
+          "fold": 1,
+          "trainCount": 42,
+          "bestExpiryBars": 5,
+          "testDecided": 57,
+          "testWins": 28
+        },
+        {
+          "fold": 2,
+          "trainCount": 100,
+          "bestExpiryBars": 1,
+          "testDecided": 47,
+          "testWins": 20
+        },
+        {
+          "fold": 3,
+          "trainCount": 148,
+          "bestExpiryBars": 1,
+          "testDecided": 54,
+          "testWins": 22
+        },
+        {
+          "fold": 4,
+          "trainCount": 202,
+          "bestExpiryBars": 5,
+          "testDecided": 62,
+          "testWins": 33
+        }
+      ]
+    },
+    {
+      "patternName": "fvg-nested",
+      "setupType": null,
+      "totalOccurrences": 7769,
+      "trainValCount": 15564,
+      "testCount": 6166,
+      "bestExpiryBars": 5,
+      "testAccuracy": 0.47502432695426533,
+      "testWinCount": 2929,
+      "testDecidedCount": 6166,
+      "baselineMean": 0.5,
+      "baselineStd": null,
+      "pValue": 0.00009214565220016975,
+      "significant": false,
+      "wilsonLowerBound": 0.4625790493847384,
+      "passesWilsonGate": false,
+      "status": "ok",
+      "independentCount": 3154,
+      "independentTestDecided": 2520,
+      "testAccuracyDeduped": 0.4666666666666667,
+      "pValueDeduped": 0.0008752561776826677,
+      "independentTestWins": 1176,
+      "wilsonLowerBoundDeduped": 0.4472535314970348,
+      "passesWilsonGateDeduped": false,
+      "driftBaseline": 0.5000248803224994,
+      "requiredWinRate": 0.5555555555555556,
+      "passesBreakevenGate": false,
+      "significantDeduped": false,
+      "verdict": "rejected",
+      "verdictNote": "significant below baseline (deduplicated)",
+      "perSymbol": [
+        {
+          "symbolId": "BTCUSDT",
+          "totalOccurrences": 2435,
+          "testCount": 2034,
+          "testDecided": 2021,
+          "testAccuracy": 0.4789708065314201
+        },
+        {
+          "symbolId": "ETHUSDT",
+          "totalOccurrences": 2015,
+          "testCount": 1576,
+          "testDecided": 1566,
+          "testAccuracy": 0.48531289910600256
+        },
+        {
+          "symbolId": "BNBUSDT",
+          "totalOccurrences": 1968,
+          "testCount": 1585,
+          "testDecided": 1569,
+          "testAccuracy": 0.455704270235819
+        },
+        {
+          "symbolId": "SOLUSDT",
+          "totalOccurrences": 1351,
+          "testCount": 1052,
+          "testDecided": 1010,
+          "testAccuracy": 0.48118811881188117
+        }
+      ],
+      "perExpiry": [
+        {
+          "expiryBars": 5,
+          "trainValAccuracy": 0.4814569536423841,
+          "testAccuracy": 0.47502432695426533,
+          "testDecided": 6166
+        },
+        {
+          "expiryBars": 10,
+          "trainValAccuracy": 0.4626075446724024,
+          "testAccuracy": 0.4680232558139535,
+          "testDecided": 6192
+        },
+        {
+          "expiryBars": 20,
+          "trainValAccuracy": 0.473474801061008,
+          "testAccuracy": 0.46396396396396394,
+          "testDecided": 6216
+        },
+        {
+          "expiryBars": 30,
+          "trainValAccuracy": 0.462401055408971,
+          "testAccuracy": 0.4667739340305712,
+          "testDecided": 6215
+        }
+      ],
+      "perFold": [
+        {
+          "fold": 1,
+          "trainCount": 1520,
+          "bestExpiryBars": 5,
+          "testDecided": 1702,
+          "testWins": 818
+        },
+        {
+          "fold": 2,
+          "trainCount": 3245,
+          "bestExpiryBars": 5,
+          "testDecided": 1333,
+          "testWins": 642
+        },
+        {
+          "fold": 3,
+          "trainCount": 4589,
+          "bestExpiryBars": 5,
+          "testDecided": 1602,
+          "testWins": 740
+        },
+        {
+          "fold": 4,
+          "trainCount": 6210,
+          "bestExpiryBars": 5,
+          "testDecided": 1529,
+          "testWins": 729
+        }
+      ]
+    },
+    {
+      "patternName": "mean-reversion",
+      "setupType": null,
+      "totalOccurrences": 600,
+      "trainValCount": 1207,
+      "testCount": 500,
+      "bestExpiryBars": 5,
+      "testAccuracy": 0.45,
+      "testWinCount": 225,
+      "testDecidedCount": 500,
+      "baselineMean": 0.5,
+      "baselineStd": null,
+      "pValue": 0.028326160766197334,
+      "significant": false,
+      "wilsonLowerBound": 0.4069388734465702,
+      "passesWilsonGate": false,
+      "status": "ok",
+      "independentCount": 524,
+      "independentTestDecided": 444,
+      "testAccuracyDeduped": 0.46396396396396394,
+      "pValueDeduped": 0.1411515536962084,
+      "independentTestWins": 206,
+      "wilsonLowerBoundDeduped": 0.41808364199670633,
+      "passesWilsonGateDeduped": false,
+      "driftBaseline": 0.5014203392581771,
+      "requiredWinRate": 0.5555555555555556,
+      "passesBreakevenGate": false,
+      "significantDeduped": false,
+      "verdict": "no-evidence",
+      "verdictNote": "not distinguishable from baseline (deduplicated)",
+      "perSymbol": [
+        {
+          "symbolId": "BTCUSDT",
+          "totalOccurrences": 181,
+          "testCount": 150,
+          "testDecided": 149,
+          "testAccuracy": 0.6040268456375839
+        },
+        {
+          "symbolId": "BNBUSDT",
+          "totalOccurrences": 158,
+          "testCount": 126,
+          "testDecided": 125,
+          "testAccuracy": 0.424
+        },
+        {
+          "symbolId": "ETHUSDT",
+          "totalOccurrences": 157,
+          "testCount": 142,
+          "testDecided": 141,
+          "testAccuracy": 0.4326241134751773
+        },
+        {
+          "symbolId": "SOLUSDT",
+          "totalOccurrences": 104,
+          "testCount": 87,
+          "testDecided": 83,
+          "testAccuracy": 0.5060240963855421
+        }
+      ],
+      "perExpiry": [
+        {
+          "expiryBars": 5,
+          "trainValAccuracy": 0.5052631578947369,
+          "testAccuracy": 0.4939759036144578,
+          "testDecided": 498
+        },
+        {
+          "expiryBars": 10,
+          "trainValAccuracy": 0.4731182795698925,
+          "testAccuracy": 0.486,
+          "testDecided": 500
+        },
+        {
+          "expiryBars": 15,
+          "trainValAccuracy": 0.45263157894736844,
+          "testAccuracy": 0.448207171314741,
+          "testDecided": 502
+        },
+        {
+          "expiryBars": 20,
+          "trainValAccuracy": 0.5263157894736842,
+          "testAccuracy": 0.43912175648702595,
+          "testDecided": 501
+        }
+      ],
+      "perFold": [
+        {
+          "fold": 1,
+          "trainCount": 95,
+          "bestExpiryBars": 20,
+          "testDecided": 148,
+          "testWins": 56
+        },
+        {
+          "fold": 2,
+          "trainCount": 245,
+          "bestExpiryBars": 10,
+          "testDecided": 124,
+          "testWins": 48
+        },
+        {
+          "fold": 3,
+          "trainCount": 369,
+          "bestExpiryBars": 5,
+          "testDecided": 129,
+          "testWins": 71
+        },
+        {
+          "fold": 4,
+          "trainCount": 498,
+          "bestExpiryBars": 5,
+          "testDecided": 99,
+          "testWins": 50
+        }
+      ]
+    },
+    {
+      "patternName": "impulse-breakout",
+      "setupType": null,
+      "totalOccurrences": 24327,
+      "trainValCount": 49450,
+      "testCount": 18754,
+      "bestExpiryBars": 1,
+      "testAccuracy": 0.45094379865628664,
+      "testWinCount": 8457,
+      "testDecidedCount": 18754,
+      "baselineMean": 0.5,
+      "baselineStd": null,
+      "pValue": 3.5500508889062685e-41,
+      "significant": false,
+      "wilsonLowerBound": 0.44383294871891,
+      "passesWilsonGate": false,
+      "status": "ok",
+      "independentCount": 12145,
+      "independentTestDecided": 9577,
+      "testAccuracyDeduped": 0.46204448157042916,
+      "pValueDeduped": 1.152829232854408e-13,
+      "independentTestWins": 4425,
+      "wilsonLowerBoundDeduped": 0.4520764992907228,
+      "passesWilsonGateDeduped": false,
+      "driftBaseline": 0.5000720734538886,
+      "requiredWinRate": 0.5555555555555556,
+      "passesBreakevenGate": false,
+      "significantDeduped": false,
+      "verdict": "rejected",
+      "verdictNote": "significant below baseline (deduplicated)",
+      "perSymbol": [
+        {
+          "symbolId": "BTCUSDT",
+          "totalOccurrences": 6997,
+          "testCount": 5769,
+          "testDecided": 5656,
+          "testAccuracy": 0.4512022630834512
+        },
+        {
+          "symbolId": "ETHUSDT",
+          "totalOccurrences": 6696,
+          "testCount": 5264,
+          "testDecided": 5216,
+          "testAccuracy": 0.4428680981595092
+        },
+        {
+          "symbolId": "BNBUSDT",
+          "totalOccurrences": 5684,
+          "testCount": 4374,
+          "testDecided": 4286,
+          "testAccuracy": 0.4699020065328978
+        },
+        {
+          "symbolId": "SOLUSDT",
+          "totalOccurrences": 4950,
+          "testCount": 3859,
+          "testDecided": 3596,
+          "testAccuracy": 0.4396551724137931
+        }
+      ],
+      "perExpiry": [
+        {
+          "expiryBars": 1,
+          "trainValAccuracy": 0.46177062374245476,
+          "testAccuracy": 0.45094379865628664,
+          "testDecided": 18754
+        },
+        {
+          "expiryBars": 2,
+          "trainValAccuracy": 0.45005005005005005,
+          "testAccuracy": 0.44646539417331993,
+          "testDecided": 18913
+        },
+        {
+          "expiryBars": 3,
+          "trainValAccuracy": 0.44400079856258734,
+          "testAccuracy": 0.4438719175561281,
+          "testDecided": 19019
+        }
+      ],
+      "perFold": [
+        {
+          "fold": 1,
+          "trainCount": 5058,
+          "bestExpiryBars": 1,
+          "testDecided": 4870,
+          "testWins": 2233
+        },
+        {
+          "fold": 2,
+          "trainCount": 10044,
+          "bestExpiryBars": 1,
+          "testDecided": 4644,
+          "testWins": 2031
+        },
+        {
+          "fold": 3,
+          "trainCount": 14793,
+          "bestExpiryBars": 1,
+          "testDecided": 4632,
+          "testWins": 2004
+        },
+        {
+          "fold": 4,
+          "trainCount": 19555,
+          "bestExpiryBars": 1,
+          "testDecided": 4608,
+          "testWins": 2189
+        }
+      ]
+    },
+    {
+      "patternName": "bullish-engulfing",
+      "setupType": null,
+      "totalOccurrences": 45,
+      "trainValCount": 32,
+      "testCount": 13,
+      "bestExpiryBars": 3,
+      "testAccuracy": 0.46153846153846156,
+      "testWinCount": 6,
+      "testDecidedCount": 13,
+      "baselineMean": null,
+      "baselineStd": null,
+      "pValue": null,
+      "significant": null,
+      "wilsonLowerBound": 0.23205754301488138,
+      "passesWilsonGate": false,
+      "status": "insufficient-data",
+      "independentCount": null,
+      "independentTestDecided": null,
+      "testAccuracyDeduped": null,
+      "pValueDeduped": null,
+      "independentTestWins": null,
+      "wilsonLowerBoundDeduped": null,
+      "passesWilsonGateDeduped": null,
+      "driftBaseline": null,
+      "requiredWinRate": null,
+      "passesBreakevenGate": null,
+      "significantDeduped": null,
+      "verdict": null,
+      "verdictNote": null,
+      "perSymbol": [
+        {
+          "symbolId": "BTCUSDT",
+          "totalOccurrences": 16,
+          "testCount": 15,
+          "testDecided": 15,
+          "testAccuracy": 0.5333333333333333
+        },
+        {
+          "symbolId": "BNBUSDT",
+          "totalOccurrences": 13,
+          "testCount": 13,
+          "testDecided": 12,
+          "testAccuracy": 0.6666666666666666
+        },
+        {
+          "symbolId": "ETHUSDT",
+          "totalOccurrences": 9,
+          "testCount": 8,
+          "testDecided": 8,
+          "testAccuracy": 0.375
+        },
+        {
+          "symbolId": "SOLUSDT",
+          "totalOccurrences": 7,
+          "testCount": 6,
+          "testDecided": 6,
+          "testAccuracy": 0.6666666666666666
+        }
+      ],
+      "perExpiry": [
+        {
+          "expiryBars": 1,
+          "trainValAccuracy": 0.6666666666666666,
+          "testAccuracy": 0.475,
+          "testDecided": 40
+        },
+        {
+          "expiryBars": 2,
+          "trainValAccuracy": 1,
+          "testAccuracy": 0.5609756097560976,
+          "testDecided": 41
+        },
+        {
+          "expiryBars": 3,
+          "trainValAccuracy": 1,
+          "testAccuracy": 0.5609756097560976,
+          "testDecided": 41
+        },
+        {
+          "expiryBars": 5,
+          "trainValAccuracy": 1,
+          "testAccuracy": 0.5,
+          "testDecided": 42
+        }
+      ],
+      "perFold": [
+        {
+          "fold": 1,
+          "trainCount": 3,
+          "bestExpiryBars": null,
+          "testDecided": 0,
+          "testWins": 0
+        },
+        {
+          "fold": 2,
+          "trainCount": 17,
+          "bestExpiryBars": null,
+          "testDecided": 0,
+          "testWins": 0
+        },
+        {
+          "fold": 3,
+          "trainCount": 21,
+          "bestExpiryBars": null,
+          "testDecided": 0,
+          "testWins": 0
+        },
+        {
+          "fold": 4,
+          "trainCount": 32,
+          "bestExpiryBars": 3,
+          "testDecided": 13,
+          "testWins": 6
         }
       ]
     },
@@ -2983,8 +3100,8 @@
           "symbolId": "BNBUSDT",
           "totalOccurrences": 14,
           "testCount": 11,
-          "testDecided": 10,
-          "testAccuracy": 0.5
+          "testDecided": 11,
+          "testAccuracy": 0.5454545454545454
         },
         {
           "symbolId": "BTCUSDT",
@@ -3004,34 +3121,34 @@
           "symbolId": "SOLUSDT",
           "totalOccurrences": 5,
           "testCount": 4,
-          "testDecided": 1,
-          "testAccuracy": 1
+          "testDecided": 4,
+          "testAccuracy": 0.5
         }
       ],
       "perExpiry": [
         {
           "expiryBars": 2,
           "trainValAccuracy": 0.5714285714285714,
-          "testAccuracy": 0.44,
-          "testDecided": 25
+          "testAccuracy": 0.5333333333333333,
+          "testDecided": 30
         },
         {
           "expiryBars": 3,
-          "trainValAccuracy": 0.4,
-          "testAccuracy": 0.4583333333333333,
-          "testDecided": 24
+          "trainValAccuracy": 0.5714285714285714,
+          "testAccuracy": 0.5161290322580645,
+          "testDecided": 31
         },
         {
           "expiryBars": 5,
-          "trainValAccuracy": 0.6666666666666666,
-          "testAccuracy": 0.5185185185185185,
-          "testDecided": 27
+          "trainValAccuracy": 0.7142857142857143,
+          "testAccuracy": 0.5161290322580645,
+          "testDecided": 31
         },
         {
           "expiryBars": 10,
-          "trainValAccuracy": 0.3333333333333333,
-          "testAccuracy": 0.32142857142857145,
-          "testDecided": 28
+          "trainValAccuracy": 0.2857142857142857,
+          "testAccuracy": 0.3548387096774194,
+          "testDecided": 31
         }
       ],
       "perFold": [
@@ -3061,123 +3178,6 @@
           "trainCount": 32,
           "bestExpiryBars": 5,
           "testDecided": 6,
-          "testWins": 2
-        }
-      ]
-    },
-    {
-      "patternName": "bearish-harami",
-      "setupType": null,
-      "totalOccurrences": 41,
-      "trainValCount": 33,
-      "testCount": 8,
-      "bestExpiryBars": 10,
-      "testAccuracy": 0.25,
-      "testWinCount": 2,
-      "testDecidedCount": 8,
-      "baselineMean": null,
-      "baselineStd": null,
-      "pValue": null,
-      "significant": null,
-      "wilsonLowerBound": 0.07147768885802765,
-      "passesWilsonGate": false,
-      "status": "insufficient-data",
-      "independentCount": null,
-      "independentTestDecided": null,
-      "testAccuracyDeduped": null,
-      "pValueDeduped": null,
-      "independentTestWins": null,
-      "wilsonLowerBoundDeduped": null,
-      "passesWilsonGateDeduped": null,
-      "driftBaseline": null,
-      "requiredWinRate": null,
-      "passesBreakevenGate": null,
-      "significantDeduped": null,
-      "verdict": null,
-      "verdictNote": null,
-      "perSymbol": [
-        {
-          "symbolId": "ETHUSDT",
-          "totalOccurrences": 15,
-          "testCount": 13,
-          "testDecided": 11,
-          "testAccuracy": 0.5454545454545454
-        },
-        {
-          "symbolId": "BTCUSDT",
-          "totalOccurrences": 10,
-          "testCount": 8,
-          "testDecided": 8,
-          "testAccuracy": 0.375
-        },
-        {
-          "symbolId": "BNBUSDT",
-          "totalOccurrences": 9,
-          "testCount": 7,
-          "testDecided": 6,
-          "testAccuracy": 0.16666666666666666
-        },
-        {
-          "symbolId": "SOLUSDT",
-          "totalOccurrences": 7,
-          "testCount": 5,
-          "testDecided": 3,
-          "testAccuracy": 0.6666666666666666
-        }
-      ],
-      "perExpiry": [
-        {
-          "expiryBars": 2,
-          "trainValAccuracy": 0.5714285714285714,
-          "testAccuracy": 0.4482758620689655,
-          "testDecided": 29
-        },
-        {
-          "expiryBars": 3,
-          "trainValAccuracy": 0.5714285714285714,
-          "testAccuracy": 0.45161290322580644,
-          "testDecided": 31
-        },
-        {
-          "expiryBars": 5,
-          "trainValAccuracy": 0.5,
-          "testAccuracy": 0.4838709677419355,
-          "testDecided": 31
-        },
-        {
-          "expiryBars": 10,
-          "trainValAccuracy": 0.7142857142857143,
-          "testAccuracy": 0.42857142857142855,
-          "testDecided": 28
-        }
-      ],
-      "perFold": [
-        {
-          "fold": 1,
-          "trainCount": 8,
-          "bestExpiryBars": null,
-          "testDecided": 0,
-          "testWins": 0
-        },
-        {
-          "fold": 2,
-          "trainCount": 17,
-          "bestExpiryBars": null,
-          "testDecided": 0,
-          "testWins": 0
-        },
-        {
-          "fold": 3,
-          "trainCount": 25,
-          "bestExpiryBars": null,
-          "testDecided": 0,
-          "testWins": 0
-        },
-        {
-          "fold": 4,
-          "trainCount": 33,
-          "bestExpiryBars": 10,
-          "testDecided": 8,
           "testWins": 2
         }
       ]
@@ -3245,21 +3245,21 @@
       "perExpiry": [
         {
           "expiryBars": 1,
-          "trainValAccuracy": 0.6,
-          "testAccuracy": 0.5,
-          "testDecided": 8
+          "trainValAccuracy": 0.7142857142857143,
+          "testAccuracy": 0.5555555555555556,
+          "testDecided": 9
         },
         {
           "expiryBars": 2,
-          "trainValAccuracy": 0.6,
-          "testAccuracy": 0.625,
-          "testDecided": 8
+          "trainValAccuracy": 0.42857142857142855,
+          "testAccuracy": 0.5,
+          "testDecided": 10
         },
         {
           "expiryBars": 3,
           "trainValAccuracy": 0.42857142857142855,
-          "testAccuracy": 0.4444444444444444,
-          "testDecided": 9
+          "testAccuracy": 0.4,
+          "testDecided": 10
         }
       ],
       "perFold": []
@@ -3328,26 +3328,26 @@
         {
           "expiryBars": 5,
           "trainValAccuracy": 1,
-          "testAccuracy": 0.8,
-          "testDecided": 5
+          "testAccuracy": 0.8333333333333334,
+          "testDecided": 6
         },
         {
           "expiryBars": 10,
-          "trainValAccuracy": 0.6,
-          "testAccuracy": 0.6,
-          "testDecided": 5
+          "trainValAccuracy": 0.6666666666666666,
+          "testAccuracy": 0.5,
+          "testDecided": 6
         },
         {
           "expiryBars": 20,
           "trainValAccuracy": 0.5,
-          "testAccuracy": 0.6,
-          "testDecided": 5
+          "testAccuracy": 0.5,
+          "testDecided": 6
         },
         {
           "expiryBars": 30,
           "trainValAccuracy": 0.6666666666666666,
-          "testAccuracy": 0.4,
-          "testDecided": 5
+          "testAccuracy": 0.3333333333333333,
+          "testDecided": 6
         }
       ],
       "perFold": []
@@ -3729,19 +3729,19 @@
           "expiryBars": 1,
           "trainValAccuracy": 0,
           "testAccuracy": 0,
-          "testDecided": 1
+          "testDecided": 2
         },
         {
           "expiryBars": 2,
           "trainValAccuracy": 0,
-          "testAccuracy": 0,
-          "testDecided": 0
+          "testAccuracy": 1,
+          "testDecided": 2
         },
         {
           "expiryBars": 3,
           "trainValAccuracy": 0,
-          "testAccuracy": 0,
-          "testDecided": 1
+          "testAccuracy": 0.5,
+          "testDecided": 2
         },
         {
           "expiryBars": 5,
@@ -3949,8 +3949,8 @@
         {
           "expiryBars": 3,
           "trainValAccuracy": 0,
-          "testAccuracy": 1,
-          "testDecided": 1
+          "testAccuracy": 0.5,
+          "testDecided": 2
         },
         {
           "expiryBars": 5,

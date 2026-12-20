@@ -1,6 +1,6 @@
 # Horizon Audit — EURUSD, GBPUSD, USDJPY, AUDUSD 1m
 
-> Сгенерировано: 2026-10-05T06:02:08.729Z
+> Сгенерировано: 2026-12-20T07:24:05.234Z
 > Период: 2026-03-01 → 2026-09-17
 > Инструменты (пул): EURUSD, GBPUSD, USDJPY, AUDUSD
 > Источник: Deriv WebSocket (1m candles → resampled to 1m)
@@ -11,7 +11,7 @@
 > Wilson-критерий: нижняя граница 95% интервала Уилсона ≥ 0.500 (margin=0)
 > **Вердикт** (схема 2): по ДЕДУПЛИЦИРОВАННЫМ независимым наблюдениям (--dedupe-scope=pool); Holm по дедуплицированному семейству; допуск ('valid') требует нижней границы Уилсона выше max(безубыточность, дрейф-baseline).
 > Выплата (payout): 80% → безубыточная доля выигрышей 55.56%
-> Индикаторы: --indicators=live (18 шт.); версия алгоритма occurrences: 18
+> Индикаторы: --indicators=live (18 шт.); версия алгоритма occurrences: 19
 
 **Загружено**: 783364 1m свечей (суммарно по пулу), 783364 1m свечей после ресэмплинга.
 
@@ -30,46 +30,40 @@
 
 - Паттернов в сетке: 44
 - **Вердикт valid** (дедуп. + Holm + Wilson + безубыточность 55.56%): **0**
-- Вердикт rejected (значимо ХУЖЕ 50% на независимых наблюдениях): 5
+- Вердикт rejected (значимо ХУЖЕ 50% на независимых наблюдениях): 7
 - Значимых вверх по дедуп. (Holm), но не выше безубыточности: 0
 - Значимых вверх по дедуп. (Holm), всего: 0
-- Для сравнения — значимых по СЫРЫМ наблюдениям (Holm, без дедупа): 0; прошли сырой Wilson-гейт: 1
-- Недостаточно данных: 21
+- Для сравнения — значимых по СЫРЫМ наблюдениям (Holm, без дедупа): 0; прошли сырой Wilson-гейт: 0
+- Недостаточно данных: 20
 - Нет срабатываний: 5
-
-### Пересечение критериев
-
-- Прошли оба (формальный + Wilson): 0
-- Только формальный тест: 0
-- Только Wilson-гейт: 1
 
 ## Результаты по паттернам
 
 | Паттерн | Setup | Всего | Σ train по фолдам | Test | Независ. (все) | Независ. test | Лучший expiry | Test acc | p-value | Acc дедуп. | p (дедуп.) | Значим (сырой) | Значим (дедуп.) | Wilson LB | Wilson LB дедуп. | Нужно > | Вердикт | Статус |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| bullish-harami | — | 37 | 31 | 5 | — | — | 2 | 80.0% | — | — | — | — | — | 37.6% | — | — | — | недостаточно данных |
-| liquidity-sweep | reversal-at-key-level | 155 | 262 | 50 | — | — | 1 | 52.0% | — | — | — | — | — | 38.5% | — | — | — | недостаточно данных |
-| marubozu-bullish | — | 470 | 938 | 218 | 415 | 203 | 3 | 51.8% | 0.6355 | 51.2% | 0.7790 | нет | нет | 45.2% | 44.4% | 55.6% | no-evidence (not distinguishable from baseline (deduplicated)) | OK |
-| fvg-rejection | — | 6118 | 12156 | 1549 | 5192 | 1317 | 1 | 50.7% | 0.6114 | 50.9% | 0.5444 | нет | нет | 48.2% | 48.2% | 55.6% | no-evidence (not distinguishable from baseline (deduplicated)) | OK |
-| strong-order-block-reaction | — | 28394 | 56308 | 16021 | 5373 | 1262 | 10 | 50.0% | 0.9496 | 50.3% | 0.8438 | нет | нет | 49.3% | 47.6% | 55.6% | no-evidence (not distinguishable from baseline (deduplicated)) | OK |
-| order-block-nested | — | 2253 | 4635 | 1422 | 883 | 556 | 30 | 49.3% | 0.6144 | 50.2% | 0.9662 | нет | нет | 46.7% | 46.0% | 55.6% | no-evidence (not distinguishable from baseline (deduplicated)) | OK |
-| bullish-engulfing | — | 52 | 40 | 6 | — | — | 1 | 50.0% | — | — | — | — | — | 18.8% | — | — | — | недостаточно данных |
-| pin-bar | — | 419 | 803 | 213 | 374 | 188 | 3 | 49.8% | 1.0000 | — | — | нет | — | 43.1% | — | — | no-evidence (fewer independent observations than the significance threshold) | OK |
-| inside-bar | — | 63997 | 124451 | 14669 | 32655 | 13680 | 1 | 50.2% | 0.6438 | 49.0% | 0.0187 | нет | нет | 49.4% | 48.2% | 55.6% | rejected (significant below baseline (deduplicated)) | OK |
-| harmonic-pattern | — | 7612 | 15882 | 4866 | 693 | 441 | 30 | 51.6% | 0.0304 | 48.8% | 0.6340 | нет | нет | 50.2% | 44.1% | 55.6% | no-evidence (not distinguishable from baseline (deduplicated)) | OK |
-| fvg-return | — | 22932 | 45762 | 6229 | 5725 | 2150 | 1 | 48.4% | 0.0130 | 48.0% | 0.0734 | нет | нет | 47.2% | 45.9% | 55.6% | no-evidence (not distinguishable from baseline (deduplicated)) | OK (значимо ХУЖЕ 50%) |
-| order-block-continuation | — | 7761 | 15759 | 4871 | 3164 | 1878 | 30 | 47.3% | 0.0002 | 48.0% | 0.0835 | нет | нет | 45.9% | 45.7% | 55.6% | no-evidence (not distinguishable from baseline (deduplicated)) | OK (значимо ХУЖЕ 50%) |
-| fvg-sweep-return | — | 1973 | 3993 | 644 | 1565 | 654 | 3 | 48.6% | 0.5030 | 47.9% | 0.2911 | нет | нет | 44.8% | 44.1% | 55.6% | no-evidence (not distinguishable from baseline (deduplicated)) | OK |
-| fvg-nested | — | 3419 | 6781 | 2136 | 1779 | 1077 | 20 | 48.2% | 0.0957 | 47.7% | 0.1435 | нет | нет | 46.1% | 44.8% | 55.6% | no-evidence (not distinguishable from baseline (deduplicated)) | OK |
-| marubozu-bearish | — | 440 | 821 | 164 | — | — | 1 | 47.6% | — | — | — | — | — | 40.1% | — | — | — | недостаточно данных |
-| order-block-breaker | — | 3137 | 6377 | 1820 | 2009 | 1100 | 5 | 47.5% | 0.0369 | 47.5% | 0.0972 | нет | нет | 45.2% | 44.5% | 55.6% | no-evidence (not distinguishable from baseline (deduplicated)) | OK (значимо ХУЖЕ 50%) |
-| fvg-inversion-retest | — | 14673 | 29069 | 4342 | 7289 | 2136 | 1 | 48.2% | 0.0186 | 46.7% | 0.0023 | нет | нет | 46.7% | 44.6% | 55.6% | rejected (significant below baseline (deduplicated)) | OK (значимо ХУЖЕ 50%) |
-| mean-reversion | — | 332 | 684 | 218 | 292 | 196 | 15 | 45.9% | 0.2495 | — | — | нет | — | 39.4% | — | — | no-evidence (fewer independent observations than the significance threshold) | OK |
-| impulse-breakout | — | 17112 | 33949 | 7510 | 11052 | 4695 | 2 | 45.1% | 0.0000 | 45.9% | 0.0000 | нет | нет | 43.9% | 44.4% | 55.6% | rejected (significant below baseline (deduplicated)) | OK (значимо ХУЖЕ 50%) |
-| fvg-breaker-block | — | 3123 | 6242 | 1547 | 2266 | 1113 | 5 | 47.1% | 0.0221 | 45.6% | 0.0033 | нет | нет | 44.6% | 42.6% | 55.6% | rejected (significant below baseline (deduplicated)) | OK (значимо ХУЖЕ 50%) |
-| fvg-htf-mss | — | 456 | 953 | 220 | 424 | 247 | 1 | 44.5% | 0.1208 | 43.7% | 0.0561 | нет | нет | 38.1% | 37.7% | 55.6% | no-evidence (not distinguishable from baseline (deduplicated)) | OK |
-| bearish-engulfing | — | 63 | 86 | 14 | — | — | 1 | 42.9% | — | — | — | — | — | 21.4% | — | — | — | недостаточно данных |
-| consolidation-breakout | — | 2336 | 4471 | 918 | 1817 | 765 | 2 | 43.0% | 0.0000 | 40.8% | 0.0000 | нет | нет | 39.9% | 37.4% | 55.6% | rejected (significant below baseline (deduplicated)) | OK (значимо ХУЖЕ 50%) |
+| bullish-harami | — | 37 | 31 | 6 | — | — | 2 | 83.3% | — | — | — | — | — | 43.6% | — | — | — | недостаточно данных |
+| liquidity-sweep | reversal-at-key-level | 155 | 262 | 97 | — | — | 1 | 51.5% | — | — | — | — | — | 41.7% | — | — | — | недостаточно данных |
+| strong-order-block-reaction | — | 28395 | 56309 | 22333 | 5373 | 4170 | 10 | 50.0% | 0.9573 | 50.5% | 0.5055 | нет | нет | 49.4% | 49.0% | 55.6% | no-evidence (not distinguishable from baseline (deduplicated)) | OK |
+| fvg-sweep-return | — | 1973 | 3993 | 1455 | 1565 | 1170 | 3 | 48.9% | 0.4316 | 49.3% | 0.6610 | нет | нет | 46.4% | 46.5% | 55.6% | no-evidence (not distinguishable from baseline (deduplicated)) | OK |
+| order-block-continuation | — | 7761 | 15759 | 6107 | 3164 | 2518 | 30 | 48.6% | 0.0260 | 48.8% | 0.2397 | нет | нет | 47.3% | 46.9% | 55.6% | no-evidence (not distinguishable from baseline (deduplicated)) | OK (значимо ХУЖЕ 50%) |
+| inside-bar | — | 63998 | 124452 | 49534 | 32654 | 25159 | 5 | 48.3% | 0.0000 | 48.6% | 0.0000 | нет | нет | 47.9% | 48.0% | 55.6% | rejected (significant below baseline (deduplicated)) | OK (значимо ХУЖЕ 50%) |
+| order-block-nested | — | 2261 | 4643 | 1707 | 885 | 681 | 30 | 49.5% | 0.6986 | 48.6% | 0.4904 | нет | нет | 47.1% | 44.9% | 55.6% | no-evidence (not distinguishable from baseline (deduplicated)) | OK |
+| fvg-inversion-retest | — | 14673 | 29069 | 10862 | 7289 | 5303 | 1 | 49.1% | 0.0562 | 48.5% | 0.0344 | нет | нет | 48.1% | 47.2% | 55.6% | rejected (significant below baseline (deduplicated)) | OK |
+| fvg-nested | — | 3416 | 6778 | 2736 | 1779 | 1399 | 20 | 48.9% | 0.2593 | 48.5% | 0.2849 | нет | нет | 47.0% | 45.9% | 55.6% | no-evidence (not distinguishable from baseline (deduplicated)) | OK |
+| fvg-rejection | — | 6118 | 12156 | 4515 | 5192 | 3827 | 1 | 48.4% | 0.0346 | 48.4% | 0.0486 | нет | нет | 47.0% | 46.8% | 55.6% | rejected (significant below baseline (deduplicated)) | OK (значимо ХУЖЕ 50%) |
+| bearish-engulfing | — | 63 | 86 | 29 | — | — | 5 | 48.3% | — | — | — | — | — | 31.4% | — | — | — | недостаточно данных |
+| marubozu-bullish | — | 470 | 938 | 352 | 415 | 313 | 2 | 49.1% | 0.7899 | 47.9% | 0.4977 | нет | нет | 44.0% | 42.4% | 55.6% | no-evidence (not distinguishable from baseline (deduplicated)) | OK |
+| fvg-htf-mss | — | 457 | 954 | 356 | 425 | 331 | 20 | 47.5% | 0.3676 | 47.7% | 0.4416 | нет | нет | 42.3% | 42.4% | 55.6% | no-evidence (not distinguishable from baseline (deduplicated)) | OK |
+| pin-bar | — | 418 | 802 | 332 | 373 | 296 | 3 | 49.7% | 0.9562 | 47.6% | 0.4499 | нет | нет | 44.4% | 42.0% | 55.6% | no-evidence (not distinguishable from baseline (deduplicated)) | OK |
+| order-block-breaker | — | 3137 | 6377 | 2421 | 2009 | 1553 | 20 | 48.0% | 0.0464 | 47.5% | 0.0538 | нет | нет | 46.0% | 45.0% | 55.6% | no-evidence (not distinguishable from baseline (deduplicated)) | OK (значимо ХУЖЕ 50%) |
+| fvg-return | — | 22937 | 45767 | 16939 | 5726 | 4309 | 1 | 48.3% | 0.0000 | 47.5% | 0.0011 | нет | нет | 47.6% | 46.0% | 55.6% | rejected (significant below baseline (deduplicated)) | OK (значимо ХУЖЕ 50%) |
+| marubozu-bearish | — | 440 | 821 | 334 | 381 | 286 | 1 | 46.7% | 0.2505 | 47.2% | 0.3751 | нет | нет | 41.4% | 41.5% | 55.6% | no-evidence (not distinguishable from baseline (deduplicated)) | OK |
+| harmonic-pattern | — | 7602 | 15872 | 5879 | 692 | 541 | 30 | 51.1% | 0.0851 | 47.1% | 0.1971 | нет | нет | 49.9% | 43.0% | 55.6% | no-evidence (not distinguishable from baseline (deduplicated)) | OK |
+| fvg-breaker-block | — | 3123 | 6242 | 2407 | 2266 | 1743 | 5 | 47.1% | 0.0043 | 46.5% | 0.0035 | нет | нет | 45.1% | 44.1% | 55.6% | rejected (significant below baseline (deduplicated)) | OK (значимо ХУЖЕ 50%) |
+| impulse-breakout | — | 17112 | 33949 | 13213 | 11053 | 8496 | 2 | 45.5% | 0.0000 | 46.1% | 0.0000 | нет | нет | 44.7% | 45.1% | 55.6% | rejected (significant below baseline (deduplicated)) | OK (значимо ХУЖЕ 50%) |
+| mean-reversion | — | 331 | 683 | 262 | 291 | 237 | 15 | 45.0% | 0.1223 | 45.6% | 0.1938 | нет | нет | 39.1% | 39.3% | 55.6% | no-evidence (not distinguishable from baseline (deduplicated)) | OK |
+| consolidation-breakout | — | 2336 | 4471 | 1853 | 1817 | 1444 | 2 | 44.7% | 0.0000 | 44.3% | 0.0000 | нет | нет | 42.4% | 41.8% | 55.6% | rejected (significant below baseline (deduplicated)) | OK (значимо ХУЖЕ 50%) |
+| bullish-engulfing | — | 52 | 40 | 12 | — | — | 1 | 41.7% | — | — | — | — | — | 19.3% | — | — | — | недостаточно данных |
 | macd-deceleration-continuation | — | 13 | 3 | 10 | — | — | — | — | — | — | — | — | — | — | — | — | — | недостаточно данных |
 | piercing-line | — | 3 | 1 | 2 | — | — | — | — | — | — | — | — | — | — | — | — | — | недостаточно данных |
 | bearish-harami | — | 22 | 4 | 18 | — | — | — | — | — | — | — | — | — | — | — | — | — | недостаточно данных |
@@ -101,9 +95,9 @@
 | Этап (кандидат дошёл до) | Дошло | % от вызовов | Отсеяно на этом гейте |
 |---|---|---|---|
 | 00-evaluated | 781244 | 100.000% | — |
-| 01-trend | 126550 | 16.199% | 654694 |
-| 02-candle-a | 24494 | 3.135% | 102056 |
-| 03-doji | 1619 | 0.207% | 22875 |
+| 01-trend | 126549 | 16.198% | 654695 |
+| 02-candle-a | 24492 | 3.135% | 102057 |
+| 03-doji | 1619 | 0.207% | 22873 |
 | 04-gaps-and-candle-c | 9 | 0.001% | 1610 |
 | 05-session | 5 | 0.001% | 4 |
 | 06-volume | 5 | 0.001% | 0 |
@@ -114,9 +108,9 @@
 | Этап (кандидат дошёл до) | Дошло | % от вызовов | Отсеяно на этом гейте |
 |---|---|---|---|
 | 00-evaluated | 781244 | 100.000% | — |
-| 01-trend | 129908 | 16.628% | 651336 |
-| 02-candle-a | 25015 | 3.202% | 104893 |
-| 03-doji | 1681 | 0.215% | 23334 |
+| 01-trend | 129907 | 16.628% | 651337 |
+| 02-candle-a | 25014 | 3.202% | 104893 |
+| 03-doji | 1681 | 0.215% | 23333 |
 | 04-gaps-and-candle-c | 5 | 0.001% | 1676 |
 | 05-session | 2 | 0.000% | 3 |
 | 06-volume | 2 | 0.000% | 0 |
@@ -127,21 +121,21 @@
 | Этап (кандидат дошёл до) | Дошло | % от вызовов | Отсеяно на этом гейте |
 |---|---|---|---|
 | 00-evaluated | 781244 | 100.000% | — |
-| 01-trend | 126550 | 16.199% | 654694 |
-| 02-session | 77729 | 9.949% | 48821 |
-| 03-candle1 | 5161 | 0.661% | 72568 |
-| 04-consolidation | 11 | 0.001% | 5150 |
+| 01-trend | 126549 | 16.198% | 654695 |
+| 02-session | 77728 | 9.949% | 48821 |
+| 03-candle1 | 5160 | 0.660% | 72568 |
+| 04-consolidation | 11 | 0.001% | 5149 |
 
 ### hammer
 
 | Этап (кандидат дошёл до) | Дошло | % от вызовов | Отсеяно на этом гейте |
 |---|---|---|---|
 | 00-evaluated | 781244 | 100.000% | — |
-| 01-context | 452440 | 57.913% | 328804 |
-| 02-session | 271034 | 34.693% | 181406 |
-| 03-rsi | 78258 | 10.017% | 192776 |
-| 04-geometry | 2938 | 0.376% | 75320 |
-| 05-confirmation | 747 | 0.096% | 2191 |
+| 01-context | 452433 | 57.912% | 328811 |
+| 02-session | 271027 | 34.692% | 181406 |
+| 03-rsi | 78260 | 10.017% | 192767 |
+| 04-geometry | 2941 | 0.376% | 75319 |
+| 05-confirmation | 747 | 0.096% | 2194 |
 | 06-confidence | 8 | 0.001% | 739 |
 
 ### hanging-man
@@ -149,9 +143,9 @@
 | Этап (кандидат дошёл до) | Дошло | % от вызовов | Отсеяно на этом гейте |
 |---|---|---|---|
 | 00-evaluated | 781244 | 100.000% | — |
-| 01-context | 456408 | 58.421% | 324836 |
-| 02-session | 275464 | 35.260% | 180944 |
-| 03-rsi | 82691 | 10.585% | 192773 |
+| 01-context | 456414 | 58.421% | 324830 |
+| 02-session | 275461 | 35.259% | 180953 |
+| 03-rsi | 82691 | 10.585% | 192770 |
 | 04-geometry | 3105 | 0.397% | 79586 |
 | 05-confirmation | 729 | 0.093% | 2376 |
 | 06-confidence | 6 | 0.001% | 723 |
@@ -161,11 +155,11 @@
 | Этап (кандидат дошёл до) | Дошло | % от вызовов | Отсеяно на этом гейте |
 |---|---|---|---|
 | 00-evaluated | 781244 | 100.000% | — |
-| 01-context | 452440 | 57.913% | 328804 |
-| 02-session | 271034 | 34.693% | 181406 |
-| 03-rsi | 78258 | 10.017% | 192776 |
-| 04-geometry | 3047 | 0.390% | 75211 |
-| 05-confirmation | 736 | 0.094% | 2311 |
+| 01-context | 452433 | 57.912% | 328811 |
+| 02-session | 271027 | 34.692% | 181406 |
+| 03-rsi | 78260 | 10.017% | 192767 |
+| 04-geometry | 3050 | 0.390% | 75210 |
+| 05-confirmation | 736 | 0.094% | 2314 |
 | 06-confidence | 8 | 0.001% | 728 |
 
 ### liquidity-sweep
@@ -174,8 +168,8 @@
 |---|---|---|---|
 | 00-evaluated | 781244 | 100.000% | — |
 | 01-indicators | 781244 | 100.000% | 0 |
-| 02-sweep-geometry | 55571 | 7.113% | 725673 |
-| 02b-rejection | 42950 | 5.498% | 12621 |
+| 02-sweep-geometry | 55572 | 7.113% | 725672 |
+| 02b-rejection | 42950 | 5.498% | 12622 |
 | 03-context | 27470 | 3.516% | 15480 |
 | 04-depth | 27418 | 3.510% | 52 |
 | 05-volume | 27418 | 3.510% | 0 |
@@ -187,8 +181,8 @@
 |---|---|---|---|
 | 00-evaluated | 1562329 | 100.000% | — |
 | 01-indicators | 1562329 | 100.000% | 0 |
-| 02-sweep-geometry | 111135 | 7.113% | 1451194 |
-| 02b-rejection | 85900 | 5.498% | 25235 |
+| 02-sweep-geometry | 111137 | 7.114% | 1451192 |
+| 02b-rejection | 85900 | 5.498% | 25237 |
 | 03-context | 65169 | 4.171% | 20731 |
 | 04-depth | 64972 | 4.159% | 197 |
 | 05-volume | 64972 | 4.159% | 0 |
@@ -212,14 +206,14 @@
 | Этап (кандидат дошёл до) | Дошло | % от вызовов | Отсеяно на этом гейте |
 |---|---|---|---|
 | 00-evaluated | 781244 | 100.000% | — |
-| 01-trend | 523537 | 67.013% | 257707 |
-| 02-histogram-flip | 36220 | 4.636% | 487317 |
-| 03-flip-direction | 13953 | 1.786% | 22267 |
-| 04-old-series | 5446 | 0.697% | 8507 |
+| 01-trend | 523540 | 67.014% | 257704 |
+| 02-histogram-flip | 36221 | 4.636% | 487319 |
+| 03-flip-direction | 13952 | 1.786% | 22269 |
+| 04-old-series | 5446 | 0.697% | 8506 |
 | 05-decay | 156 | 0.020% | 5290 |
 | 06-pause-candle | 112 | 0.014% | 44 |
-| 07-rsi-adx | 59 | 0.008% | 53 |
-| 08-confidence | 13 | 0.002% | 46 |
+| 07-rsi-adx | 58 | 0.007% | 54 |
+| 08-confidence | 13 | 0.002% | 45 |
 
 ### mean-reversion
 
@@ -228,19 +222,19 @@
 | 00-evaluated | 781244 | 100.000% | — |
 | 01-indicators | 781244 | 100.000% | 0 |
 | 02-no-bos-block | 778931 | 99.704% | 2313 |
-| 03-adx | 458618 | 58.704% | 320313 |
-| 04-bar-geometry | 54567 | 6.985% | 404051 |
-| 05-band-exit-rsi | 1454 | 0.186% | 53113 |
-| 06-confidence | 332 | 0.042% | 1122 |
+| 03-adx | 458582 | 58.699% | 320349 |
+| 04-bar-geometry | 54561 | 6.984% | 404021 |
+| 05-band-exit-rsi | 1453 | 0.186% | 53108 |
+| 06-confidence | 331 | 0.042% | 1122 |
 
 ### rising-three-methods
 
 | Этап (кандидат дошёл до) | Дошло | % от вызовов | Отсеяно на этом гейте |
 |---|---|---|---|
 | 00-evaluated | 781244 | 100.000% | — |
-| 01-trend | 129910 | 16.629% | 651334 |
-| 02-session | 81040 | 10.373% | 48870 |
-| 03-candle1 | 5352 | 0.685% | 75688 |
+| 01-trend | 129909 | 16.628% | 651335 |
+| 02-session | 81038 | 10.373% | 48871 |
+| 03-candle1 | 5352 | 0.685% | 75686 |
 | 04-consolidation | 13 | 0.002% | 5339 |
 | 05-candle5 | 1 | 0.000% | 12 |
 | 06-volume | 1 | 0.000% | 0 |
@@ -254,11 +248,11 @@
 | Этап (кандидат дошёл до) | Дошло | % от вызовов | Отсеяно на этом гейте |
 |---|---|---|---|
 | 00-evaluated | 781244 | 100.000% | — |
-| 01-context | 456408 | 58.421% | 324836 |
-| 02-session | 257007 | 32.897% | 199401 |
-| 03-rsi | 82121 | 10.512% | 174886 |
-| 04-geometry | 3147 | 0.403% | 78974 |
-| 05-confirmation | 782 | 0.100% | 2365 |
+| 01-context | 456414 | 58.421% | 324830 |
+| 02-session | 257010 | 32.898% | 199404 |
+| 03-rsi | 82121 | 10.512% | 174889 |
+| 04-geometry | 3148 | 0.403% | 78973 |
+| 05-confirmation | 782 | 0.100% | 2366 |
 | 06-confidence | 6 | 0.001% | 776 |
 
 ### tweezer-bottom
@@ -268,10 +262,10 @@
 | 00-evaluated | 781244 | 100.000% | — |
 | 01-twin-extreme | 780613 | 99.919% | 631 |
 | 02-body-direction | 360508 | 46.145% | 420105 |
-| 03-trend-context | 207925 | 26.615% | 152583 |
-| 04-session | 126400 | 16.179% | 81525 |
-| 05-rsi | 67612 | 8.654% | 58788 |
-| 06-confirmation | 32155 | 4.116% | 35457 |
+| 03-trend-context | 207918 | 26.614% | 152590 |
+| 04-session | 126392 | 16.178% | 81526 |
+| 05-rsi | 67605 | 8.654% | 58787 |
+| 06-confirmation | 32154 | 4.116% | 35451 |
 
 ### tweezer-top
 
@@ -280,10 +274,10 @@
 | 00-evaluated | 781244 | 100.000% | — |
 | 01-twin-extreme | 780662 | 99.926% | 582 |
 | 02-body-direction | 357951 | 45.818% | 422711 |
-| 03-trend-context | 208398 | 26.675% | 149553 |
-| 04-session | 127312 | 16.296% | 81086 |
-| 05-rsi | 69732 | 8.926% | 57580 |
-| 06-confirmation | 32764 | 4.194% | 36968 |
+| 03-trend-context | 208403 | 26.676% | 149548 |
+| 04-session | 127311 | 16.296% | 81092 |
+| 05-rsi | 69731 | 8.926% | 57580 |
+| 06-confirmation | 32763 | 4.194% | 36968 |
 
 
 > D3 (промт "Исправление по воронке гейтов", п.6-7): `htf-seen-*`/`htf-pass-*` — сколько кандидатов hammer-семейства дошло до финальной проверки confidence и сколько из них её прошло, в разбивке по классу множителя `htfAlignment()` (1.00-bos / 0.75-choch / 0.40-range / other=0.5). `05a-band-exit-only-*`/`05b-band-exit-and-rsi-*` — та же геометрия mean-reversion (вышел за полосу BB и вернулся), раздельно БЕЗ требования по RSI(7) и С ним — раньше это была одна склеенная стадия `05-band-exit-rsi`. Чисто измерительные счётчики, ни на что не влияют.
@@ -292,10 +286,10 @@
 
 | Счётчик | Значение |
 |---|---|
-| falling-three-methods:04-fail-at-candle-2 | 4825 |
+| falling-three-methods:04-fail-at-candle-2 | 4824 |
 | falling-three-methods:04-fail-at-candle-3 | 279 |
 | falling-three-methods:04-fail-at-candle-4 | 46 |
-| falling-three-methods:04-fail-body-vs-avg | 4103 |
+| falling-three-methods:04-fail-body-vs-avg | 4102 |
 | falling-three-methods:04-fail-range-breach | 1047 |
 | hammer:htf-pass-0.40-range | 3 |
 | hammer:htf-pass-other | 5 |
@@ -306,26 +300,26 @@
 | hanging-man:htf-seen-0.40-range | 228 |
 | hanging-man:htf-seen-other | 501 |
 | htf-baseline:bars | 781244 |
-| htf-baseline:buy-0.40-range | 263643 |
+| htf-baseline:buy-0.40-range | 263642 |
 | htf-baseline:buy-0.75-choch | 9005 |
-| htf-baseline:buy-1.00-bos | 9937 |
+| htf-baseline:buy-1.00-bos | 9938 |
 | htf-baseline:buy-other | 498659 |
-| htf-baseline:flag-bos | 37794 |
+| htf-baseline:flag-bos | 37796 |
 | htf-baseline:flag-choch | 17236 |
-| htf-baseline:sell-0.40-range | 263643 |
+| htf-baseline:sell-0.40-range | 263642 |
 | htf-baseline:sell-0.75-choch | 8231 |
-| htf-baseline:sell-1.00-bos | 9959 |
+| htf-baseline:sell-1.00-bos | 9960 |
 | htf-baseline:sell-other | 499411 |
 | htf-baseline:trend-down | 258131 |
-| htf-baseline:trend-range | 263643 |
-| htf-baseline:trend-up | 259470 |
+| htf-baseline:trend-range | 263642 |
+| htf-baseline:trend-up | 259471 |
 | inverted-hammer:htf-pass-0.40-range | 3 |
 | inverted-hammer:htf-pass-other | 5 |
 | inverted-hammer:htf-seen-0.40-range | 230 |
 | inverted-hammer:htf-seen-other | 506 |
 | macd-deceleration-continuation:04-series-len-4 | 891 |
-| macd-deceleration-continuation:04-series-len-5 | 637 |
-| macd-deceleration-continuation:04-series-len-6 | 500 |
+| macd-deceleration-continuation:04-series-len-5 | 638 |
+| macd-deceleration-continuation:04-series-len-6 | 499 |
 | macd-deceleration-continuation:04-series-len-7 | 513 |
 | macd-deceleration-continuation:04-series-len-8+ | 2905 |
 | macd-deceleration-continuation:05-fail-chain-step-1 | 2769 |
@@ -345,20 +339,20 @@
 | macd-deceleration-continuation:08pre-confidence-0.70 | 1 |
 | macd-deceleration-continuation:08pre-fail-confidence | 14 |
 | macd-deceleration-continuation:08pre-fail-fib-786 | 29 |
-| macd-deceleration-continuation:08pre-fail-news-atr | 3 |
-| mean-reversion:05a-band-exit-only-buy | 3326 |
+| macd-deceleration-continuation:08pre-fail-news-atr | 2 |
+| mean-reversion:05a-band-exit-only-buy | 3324 |
 | mean-reversion:05a-band-exit-only-sell | 3173 |
-| mean-reversion:05b-band-exit-and-rsi-buy | 742 |
+| mean-reversion:05b-band-exit-and-rsi-buy | 741 |
 | mean-reversion:05b-band-exit-and-rsi-sell | 712 |
 | mean-reversion:05c-band-walk-blocked-buy | 746 |
 | mean-reversion:05c-band-walk-blocked-sell | 720 |
-| mean-reversion:05d-htf-against-buy | 1028 |
+| mean-reversion:05d-htf-against-buy | 1027 |
 | mean-reversion:05d-htf-against-sell | 1033 |
 | mean-reversion:06pre-base-0.1 | 16 |
 | mean-reversion:06pre-base-0.2 | 137 |
 | mean-reversion:06pre-base-0.3 | 303 |
 | mean-reversion:06pre-base-0.4 | 325 |
-| mean-reversion:06pre-base-0.5 | 289 |
+| mean-reversion:06pre-base-0.5 | 288 |
 | mean-reversion:06pre-base-0.6 | 221 |
 | mean-reversion:06pre-base-0.7 | 96 |
 | mean-reversion:06pre-base-0.8 | 45 |
@@ -369,12 +363,12 @@
 | mean-reversion:06pre-confidence-0.3 | 260 |
 | mean-reversion:06pre-confidence-0.4 | 252 |
 | mean-reversion:06pre-confidence-0.5 | 166 |
-| mean-reversion:06pre-confidence-0.6 | 176 |
+| mean-reversion:06pre-confidence-0.6 | 175 |
 | mean-reversion:06pre-confidence-0.7 | 112 |
 | mean-reversion:06pre-confidence-0.8 | 70 |
 | mean-reversion:06pre-confidence-0.9 | 34 |
 | mean-reversion:06pre-confidence-1.0 | 37 |
-| mean-reversion:06pre-idealFlat-false | 1312 |
+| mean-reversion:06pre-idealFlat-false | 1311 |
 | mean-reversion:06pre-idealFlat-true | 142 |
 | rising-three-methods:04-fail-at-candle-2 | 4999 |
 | rising-three-methods:04-fail-at-candle-3 | 301 |
@@ -386,61 +380,61 @@
 | shooting-star:htf-seen-0.40-range | 247 |
 | shooting-star:htf-seen-other | 535 |
 | tweezer-bottom:07pre-confidence-0.1 | 15474 |
-| tweezer-bottom:07pre-confidence-0.2 | 16659 |
+| tweezer-bottom:07pre-confidence-0.2 | 16658 |
 | tweezer-bottom:07pre-confidence-0.3 | 15 |
 | tweezer-bottom:07pre-confidence-0.4 | 7 |
 | tweezer-bottom:07pre-confidence-volneutral-0.1 | 12743 |
-| tweezer-bottom:07pre-confidence-volneutral-0.2 | 19197 |
+| tweezer-bottom:07pre-confidence-volneutral-0.2 | 19196 |
 | tweezer-bottom:07pre-confidence-volneutral-0.3 | 206 |
 | tweezer-bottom:07pre-confidence-volneutral-0.4 | 9 |
-| tweezer-bottom:07pre-confirm-strong | 23203 |
-| tweezer-bottom:07pre-confirm-weak | 8952 |
+| tweezer-bottom:07pre-confirm-strong | 23200 |
+| tweezer-bottom:07pre-confirm-weak | 8954 |
 | tweezer-bottom:07pre-htf-0.40-range | 10418 |
 | tweezer-bottom:07pre-htf-0.75-choch | 14 |
 | tweezer-bottom:07pre-htf-1.00-bos | 12 |
-| tweezer-bottom:07pre-htf-other | 21711 |
+| tweezer-bottom:07pre-htf-other | 21710 |
 | tweezer-bottom:07pre-joint-htf0.40-range+rsi-30-35 | 636 |
 | tweezer-bottom:07pre-joint-htf0.40-range+rsi-35-50 | 9530 |
 | tweezer-bottom:07pre-joint-htf0.40-range+rsi-lt30 | 252 |
 | tweezer-bottom:07pre-joint-htf0.75-choch+rsi-35-50 | 14 |
 | tweezer-bottom:07pre-joint-htf1.00-bos+rsi-35-50 | 12 |
-| tweezer-bottom:07pre-joint-htfother+rsi-30-35 | 1390 |
-| tweezer-bottom:07pre-joint-htfother+rsi-35-50 | 19715 |
+| tweezer-bottom:07pre-joint-htfother+rsi-30-35 | 1391 |
+| tweezer-bottom:07pre-joint-htfother+rsi-35-50 | 19713 |
 | tweezer-bottom:07pre-joint-htfother+rsi-lt30 | 606 |
-| tweezer-bottom:07pre-passes-actual-false | 32155 |
-| tweezer-bottom:07pre-passes-volneutral-false | 32155 |
-| tweezer-bottom:07pre-rsi-30-35 | 2026 |
-| tweezer-bottom:07pre-rsi-35-50 | 29271 |
+| tweezer-bottom:07pre-passes-actual-false | 32154 |
+| tweezer-bottom:07pre-passes-volneutral-false | 32154 |
+| tweezer-bottom:07pre-rsi-30-35 | 2027 |
+| tweezer-bottom:07pre-rsi-35-50 | 29269 |
 | tweezer-bottom:07pre-rsi-lt30 | 858 |
-| tweezer-bottom:07pre-volume-none | 32155 |
-| tweezer-top:07pre-confidence-0.1 | 15792 |
+| tweezer-bottom:07pre-volume-none | 32154 |
+| tweezer-top:07pre-confidence-0.1 | 15791 |
 | tweezer-top:07pre-confidence-0.2 | 16957 |
 | tweezer-top:07pre-confidence-0.3 | 10 |
 | tweezer-top:07pre-confidence-0.4 | 5 |
 | tweezer-top:07pre-confidence-volneutral-0.1 | 12947 |
-| tweezer-top:07pre-confidence-volneutral-0.2 | 19600 |
+| tweezer-top:07pre-confidence-volneutral-0.2 | 19599 |
 | tweezer-top:07pre-confidence-volneutral-0.3 | 212 |
 | tweezer-top:07pre-confidence-volneutral-0.4 | 5 |
 | tweezer-top:07pre-confirm-strong | 23522 |
-| tweezer-top:07pre-confirm-weak | 9242 |
+| tweezer-top:07pre-confirm-weak | 9241 |
 | tweezer-top:07pre-htf-0.40-range | 10638 |
 | tweezer-top:07pre-htf-0.75-choch | 14 |
 | tweezer-top:07pre-htf-1.00-bos | 5 |
-| tweezer-top:07pre-htf-other | 22107 |
+| tweezer-top:07pre-htf-other | 22106 |
 | tweezer-top:07pre-joint-htf0.40-range+rsi-50-65 | 9687 |
 | tweezer-top:07pre-joint-htf0.40-range+rsi-65-70 | 690 |
 | tweezer-top:07pre-joint-htf0.40-range+rsi-gt70 | 261 |
 | tweezer-top:07pre-joint-htf0.75-choch+rsi-50-65 | 14 |
 | tweezer-top:07pre-joint-htf1.00-bos+rsi-50-65 | 5 |
-| tweezer-top:07pre-joint-htfother+rsi-50-65 | 19906 |
+| tweezer-top:07pre-joint-htfother+rsi-50-65 | 19905 |
 | tweezer-top:07pre-joint-htfother+rsi-65-70 | 1577 |
 | tweezer-top:07pre-joint-htfother+rsi-gt70 | 624 |
-| tweezer-top:07pre-passes-actual-false | 32764 |
-| tweezer-top:07pre-passes-volneutral-false | 32764 |
-| tweezer-top:07pre-rsi-50-65 | 29612 |
+| tweezer-top:07pre-passes-actual-false | 32763 |
+| tweezer-top:07pre-passes-volneutral-false | 32763 |
+| tweezer-top:07pre-rsi-50-65 | 29611 |
 | tweezer-top:07pre-rsi-65-70 | 2267 |
 | tweezer-top:07pre-rsi-gt70 | 885 |
-| tweezer-top:07pre-volume-none | 32764 |
+| tweezer-top:07pre-volume-none | 32763 |
 
 ## Разбивка по инструментам
 
@@ -448,208 +442,208 @@
 
 | Инструмент | Всего | Test | Test decided | Test accuracy |
 |---|---|---|---|---|
-| USDJPY | 12 | 11 | 5 | 100.0% |
-| GBPUSD | 9 | 9 | 4 | 75.0% |
-| EURUSD | 8 | 4 | 2 | 100.0% |
-| AUDUSD | 8 | 7 | 3 | 100.0% |
+| USDJPY | 12 | 11 | 11 | 63.6% |
+| GBPUSD | 9 | 9 | 9 | 88.9% |
+| EURUSD | 8 | 4 | 4 | 75.0% |
+| AUDUSD | 8 | 7 | 5 | 80.0% |
 
 ### liquidity-sweep (reversal-at-key-level)
 
 | Инструмент | Всего | Test | Test decided | Test accuracy |
 |---|---|---|---|---|
-| USDJPY | 59 | 51 | 20 | 40.0% |
-| EURUSD | 35 | 26 | 15 | 46.7% |
-| GBPUSD | 33 | 25 | 12 | 50.0% |
-| AUDUSD | 28 | 27 | 8 | 87.5% |
-
-### marubozu-bullish
-
-| Инструмент | Всего | Test | Test decided | Test accuracy |
-|---|---|---|---|---|
-| USDJPY | 155 | 123 | 77 | 55.8% |
-| AUDUSD | 115 | 95 | 46 | 43.5% |
-| GBPUSD | 114 | 85 | 55 | 61.8% |
-| EURUSD | 86 | 66 | 49 | 46.9% |
-
-### fvg-rejection
-
-| Инструмент | Всего | Test | Test decided | Test accuracy |
-|---|---|---|---|---|
-| USDJPY | 1584 | 1251 | 448 | 52.5% |
-| EURUSD | 1542 | 1217 | 381 | 48.6% |
-| GBPUSD | 1508 | 1213 | 402 | 53.7% |
-| AUDUSD | 1484 | 1197 | 318 | 46.9% |
+| USDJPY | 59 | 51 | 48 | 50.0% |
+| EURUSD | 35 | 26 | 25 | 40.0% |
+| GBPUSD | 33 | 25 | 25 | 56.0% |
+| AUDUSD | 28 | 27 | 26 | 65.4% |
 
 ### strong-order-block-reaction
 
 | Инструмент | Всего | Test | Test decided | Test accuracy |
 |---|---|---|---|---|
-| AUDUSD | 7248 | 5843 | 3872 | 50.4% |
-| GBPUSD | 7079 | 5660 | 4119 | 48.6% |
-| EURUSD | 7048 | 5606 | 3925 | 50.8% |
-| USDJPY | 7019 | 5689 | 4105 | 50.5% |
-
-### order-block-nested
-
-| Инструмент | Всего | Test | Test decided | Test accuracy |
-|---|---|---|---|---|
-| EURUSD | 635 | 510 | 432 | 53.7% |
-| GBPUSD | 565 | 432 | 378 | 54.2% |
-| AUDUSD | 545 | 429 | 352 | 40.9% |
-| USDJPY | 508 | 349 | 286 | 50.7% |
-
-### bullish-engulfing
-
-| Инструмент | Всего | Test | Test decided | Test accuracy |
-|---|---|---|---|---|
-| AUDUSD | 17 | 15 | 5 | 40.0% |
-| GBPUSD | 12 | 8 | 3 | 33.3% |
-| USDJPY | 12 | 11 | 5 | 80.0% |
-| EURUSD | 11 | 9 | 5 | 0.0% |
-
-### pin-bar
-
-| Инструмент | Всего | Test | Test decided | Test accuracy |
-|---|---|---|---|---|
-| USDJPY | 123 | 96 | 56 | 50.0% |
-| AUDUSD | 110 | 91 | 55 | 47.3% |
-| GBPUSD | 97 | 83 | 55 | 52.7% |
-| EURUSD | 89 | 74 | 47 | 48.9% |
-
-### inside-bar
-
-| Инструмент | Всего | Test | Test decided | Test accuracy |
-|---|---|---|---|---|
-| USDJPY | 16452 | 13252 | 4491 | 49.5% |
-| EURUSD | 16437 | 13348 | 3407 | 49.4% |
-| AUDUSD | 16043 | 13225 | 2912 | 51.5% |
-| GBPUSD | 15065 | 12226 | 3859 | 50.8% |
-
-### harmonic-pattern
-
-| Инструмент | Всего | Test | Test decided | Test accuracy |
-|---|---|---|---|---|
-| USDJPY | 2165 | 1584 | 1267 | 52.2% |
-| AUDUSD | 1969 | 1553 | 1272 | 55.3% |
-| EURUSD | 1815 | 1440 | 1187 | 51.5% |
-| GBPUSD | 1663 | 1386 | 1140 | 46.8% |
-
-### fvg-return
-
-| Инструмент | Всего | Test | Test decided | Test accuracy |
-|---|---|---|---|---|
-| GBPUSD | 6008 | 4827 | 1742 | 48.7% |
-| USDJPY | 5902 | 4629 | 1819 | 49.5% |
-| EURUSD | 5735 | 4598 | 1430 | 48.3% |
-| AUDUSD | 5287 | 4253 | 1238 | 46.6% |
-
-### order-block-continuation
-
-| Инструмент | Всего | Test | Test decided | Test accuracy |
-|---|---|---|---|---|
-| USDJPY | 2005 | 1580 | 1338 | 44.5% |
-| GBPUSD | 1972 | 1577 | 1343 | 50.7% |
-| EURUSD | 1960 | 1535 | 1247 | 48.7% |
-| AUDUSD | 1824 | 1467 | 1181 | 50.0% |
+| AUDUSD | 7248 | 5843 | 5715 | 50.3% |
+| GBPUSD | 7079 | 5660 | 5549 | 48.4% |
+| EURUSD | 7049 | 5607 | 5495 | 51.2% |
+| USDJPY | 7019 | 5689 | 5574 | 50.1% |
 
 ### fvg-sweep-return
 
 | Инструмент | Всего | Test | Test decided | Test accuracy |
 |---|---|---|---|---|
-| EURUSD | 534 | 404 | 210 | 43.3% |
-| GBPUSD | 510 | 412 | 231 | 46.3% |
-| AUDUSD | 479 | 376 | 203 | 51.2% |
-| USDJPY | 450 | 347 | 185 | 48.1% |
+| EURUSD | 534 | 404 | 377 | 45.6% |
+| GBPUSD | 510 | 412 | 397 | 44.8% |
+| AUDUSD | 479 | 376 | 359 | 50.1% |
+| USDJPY | 450 | 347 | 340 | 51.2% |
 
-### fvg-nested
-
-| Инструмент | Всего | Test | Test decided | Test accuracy |
-|---|---|---|---|---|
-| EURUSD | 889 | 697 | 556 | 51.3% |
-| GBPUSD | 875 | 701 | 578 | 49.8% |
-| USDJPY | 870 | 734 | 597 | 46.6% |
-| AUDUSD | 785 | 644 | 506 | 49.0% |
-
-### marubozu-bearish
+### order-block-continuation
 
 | Инструмент | Всего | Test | Test decided | Test accuracy |
 |---|---|---|---|---|
-| GBPUSD | 122 | 103 | 47 | 46.8% |
-| EURUSD | 115 | 99 | 48 | 56.3% |
-| AUDUSD | 104 | 84 | 23 | 47.8% |
-| USDJPY | 99 | 72 | 46 | 39.1% |
+| USDJPY | 2005 | 1580 | 1567 | 45.9% |
+| GBPUSD | 1972 | 1577 | 1563 | 49.8% |
+| EURUSD | 1960 | 1535 | 1519 | 47.7% |
+| AUDUSD | 1824 | 1467 | 1458 | 51.0% |
 
-### order-block-breaker
+### inside-bar
 
 | Инструмент | Всего | Test | Test decided | Test accuracy |
 |---|---|---|---|---|
-| GBPUSD | 806 | 640 | 437 | 43.5% |
-| AUDUSD | 790 | 630 | 358 | 47.5% |
-| EURUSD | 785 | 619 | 369 | 51.2% |
-| USDJPY | 756 | 576 | 379 | 49.3% |
+| USDJPY | 16451 | 13251 | 12826 | 48.3% |
+| EURUSD | 16438 | 13349 | 12860 | 48.7% |
+| AUDUSD | 16043 | 13225 | 12725 | 48.9% |
+| GBPUSD | 15066 | 12227 | 11862 | 48.8% |
+
+### order-block-nested
+
+| Инструмент | Всего | Test | Test decided | Test accuracy |
+|---|---|---|---|---|
+| EURUSD | 641 | 516 | 508 | 54.9% |
+| GBPUSD | 564 | 431 | 428 | 54.4% |
+| AUDUSD | 547 | 431 | 426 | 42.0% |
+| USDJPY | 509 | 350 | 344 | 50.0% |
 
 ### fvg-inversion-retest
 
 | Инструмент | Всего | Test | Test decided | Test accuracy |
 |---|---|---|---|---|
-| GBPUSD | 3767 | 3010 | 1034 | 48.7% |
-| EURUSD | 3756 | 2999 | 848 | 50.1% |
-| USDJPY | 3613 | 2830 | 1014 | 49.4% |
-| AUDUSD | 3537 | 2832 | 705 | 49.9% |
+| GBPUSD | 3767 | 3010 | 2810 | 49.5% |
+| EURUSD | 3756 | 2999 | 2703 | 50.6% |
+| USDJPY | 3613 | 2830 | 2626 | 48.7% |
+| AUDUSD | 3537 | 2832 | 2598 | 48.6% |
 
-### mean-reversion
-
-| Инструмент | Всего | Test | Test decided | Test accuracy |
-|---|---|---|---|---|
-| USDJPY | 92 | 78 | 67 | 41.8% |
-| GBPUSD | 87 | 71 | 60 | 51.7% |
-| AUDUSD | 77 | 61 | 43 | 48.8% |
-| EURUSD | 76 | 57 | 48 | 41.7% |
-
-### impulse-breakout
+### fvg-nested
 
 | Инструмент | Всего | Test | Test decided | Test accuracy |
 |---|---|---|---|---|
-| USDJPY | 4572 | 3678 | 2080 | 44.7% |
-| GBPUSD | 4355 | 3497 | 2026 | 46.0% |
-| EURUSD | 4179 | 3368 | 1824 | 44.3% |
-| AUDUSD | 4006 | 3224 | 1580 | 45.3% |
+| EURUSD | 890 | 698 | 687 | 51.7% |
+| GBPUSD | 874 | 700 | 695 | 48.9% |
+| USDJPY | 869 | 733 | 721 | 45.9% |
+| AUDUSD | 783 | 642 | 633 | 48.8% |
 
-### fvg-breaker-block
-
-| Инструмент | Всего | Test | Test decided | Test accuracy |
-|---|---|---|---|---|
-| USDJPY | 829 | 651 | 431 | 44.1% |
-| EURUSD | 800 | 619 | 359 | 47.9% |
-| GBPUSD | 761 | 619 | 426 | 50.0% |
-| AUDUSD | 733 | 590 | 331 | 46.2% |
-
-### fvg-htf-mss
+### fvg-rejection
 
 | Инструмент | Всего | Test | Test decided | Test accuracy |
 |---|---|---|---|---|
-| EURUSD | 136 | 105 | 40 | 52.5% |
-| GBPUSD | 115 | 90 | 36 | 44.4% |
-| AUDUSD | 107 | 93 | 34 | 52.9% |
-| USDJPY | 98 | 69 | 24 | 29.2% |
+| USDJPY | 1584 | 1251 | 1152 | 46.5% |
+| EURUSD | 1542 | 1217 | 1099 | 50.4% |
+| GBPUSD | 1508 | 1213 | 1126 | 51.3% |
+| AUDUSD | 1484 | 1197 | 1085 | 47.6% |
 
 ### bearish-engulfing
 
 | Инструмент | Всего | Test | Test decided | Test accuracy |
 |---|---|---|---|---|
-| GBPUSD | 19 | 15 | 8 | 50.0% |
-| EURUSD | 16 | 13 | 7 | 28.6% |
-| AUDUSD | 15 | 12 | 3 | 66.7% |
-| USDJPY | 13 | 10 | 4 | 50.0% |
+| GBPUSD | 19 | 15 | 15 | 33.3% |
+| EURUSD | 16 | 13 | 13 | 61.5% |
+| AUDUSD | 15 | 12 | 11 | 18.2% |
+| USDJPY | 13 | 10 | 10 | 80.0% |
+
+### marubozu-bullish
+
+| Инструмент | Всего | Test | Test decided | Test accuracy |
+|---|---|---|---|---|
+| USDJPY | 155 | 123 | 119 | 49.6% |
+| AUDUSD | 115 | 95 | 85 | 43.5% |
+| GBPUSD | 114 | 85 | 83 | 57.8% |
+| EURUSD | 86 | 66 | 65 | 44.6% |
+
+### fvg-htf-mss
+
+| Инструмент | Всего | Test | Test decided | Test accuracy |
+|---|---|---|---|---|
+| EURUSD | 135 | 104 | 103 | 47.6% |
+| GBPUSD | 116 | 91 | 91 | 39.6% |
+| AUDUSD | 107 | 93 | 92 | 45.7% |
+| USDJPY | 99 | 70 | 70 | 60.0% |
+
+### pin-bar
+
+| Инструмент | Всего | Test | Test decided | Test accuracy |
+|---|---|---|---|---|
+| USDJPY | 122 | 95 | 91 | 52.7% |
+| AUDUSD | 110 | 91 | 88 | 43.2% |
+| GBPUSD | 97 | 83 | 82 | 51.2% |
+| EURUSD | 89 | 74 | 71 | 52.1% |
+
+### order-block-breaker
+
+| Инструмент | Всего | Test | Test decided | Test accuracy |
+|---|---|---|---|---|
+| GBPUSD | 806 | 640 | 633 | 48.0% |
+| AUDUSD | 790 | 630 | 612 | 51.5% |
+| EURUSD | 785 | 619 | 615 | 47.5% |
+| USDJPY | 756 | 576 | 570 | 49.1% |
+
+### fvg-return
+
+| Инструмент | Всего | Test | Test decided | Test accuracy |
+|---|---|---|---|---|
+| GBPUSD | 6012 | 4831 | 4552 | 48.7% |
+| USDJPY | 5902 | 4629 | 4261 | 48.6% |
+| EURUSD | 5736 | 4599 | 4213 | 47.0% |
+| AUDUSD | 5287 | 4253 | 3913 | 48.9% |
+
+### marubozu-bearish
+
+| Инструмент | Всего | Test | Test decided | Test accuracy |
+|---|---|---|---|---|
+| GBPUSD | 122 | 103 | 97 | 45.4% |
+| EURUSD | 115 | 99 | 93 | 50.5% |
+| AUDUSD | 104 | 84 | 77 | 53.2% |
+| USDJPY | 99 | 72 | 66 | 33.3% |
+
+### harmonic-pattern
+
+| Инструмент | Всего | Test | Test decided | Test accuracy |
+|---|---|---|---|---|
+| USDJPY | 2165 | 1584 | 1565 | 51.3% |
+| AUDUSD | 1969 | 1553 | 1531 | 53.7% |
+| EURUSD | 1809 | 1434 | 1416 | 51.6% |
+| GBPUSD | 1659 | 1382 | 1367 | 47.5% |
+
+### fvg-breaker-block
+
+| Инструмент | Всего | Test | Test decided | Test accuracy |
+|---|---|---|---|---|
+| USDJPY | 829 | 651 | 630 | 45.7% |
+| EURUSD | 800 | 619 | 596 | 47.8% |
+| GBPUSD | 761 | 619 | 605 | 47.6% |
+| AUDUSD | 733 | 590 | 576 | 47.2% |
+
+### impulse-breakout
+
+| Инструмент | Всего | Test | Test decided | Test accuracy |
+|---|---|---|---|---|
+| USDJPY | 4571 | 3677 | 3518 | 44.9% |
+| GBPUSD | 4356 | 3498 | 3369 | 46.4% |
+| EURUSD | 4179 | 3368 | 3242 | 46.7% |
+| AUDUSD | 4006 | 3224 | 3089 | 45.5% |
+
+### mean-reversion
+
+| Инструмент | Всего | Test | Test decided | Test accuracy |
+|---|---|---|---|---|
+| USDJPY | 92 | 78 | 78 | 43.6% |
+| GBPUSD | 87 | 71 | 70 | 51.4% |
+| EURUSD | 76 | 57 | 55 | 47.3% |
+| AUDUSD | 76 | 60 | 60 | 50.0% |
 
 ### consolidation-breakout
 
 | Инструмент | Всего | Test | Test decided | Test accuracy |
 |---|---|---|---|---|
-| USDJPY | 899 | 765 | 383 | 41.3% |
-| GBPUSD | 523 | 450 | 217 | 45.2% |
-| EURUSD | 479 | 396 | 166 | 45.2% |
-| AUDUSD | 435 | 359 | 152 | 42.1% |
+| USDJPY | 899 | 765 | 713 | 42.2% |
+| GBPUSD | 523 | 450 | 434 | 48.6% |
+| EURUSD | 479 | 396 | 369 | 46.1% |
+| AUDUSD | 435 | 359 | 337 | 43.3% |
+
+### bullish-engulfing
+
+| Инструмент | Всего | Test | Test decided | Test accuracy |
+|---|---|---|---|---|
+| AUDUSD | 17 | 15 | 13 | 53.8% |
+| GBPUSD | 12 | 8 | 8 | 25.0% |
+| USDJPY | 12 | 11 | 11 | 81.8% |
+| EURUSD | 11 | 9 | 9 | 33.3% |
 
 ### macd-deceleration-continuation
 
@@ -778,242 +772,242 @@
 
 | Expiry bars | Train+Val accuracy | Test accuracy | Test decided |
 |---|---|---|---|
-| 2 | 66.7% | 92.9% | 14 |
-| 3 | 66.7% | 87.5% | 16 |
-| 5 | 50.0% | 83.3% | 18 |
-| 10 | 83.3% | 68.2% | 22 |
+| 2 | 66.7% | 75.9% | 29 |
+| 3 | 66.7% | 71.4% | 28 |
+| 5 | 50.0% | 66.7% | 30 |
+| 10 | 83.3% | 62.1% | 29 |
 
 ### liquidity-sweep (reversal-at-key-level)
 
 | Expiry bars | Train+Val accuracy | Test accuracy | Test decided |
 |---|---|---|---|
-| 1 | 47.1% | 50.9% | 55 |
-| 2 | 50.0% | 52.9% | 70 |
-| 3 | 57.9% | 56.4% | 78 |
-
-### marubozu-bullish
-
-| Expiry bars | Train+Val accuracy | Test accuracy | Test decided |
-|---|---|---|---|
-| 1 | 50.0% | 56.4% | 163 |
-| 2 | 56.2% | 51.3% | 191 |
-| 3 | 53.7% | 52.9% | 227 |
-
-### fvg-rejection
-
-| Expiry bars | Train+Val accuracy | Test accuracy | Test decided |
-|---|---|---|---|
-| 1 | 52.7% | 50.7% | 1549 |
-| 2 | 50.4% | 48.5% | 2179 |
-| 3 | 49.3% | 47.5% | 2549 |
-| 5 | 49.5% | 48.0% | 3006 |
+| 1 | 44.0% | 52.4% | 124 |
+| 2 | 50.0% | 54.7% | 117 |
+| 3 | 54.2% | 56.9% | 123 |
 
 ### strong-order-block-reaction
 
 | Expiry bars | Train+Val accuracy | Test accuracy | Test decided |
 |---|---|---|---|
-| 1 | 50.4% | 49.7% | 6714 |
-| 2 | 49.6% | 49.9% | 9824 |
-| 3 | 49.9% | 50.0% | 11520 |
-| 5 | 50.9% | 50.3% | 13608 |
-| 10 | 52.1% | 50.0% | 16021 |
-| 20 | 50.8% | 49.8% | 18023 |
-| 30 | 50.1% | 49.5% | 18734 |
-
-### order-block-nested
-
-| Expiry bars | Train+Val accuracy | Test accuracy | Test decided |
-|---|---|---|---|
-| 5 | 48.7% | 51.4% | 1049 |
-| 10 | 49.5% | 51.1% | 1210 |
-| 20 | 55.1% | 49.9% | 1398 |
-| 30 | 55.3% | 50.1% | 1448 |
-
-### bullish-engulfing
-
-| Expiry bars | Train+Val accuracy | Test accuracy | Test decided |
-|---|---|---|---|
-| 1 | 66.7% | 38.9% | 18 |
-| 2 | 25.0% | 28.6% | 21 |
-| 3 | 28.6% | 38.1% | 21 |
-| 5 | 42.9% | 41.9% | 31 |
-
-### pin-bar
-
-| Expiry bars | Train+Val accuracy | Test accuracy | Test decided |
-|---|---|---|---|
-| 1 | 42.6% | 51.3% | 150 |
-| 2 | 49.1% | 50.3% | 197 |
-| 3 | 50.0% | 49.8% | 213 |
-| 5 | 46.2% | 48.1% | 260 |
-
-### inside-bar
-
-| Expiry bars | Train+Val accuracy | Test accuracy | Test decided |
-|---|---|---|---|
-| 1 | 49.6% | 50.2% | 14669 |
-| 2 | 49.2% | 49.0% | 21395 |
-| 3 | 49.0% | 49.1% | 25440 |
-| 5 | 49.2% | 49.1% | 30199 |
-
-### harmonic-pattern
-
-| Expiry bars | Train+Val accuracy | Test accuracy | Test decided |
-|---|---|---|---|
-| 10 | 47.1% | 48.9% | 4283 |
-| 20 | 50.6% | 50.6% | 4725 |
-| 30 | 52.2% | 51.6% | 4866 |
-
-### fvg-return
-
-| Expiry bars | Train+Val accuracy | Test accuracy | Test decided |
-|---|---|---|---|
-| 1 | 51.5% | 48.4% | 6229 |
-| 2 | 49.7% | 48.2% | 8556 |
-| 3 | 49.7% | 48.0% | 10014 |
-| 5 | 49.6% | 47.6% | 11596 |
-| 10 | 47.7% | 46.6% | 13315 |
-| 20 | 48.9% | 46.3% | 14783 |
-| 30 | 49.4% | 46.2% | 15363 |
-
-### order-block-continuation
-
-| Expiry bars | Train+Val accuracy | Test accuracy | Test decided |
-|---|---|---|---|
-| 5 | 50.5% | 47.2% | 3860 |
-| 10 | 50.9% | 47.5% | 4401 |
-| 20 | 51.2% | 47.0% | 4863 |
-| 30 | 50.8% | 48.4% | 5109 |
+| 1 | 49.4% | 49.6% | 20916 |
+| 2 | 49.8% | 49.4% | 21549 |
+| 3 | 49.5% | 50.0% | 21854 |
+| 5 | 50.6% | 50.0% | 22068 |
+| 10 | 51.5% | 50.0% | 22333 |
+| 20 | 50.7% | 49.9% | 22487 |
+| 30 | 50.0% | 49.6% | 22517 |
 
 ### fvg-sweep-return
 
 | Expiry bars | Train+Val accuracy | Test accuracy | Test decided |
 |---|---|---|---|
-| 1 | 46.6% | 51.0% | 484 |
-| 2 | 48.2% | 46.6% | 682 |
-| 3 | 51.7% | 47.2% | 829 |
-| 5 | 48.1% | 46.6% | 965 |
-| 10 | 44.7% | 46.7% | 1098 |
-| 20 | 46.9% | 46.0% | 1206 |
+| 1 | 48.4% | 50.1% | 1427 |
+| 2 | 48.9% | 48.0% | 1470 |
+| 3 | 51.8% | 47.8% | 1473 |
+| 5 | 47.2% | 48.1% | 1502 |
+| 10 | 45.1% | 46.7% | 1514 |
+| 20 | 45.5% | 46.9% | 1525 |
 
-### fvg-nested
-
-| Expiry bars | Train+Val accuracy | Test accuracy | Test decided |
-|---|---|---|---|
-| 5 | 48.1% | 47.6% | 1757 |
-| 10 | 46.6% | 48.5% | 1978 |
-| 20 | 47.3% | 49.1% | 2237 |
-| 30 | 45.7% | 49.8% | 2326 |
-
-### marubozu-bearish
+### order-block-continuation
 
 | Expiry bars | Train+Val accuracy | Test accuracy | Test decided |
 |---|---|---|---|
-| 1 | 68.0% | 47.6% | 164 |
-| 2 | 60.0% | 48.0% | 198 |
-| 3 | 49.2% | 47.6% | 206 |
+| 5 | 49.1% | 47.6% | 5963 |
+| 10 | 50.3% | 47.8% | 6014 |
+| 20 | 51.6% | 47.3% | 6065 |
+| 30 | 51.8% | 48.6% | 6107 |
 
-### order-block-breaker
+### inside-bar
 
 | Expiry bars | Train+Val accuracy | Test accuracy | Test decided |
 |---|---|---|---|
-| 5 | 51.6% | 47.7% | 1543 |
-| 10 | 50.1% | 48.3% | 1765 |
-| 20 | 47.9% | 49.5% | 2009 |
-| 30 | 48.3% | 48.7% | 2086 |
+| 1 | 48.9% | 48.6% | 47290 |
+| 2 | 48.8% | 48.8% | 48981 |
+| 3 | 48.8% | 48.7% | 49683 |
+| 5 | 49.2% | 48.7% | 50273 |
+
+### order-block-nested
+
+| Expiry bars | Train+Val accuracy | Test accuracy | Test decided |
+|---|---|---|---|
+| 5 | 51.1% | 50.6% | 1667 |
+| 10 | 49.6% | 51.5% | 1689 |
+| 20 | 54.5% | 50.1% | 1706 |
+| 30 | 54.8% | 50.6% | 1706 |
 
 ### fvg-inversion-retest
 
 | Expiry bars | Train+Val accuracy | Test accuracy | Test decided |
 |---|---|---|---|
-| 1 | 49.1% | 49.5% | 3601 |
-| 2 | 47.2% | 48.7% | 5160 |
-| 3 | 48.7% | 48.2% | 6025 |
-| 5 | 49.8% | 47.7% | 7125 |
-| 10 | 47.9% | 47.4% | 8327 |
-| 20 | 47.9% | 47.0% | 9276 |
+| 1 | 49.5% | 49.4% | 10737 |
+| 2 | 48.1% | 49.2% | 11064 |
+| 3 | 48.8% | 48.5% | 11172 |
+| 5 | 50.0% | 48.1% | 11359 |
+| 10 | 48.4% | 48.0% | 11403 |
+| 20 | 48.3% | 47.4% | 11504 |
 
-### mean-reversion
-
-| Expiry bars | Train+Val accuracy | Test accuracy | Test decided |
-|---|---|---|---|
-| 5 | 46.9% | 38.9% | 167 |
-| 10 | 42.6% | 44.0% | 207 |
-| 15 | 49.1% | 45.9% | 218 |
-| 20 | 48.2% | 44.2% | 217 |
-
-### impulse-breakout
+### fvg-nested
 
 | Expiry bars | Train+Val accuracy | Test accuracy | Test decided |
 |---|---|---|---|
-| 1 | 48.5% | 45.2% | 5987 |
-| 2 | 48.8% | 45.1% | 7510 |
-| 3 | 48.1% | 44.5% | 8353 |
+| 5 | 47.4% | 48.1% | 2688 |
+| 10 | 46.2% | 48.6% | 2714 |
+| 20 | 49.5% | 48.8% | 2736 |
+| 30 | 46.0% | 50.1% | 2744 |
 
-### fvg-breaker-block
-
-| Expiry bars | Train+Val accuracy | Test accuracy | Test decided |
-|---|---|---|---|
-| 5 | 51.8% | 47.1% | 1547 |
-| 10 | 49.3% | 45.5% | 1795 |
-| 20 | 51.0% | 45.7% | 1971 |
-| 30 | 50.3% | 46.4% | 2045 |
-
-### fvg-htf-mss
+### fvg-rejection
 
 | Expiry bars | Train+Val accuracy | Test accuracy | Test decided |
 |---|---|---|---|
-| 1 | 55.3% | 46.3% | 134 |
-| 2 | 36.2% | 38.3% | 183 |
-| 3 | 39.7% | 40.2% | 209 |
-| 5 | 45.9% | 43.7% | 231 |
-| 10 | 42.7% | 46.7% | 261 |
-| 20 | 53.4% | 44.9% | 294 |
+| 1 | 50.8% | 48.9% | 4462 |
+| 2 | 49.2% | 48.0% | 4607 |
+| 3 | 49.7% | 47.5% | 4679 |
+| 5 | 50.4% | 47.6% | 4722 |
 
 ### bearish-engulfing
 
 | Expiry bars | Train+Val accuracy | Test accuracy | Test decided |
 |---|---|---|---|
-| 1 | 80.0% | 45.5% | 22 |
-| 2 | 87.5% | 35.7% | 28 |
-| 3 | 87.5% | 25.0% | 36 |
-| 5 | 72.7% | 39.5% | 38 |
+| 1 | 58.3% | 41.3% | 46 |
+| 2 | 66.7% | 38.8% | 49 |
+| 3 | 53.8% | 34.0% | 50 |
+| 5 | 76.9% | 46.9% | 49 |
+
+### marubozu-bullish
+
+| Expiry bars | Train+Val accuracy | Test accuracy | Test decided |
+|---|---|---|---|
+| 1 | 53.5% | 46.2% | 346 |
+| 2 | 59.6% | 49.1% | 352 |
+| 3 | 52.0% | 48.2% | 353 |
+
+### fvg-htf-mss
+
+| Expiry bars | Train+Val accuracy | Test accuracy | Test decided |
+|---|---|---|---|
+| 1 | 50.0% | 47.9% | 334 |
+| 2 | 42.4% | 45.7% | 335 |
+| 3 | 38.1% | 45.3% | 342 |
+| 5 | 44.3% | 45.8% | 349 |
+| 10 | 45.9% | 47.7% | 352 |
+| 20 | 51.0% | 47.5% | 356 |
+
+### pin-bar
+
+| Expiry bars | Train+Val accuracy | Test accuracy | Test decided |
+|---|---|---|---|
+| 1 | 40.3% | 47.7% | 323 |
+| 2 | 48.6% | 48.2% | 332 |
+| 3 | 50.0% | 49.7% | 332 |
+| 5 | 45.2% | 48.5% | 336 |
+
+### order-block-breaker
+
+| Expiry bars | Train+Val accuracy | Test accuracy | Test decided |
+|---|---|---|---|
+| 5 | 50.2% | 48.2% | 2382 |
+| 10 | 50.5% | 46.9% | 2407 |
+| 20 | 48.4% | 49.0% | 2430 |
+| 30 | 48.4% | 48.4% | 2431 |
+
+### fvg-return
+
+| Expiry bars | Train+Val accuracy | Test accuracy | Test decided |
+|---|---|---|---|
+| 1 | 51.4% | 48.3% | 16939 |
+| 2 | 50.6% | 47.9% | 17444 |
+| 3 | 49.8% | 48.3% | 17585 |
+| 5 | 48.7% | 48.0% | 17797 |
+| 10 | 48.0% | 47.2% | 17964 |
+| 20 | 48.8% | 46.7% | 18083 |
+| 30 | 49.4% | 46.6% | 18126 |
+
+### marubozu-bearish
+
+| Expiry bars | Train+Val accuracy | Test accuracy | Test decided |
+|---|---|---|---|
+| 1 | 61.3% | 46.2% | 333 |
+| 2 | 57.5% | 48.5% | 344 |
+| 3 | 51.9% | 48.0% | 344 |
+
+### harmonic-pattern
+
+| Expiry bars | Train+Val accuracy | Test accuracy | Test decided |
+|---|---|---|---|
+| 10 | 48.6% | 48.5% | 5819 |
+| 20 | 50.6% | 50.1% | 5872 |
+| 30 | 52.4% | 51.1% | 5879 |
+
+### fvg-breaker-block
+
+| Expiry bars | Train+Val accuracy | Test accuracy | Test decided |
+|---|---|---|---|
+| 5 | 52.4% | 47.1% | 2407 |
+| 10 | 50.2% | 45.8% | 2434 |
+| 20 | 51.0% | 46.3% | 2450 |
+| 30 | 51.1% | 45.9% | 2447 |
+
+### impulse-breakout
+
+| Expiry bars | Train+Val accuracy | Test accuracy | Test decided |
+|---|---|---|---|
+| 1 | 48.1% | 45.5% | 12948 |
+| 2 | 48.6% | 45.9% | 13218 |
+| 3 | 48.2% | 45.7% | 13314 |
+
+### mean-reversion
+
+| Expiry bars | Train+Val accuracy | Test accuracy | Test decided |
+|---|---|---|---|
+| 5 | 50.8% | 40.6% | 261 |
+| 10 | 42.9% | 44.0% | 259 |
+| 15 | 47.7% | 47.9% | 263 |
+| 20 | 49.2% | 46.4% | 263 |
 
 ### consolidation-breakout
 
 | Expiry bars | Train+Val accuracy | Test accuracy | Test decided |
 |---|---|---|---|
-| 1 | 46.1% | 43.4% | 740 |
-| 2 | 49.5% | 43.0% | 918 |
-| 3 | 45.9% | 41.1% | 1049 |
-| 5 | 46.7% | 42.5% | 1194 |
+| 1 | 46.0% | 42.8% | 1808 |
+| 2 | 48.4% | 44.7% | 1853 |
+| 3 | 47.0% | 44.1% | 1862 |
+| 5 | 48.0% | 44.1% | 1900 |
+
+### bullish-engulfing
+
+| Expiry bars | Train+Val accuracy | Test accuracy | Test decided |
+|---|---|---|---|
+| 1 | 44.4% | 51.2% | 41 |
+| 2 | 22.2% | 41.5% | 41 |
+| 3 | 33.3% | 36.6% | 41 |
+| 5 | 33.3% | 46.5% | 43 |
 
 ### macd-deceleration-continuation
 
 | Expiry bars | Train+Val accuracy | Test accuracy | Test decided |
 |---|---|---|---|
-| 5 | 50.0% | 44.4% | 9 |
-| 10 | 33.3% | 66.7% | 6 |
-| 20 | 33.3% | 50.0% | 8 |
-| 30 | 0.0% | 33.3% | 9 |
+| 5 | 33.3% | 50.0% | 10 |
+| 10 | 33.3% | 50.0% | 10 |
+| 20 | 33.3% | 60.0% | 10 |
+| 30 | 0.0% | 40.0% | 10 |
 
 ### piercing-line
 
 | Expiry bars | Train+Val accuracy | Test accuracy | Test decided |
 |---|---|---|---|
-| 1 | 100.0% | 0.0% | 0 |
-| 2 | 100.0% | 100.0% | 1 |
-| 3 | 100.0% | 100.0% | 1 |
+| 1 | 100.0% | 50.0% | 2 |
+| 2 | 100.0% | 50.0% | 2 |
+| 3 | 100.0% | 50.0% | 2 |
 | 5 | 100.0% | 50.0% | 2 |
 
 ### bearish-harami
 
 | Expiry bars | Train+Val accuracy | Test accuracy | Test decided |
 |---|---|---|---|
-| 2 | 100.0% | 66.7% | 6 |
-| 3 | 100.0% | 87.5% | 8 |
-| 5 | 66.7% | 75.0% | 12 |
-| 10 | 100.0% | 54.5% | 11 |
+| 2 | 75.0% | 80.0% | 15 |
+| 3 | 75.0% | 55.6% | 18 |
+| 5 | 75.0% | 61.1% | 18 |
+| 10 | 75.0% | 38.9% | 18 |
 
 ### three-black-crows
 
@@ -1027,52 +1021,52 @@
 
 | Expiry bars | Train+Val accuracy | Test accuracy | Test decided |
 |---|---|---|---|
-| 3 | 0.0% | 75.0% | 4 |
-| 5 | 0.0% | 75.0% | 4 |
-| 10 | 0.0% | 66.7% | 3 |
+| 3 | 0.0% | 60.0% | 5 |
+| 5 | 0.0% | 60.0% | 5 |
+| 10 | 0.0% | 75.0% | 4 |
 
 ### liquidity-sweep-reaction (reversal-at-key-level)
 
 | Expiry bars | Train+Val accuracy | Test accuracy | Test decided |
 |---|---|---|---|
-| 1 | 0.0% | 42.9% | 7 |
-| 2 | 0.0% | 44.4% | 9 |
-| 3 | 0.0% | 37.5% | 16 |
+| 1 | 0.0% | 60.9% | 23 |
+| 2 | 0.0% | 54.2% | 24 |
+| 3 | 0.0% | 50.0% | 24 |
 
 ### inverted-hammer
 
 | Expiry bars | Train+Val accuracy | Test accuracy | Test decided |
 |---|---|---|---|
-| 1 | 0.0% | 100.0% | 1 |
-| 2 | 0.0% | 100.0% | 1 |
-| 3 | 0.0% | 100.0% | 1 |
-| 5 | 0.0% | 66.7% | 3 |
+| 1 | 0.0% | 50.0% | 6 |
+| 2 | 0.0% | 80.0% | 5 |
+| 3 | 0.0% | 60.0% | 5 |
+| 5 | 0.0% | 50.0% | 8 |
 
 ### hammer
 
 | Expiry bars | Train+Val accuracy | Test accuracy | Test decided |
 |---|---|---|---|
-| 1 | 0.0% | 100.0% | 1 |
-| 2 | 0.0% | 100.0% | 1 |
-| 3 | 0.0% | 100.0% | 1 |
-| 5 | 0.0% | 66.7% | 3 |
+| 1 | 0.0% | 50.0% | 6 |
+| 2 | 0.0% | 80.0% | 5 |
+| 3 | 0.0% | 60.0% | 5 |
+| 5 | 0.0% | 50.0% | 8 |
 
 ### dark-cloud-cover
 
 | Expiry bars | Train+Val accuracy | Test accuracy | Test decided |
 |---|---|---|---|
-| 1 | 0.0% | 0.0% | 2 |
-| 2 | 0.0% | 33.3% | 3 |
-| 3 | 0.0% | 33.3% | 3 |
-| 5 | 0.0% | 0.0% | 2 |
+| 1 | 100.0% | 20.0% | 5 |
+| 2 | 0.0% | 40.0% | 5 |
+| 3 | 0.0% | 40.0% | 5 |
+| 5 | 0.0% | 25.0% | 4 |
 
 ### liquidity-sweep-reaction (continuation)
 
 | Expiry bars | Train+Val accuracy | Test accuracy | Test decided |
 |---|---|---|---|
-| 1 | 0.0% | 100.0% | 2 |
-| 2 | 0.0% | 100.0% | 3 |
-| 3 | 0.0% | 66.7% | 3 |
+| 1 | 0.0% | 100.0% | 4 |
+| 2 | 0.0% | 100.0% | 4 |
+| 3 | 0.0% | 75.0% | 4 |
 
 ### evening-star
 
@@ -1086,35 +1080,35 @@
 
 | Expiry bars | Train+Val accuracy | Test accuracy | Test decided |
 |---|---|---|---|
-| 1 | 0.0% | 0.0% | 0 |
-| 2 | 0.0% | 75.0% | 4 |
-| 3 | 0.0% | 100.0% | 2 |
-| 5 | 0.0% | 100.0% | 2 |
+| 1 | 0.0% | 50.0% | 6 |
+| 2 | 0.0% | 66.7% | 6 |
+| 3 | 0.0% | 50.0% | 6 |
+| 5 | 0.0% | 83.3% | 6 |
 
 ### hanging-man
 
 | Expiry bars | Train+Val accuracy | Test accuracy | Test decided |
 |---|---|---|---|
-| 1 | 0.0% | 0.0% | 0 |
-| 2 | 0.0% | 75.0% | 4 |
-| 3 | 0.0% | 100.0% | 2 |
-| 5 | 0.0% | 100.0% | 2 |
+| 1 | 0.0% | 50.0% | 6 |
+| 2 | 0.0% | 66.7% | 6 |
+| 3 | 0.0% | 50.0% | 6 |
+| 5 | 0.0% | 83.3% | 6 |
 
 ### morning-star
 
 | Expiry bars | Train+Val accuracy | Test accuracy | Test decided |
 |---|---|---|---|
-| 3 | 0.0% | 0.0% | 0 |
-| 5 | 0.0% | 0.0% | 0 |
+| 3 | 0.0% | 0.0% | 1 |
+| 5 | 0.0% | 0.0% | 1 |
 | 10 | 0.0% | 0.0% | 1 |
 
 ### rising-three-methods
 
 | Expiry bars | Train+Val accuracy | Test accuracy | Test decided |
 |---|---|---|---|
-| 10 | 0.0% | 0.0% | 0 |
+| 10 | 0.0% | 100.0% | 1 |
 | 20 | 0.0% | 0.0% | 1 |
-| 30 | 0.0% | 0.0% | 0 |
+| 30 | 0.0% | 0.0% | 1 |
 
 ### liquidity-sweep (continuation)
 
@@ -1135,52 +1129,196 @@
 | 1 | 6 | пропущен (мало train) | 0 | 0 | — |
 | 2 | 12 | пропущен (мало train) | 0 | 0 | — |
 | 3 | 20 | пропущен (мало train) | 0 | 0 | — |
-| 4 | 31 | 2 | 5 | 4 | 80.0% |
+| 4 | 31 | 2 | 6 | 5 | 83.3% |
 
 ### liquidity-sweep (reversal-at-key-level)
 
 | Fold | Train count | Best expiry | Test decided | Test wins | Fold accuracy |
 |---|---|---|---|---|---|
 | 1 | 26 | пропущен (мало train) | 0 | 0 | — |
-| 2 | 53 | 1 | 14 | 7 | 50.0% |
-| 3 | 87 | 1 | 17 | 6 | 35.3% |
-| 4 | 122 | 3 | 19 | 13 | 68.4% |
-
-### marubozu-bullish
-
-| Fold | Train count | Best expiry | Test decided | Test wins | Fold accuracy |
-|---|---|---|---|---|---|
-| 1 | 101 | 2 | 55 | 21 | 38.2% |
-| 2 | 197 | 3 | 44 | 27 | 61.4% |
-| 3 | 272 | 3 | 56 | 25 | 44.6% |
-| 4 | 368 | 3 | 63 | 40 | 63.5% |
-
-### fvg-rejection
-
-| Fold | Train count | Best expiry | Test decided | Test wins | Fold accuracy |
-|---|---|---|---|---|---|
-| 1 | 1240 | 1 | 425 | 211 | 49.6% |
-| 2 | 2380 | 1 | 370 | 175 | 47.3% |
-| 3 | 3628 | 1 | 393 | 212 | 53.9% |
-| 4 | 4908 | 1 | 361 | 187 | 51.8% |
+| 2 | 53 | 1 | 33 | 17 | 51.5% |
+| 3 | 87 | 3 | 33 | 15 | 45.5% |
+| 4 | 122 | 2 | 31 | 18 | 58.1% |
 
 ### strong-order-block-reaction
 
 | Fold | Train count | Best expiry | Test decided | Test wins | Fold accuracy |
 |---|---|---|---|---|---|
-| 1 | 5596 | 10 | 4160 | 2081 | 50.0% |
-| 2 | 11231 | 10 | 3883 | 1891 | 48.7% |
-| 3 | 16901 | 10 | 4035 | 2060 | 51.1% |
-| 4 | 22580 | 10 | 3943 | 1983 | 50.3% |
+| 1 | 5596 | 10 | 5540 | 2762 | 49.9% |
+| 2 | 11231 | 10 | 5537 | 2716 | 49.1% |
+| 3 | 16901 | 10 | 5571 | 2844 | 51.1% |
+| 4 | 22581 | 10 | 5685 | 2849 | 50.1% |
+
+### fvg-sweep-return
+
+| Fold | Train count | Best expiry | Test decided | Test wins | Fold accuracy |
+|---|---|---|---|---|---|
+| 1 | 434 | 3 | 362 | 175 | 48.3% |
+| 2 | 804 | 3 | 345 | 163 | 47.2% |
+| 3 | 1166 | 1 | 388 | 190 | 49.0% |
+| 4 | 1589 | 1 | 360 | 184 | 51.1% |
+
+### order-block-continuation
+
+| Fold | Train count | Best expiry | Test decided | Test wins | Fold accuracy |
+|---|---|---|---|---|---|
+| 1 | 1602 | 30 | 1581 | 766 | 48.5% |
+| 2 | 3197 | 30 | 1476 | 732 | 49.6% |
+| 3 | 4685 | 30 | 1576 | 764 | 48.5% |
+| 4 | 6275 | 30 | 1474 | 704 | 47.8% |
+
+### inside-bar
+
+| Fold | Train count | Best expiry | Test decided | Test wins | Fold accuracy |
+|---|---|---|---|---|---|
+| 1 | 11946 | 5 | 12074 | 5888 | 48.8% |
+| 2 | 24396 | 1 | 11596 | 5406 | 46.6% |
+| 3 | 37209 | 5 | 13216 | 6544 | 49.5% |
+| 4 | 50901 | 5 | 12648 | 6105 | 48.3% |
 
 ### order-block-nested
 
 | Fold | Train count | Best expiry | Test decided | Test wins | Fold accuracy |
 |---|---|---|---|---|---|
-| 1 | 533 | 30 | 350 | 189 | 54.0% |
-| 2 | 936 | 30 | 334 | 166 | 49.7% |
-| 3 | 1354 | 30 | 375 | 174 | 46.4% |
-| 4 | 1812 | 20 | 363 | 172 | 47.4% |
+| 1 | 533 | 30 | 397 | 213 | 53.7% |
+| 2 | 936 | 30 | 411 | 206 | 50.1% |
+| 3 | 1354 | 30 | 461 | 221 | 47.9% |
+| 4 | 1820 | 20 | 438 | 205 | 46.8% |
+
+### fvg-inversion-retest
+
+| Fold | Train count | Best expiry | Test decided | Test wins | Fold accuracy |
+|---|---|---|---|---|---|
+| 1 | 3002 | 5 | 2675 | 1288 | 48.1% |
+| 2 | 5738 | 1 | 2676 | 1358 | 50.7% |
+| 3 | 8651 | 1 | 2776 | 1376 | 49.6% |
+| 4 | 11678 | 1 | 2735 | 1309 | 47.9% |
+
+### fvg-nested
+
+| Fold | Train count | Best expiry | Test decided | Test wins | Fold accuracy |
+|---|---|---|---|---|---|
+| 1 | 643 | 20 | 689 | 314 | 45.6% |
+| 2 | 1339 | 30 | 682 | 323 | 47.4% |
+| 3 | 2031 | 20 | 720 | 363 | 50.4% |
+| 4 | 2765 | 30 | 645 | 338 | 52.4% |
+
+### fvg-rejection
+
+| Fold | Train count | Best expiry | Test decided | Test wins | Fold accuracy |
+|---|---|---|---|---|---|
+| 1 | 1240 | 1 | 1054 | 504 | 47.8% |
+| 2 | 2380 | 1 | 1124 | 525 | 46.7% |
+| 3 | 3628 | 5 | 1235 | 595 | 48.2% |
+| 4 | 4908 | 1 | 1102 | 562 | 51.0% |
+
+### bearish-engulfing
+
+| Fold | Train count | Best expiry | Test decided | Test wins | Fold accuracy |
+|---|---|---|---|---|---|
+| 1 | 13 | пропущен (мало train) | 0 | 0 | — |
+| 2 | 21 | пропущен (мало train) | 0 | 0 | — |
+| 3 | 34 | 5 | 18 | 8 | 44.4% |
+| 4 | 52 | 5 | 11 | 6 | 54.5% |
+
+### marubozu-bullish
+
+| Fold | Train count | Best expiry | Test decided | Test wins | Fold accuracy |
+|---|---|---|---|---|---|
+| 1 | 101 | 2 | 90 | 35 | 38.9% |
+| 2 | 197 | 2 | 70 | 39 | 55.7% |
+| 3 | 272 | 2 | 93 | 42 | 45.2% |
+| 4 | 368 | 2 | 99 | 57 | 57.6% |
+
+### fvg-htf-mss
+
+| Fold | Train count | Best expiry | Test decided | Test wins | Fold accuracy |
+|---|---|---|---|---|---|
+| 1 | 99 | 20 | 88 | 37 | 42.0% |
+| 2 | 188 | 20 | 102 | 55 | 53.9% |
+| 3 | 290 | 20 | 86 | 34 | 39.5% |
+| 4 | 377 | 20 | 80 | 43 | 53.8% |
+
+### pin-bar
+
+| Fold | Train count | Best expiry | Test decided | Test wins | Fold accuracy |
+|---|---|---|---|---|---|
+| 1 | 75 | 3 | 75 | 37 | 49.3% |
+| 2 | 153 | 3 | 84 | 42 | 50.0% |
+| 3 | 240 | 3 | 90 | 48 | 53.3% |
+| 4 | 334 | 3 | 83 | 38 | 45.8% |
+
+### order-block-breaker
+
+| Fold | Train count | Best expiry | Test decided | Test wins | Fold accuracy |
+|---|---|---|---|---|---|
+| 1 | 672 | 10 | 574 | 289 | 50.3% |
+| 2 | 1259 | 30 | 639 | 293 | 45.9% |
+| 3 | 1903 | 20 | 622 | 303 | 48.7% |
+| 4 | 2543 | 20 | 586 | 276 | 47.1% |
+
+### fvg-return
+
+| Fold | Train count | Best expiry | Test decided | Test wins | Fold accuracy |
+|---|---|---|---|---|---|
+| 1 | 4625 | 1 | 4235 | 2084 | 49.2% |
+| 2 | 9143 | 1 | 4160 | 1995 | 48.0% |
+| 3 | 13675 | 1 | 4288 | 2125 | 49.6% |
+| 4 | 18324 | 1 | 4256 | 1980 | 46.5% |
+
+### marubozu-bearish
+
+| Fold | Train count | Best expiry | Test decided | Test wins | Fold accuracy |
+|---|---|---|---|---|---|
+| 1 | 82 | 1 | 66 | 34 | 51.5% |
+| 2 | 151 | 1 | 89 | 41 | 46.1% |
+| 3 | 246 | 1 | 90 | 39 | 43.3% |
+| 4 | 342 | 2 | 89 | 42 | 47.2% |
+
+### harmonic-pattern
+
+| Fold | Train count | Best expiry | Test decided | Test wins | Fold accuracy |
+|---|---|---|---|---|---|
+| 1 | 1649 | 30 | 1632 | 782 | 47.9% |
+| 2 | 3287 | 30 | 1406 | 767 | 54.6% |
+| 3 | 4724 | 30 | 1470 | 803 | 54.6% |
+| 4 | 6212 | 30 | 1371 | 654 | 47.7% |
+
+### fvg-breaker-block
+
+| Fold | Train count | Best expiry | Test decided | Test wins | Fold accuracy |
+|---|---|---|---|---|---|
+| 1 | 644 | 5 | 556 | 255 | 45.9% |
+| 2 | 1210 | 5 | 635 | 321 | 50.6% |
+| 3 | 1865 | 5 | 635 | 290 | 45.7% |
+| 4 | 2523 | 5 | 581 | 267 | 46.0% |
+
+### impulse-breakout
+
+| Fold | Train count | Best expiry | Test decided | Test wins | Fold accuracy |
+|---|---|---|---|---|---|
+| 1 | 3345 | 2 | 3182 | 1460 | 45.9% |
+| 2 | 6646 | 2 | 3323 | 1463 | 44.0% |
+| 3 | 10107 | 2 | 3579 | 1643 | 45.9% |
+| 4 | 13851 | 3 | 3129 | 1451 | 46.4% |
+
+### mean-reversion
+
+| Fold | Train count | Best expiry | Test decided | Test wins | Fold accuracy |
+|---|---|---|---|---|---|
+| 1 | 65 | 5 | 59 | 22 | 37.3% |
+| 2 | 126 | 15 | 82 | 41 | 50.0% |
+| 3 | 208 | 15 | 74 | 32 | 43.2% |
+| 4 | 284 | 20 | 47 | 23 | 48.9% |
+
+### consolidation-breakout
+
+| Fold | Train count | Best expiry | Test decided | Test wins | Fold accuracy |
+|---|---|---|---|---|---|
+| 1 | 366 | 2 | 441 | 195 | 44.2% |
+| 2 | 826 | 2 | 525 | 239 | 45.5% |
+| 3 | 1388 | 2 | 469 | 214 | 45.6% |
+| 4 | 1891 | 2 | 418 | 180 | 43.1% |
 
 ### bullish-engulfing
 
@@ -1189,148 +1327,4 @@
 | 1 | 9 | пропущен (мало train) | 0 | 0 | — |
 | 2 | 17 | пропущен (мало train) | 0 | 0 | — |
 | 3 | 29 | пропущен (мало train) | 0 | 0 | — |
-| 4 | 40 | 1 | 6 | 3 | 50.0% |
-
-### pin-bar
-
-| Fold | Train count | Best expiry | Test decided | Test wins | Fold accuracy |
-|---|---|---|---|---|---|
-| 1 | 75 | 3 | 49 | 24 | 49.0% |
-| 2 | 153 | 3 | 50 | 23 | 46.0% |
-| 3 | 240 | 3 | 65 | 36 | 55.4% |
-| 4 | 335 | 3 | 49 | 23 | 46.9% |
-
-### inside-bar
-
-| Fold | Train count | Best expiry | Test decided | Test wins | Fold accuracy |
-|---|---|---|---|---|---|
-| 1 | 11946 | 1 | 4254 | 2132 | 50.1% |
-| 2 | 24396 | 1 | 3433 | 1678 | 48.9% |
-| 3 | 37209 | 1 | 3722 | 1860 | 50.0% |
-| 4 | 50900 | 1 | 3260 | 1693 | 51.9% |
-
-### harmonic-pattern
-
-| Fold | Train count | Best expiry | Test decided | Test wins | Fold accuracy |
-|---|---|---|---|---|---|
-| 1 | 1649 | 30 | 1424 | 689 | 48.4% |
-| 2 | 3287 | 30 | 1068 | 593 | 55.5% |
-| 3 | 4724 | 30 | 1214 | 678 | 55.8% |
-| 4 | 6222 | 30 | 1160 | 549 | 47.3% |
-
-### fvg-return
-
-| Fold | Train count | Best expiry | Test decided | Test wins | Fold accuracy |
-|---|---|---|---|---|---|
-| 1 | 4625 | 1 | 1820 | 901 | 49.5% |
-| 2 | 9143 | 1 | 1450 | 707 | 48.8% |
-| 3 | 13675 | 1 | 1522 | 761 | 50.0% |
-| 4 | 18319 | 1 | 1437 | 647 | 45.0% |
-
-### order-block-continuation
-
-| Fold | Train count | Best expiry | Test decided | Test wins | Fold accuracy |
-|---|---|---|---|---|---|
-| 1 | 1602 | 20 | 1313 | 624 | 47.5% |
-| 2 | 3197 | 10 | 1037 | 472 | 45.5% |
-| 3 | 4685 | 30 | 1314 | 629 | 47.9% |
-| 4 | 6275 | 30 | 1207 | 581 | 48.1% |
-
-### fvg-sweep-return
-
-| Fold | Train count | Best expiry | Test decided | Test wins | Fold accuracy |
-|---|---|---|---|---|---|
-| 1 | 434 | 3 | 218 | 103 | 47.2% |
-| 2 | 804 | 3 | 185 | 90 | 48.6% |
-| 3 | 1166 | 1 | 125 | 59 | 47.2% |
-| 4 | 1589 | 1 | 116 | 61 | 52.6% |
-
-### fvg-nested
-
-| Fold | Train count | Best expiry | Test decided | Test wins | Fold accuracy |
-|---|---|---|---|---|---|
-| 1 | 643 | 5 | 478 | 212 | 44.4% |
-| 2 | 1339 | 30 | 572 | 266 | 46.5% |
-| 3 | 2031 | 20 | 574 | 287 | 50.0% |
-| 4 | 2768 | 20 | 512 | 264 | 51.6% |
-
-### marubozu-bearish
-
-| Fold | Train count | Best expiry | Test decided | Test wins | Fold accuracy |
-|---|---|---|---|---|---|
-| 1 | 82 | 1 | 35 | 18 | 51.4% |
-| 2 | 151 | 1 | 52 | 24 | 46.2% |
-| 3 | 246 | 1 | 37 | 20 | 54.1% |
-| 4 | 342 | 1 | 40 | 16 | 40.0% |
-
-### order-block-breaker
-
-| Fold | Train count | Best expiry | Test decided | Test wins | Fold accuracy |
-|---|---|---|---|---|---|
-| 1 | 672 | 5 | 397 | 199 | 50.1% |
-| 2 | 1259 | 30 | 540 | 246 | 45.6% |
-| 3 | 1903 | 5 | 396 | 188 | 47.5% |
-| 4 | 2543 | 20 | 487 | 232 | 47.6% |
-
-### fvg-inversion-retest
-
-| Fold | Train count | Best expiry | Test decided | Test wins | Fold accuracy |
-|---|---|---|---|---|---|
-| 1 | 3002 | 5 | 1791 | 841 | 47.0% |
-| 2 | 5738 | 1 | 874 | 444 | 50.8% |
-| 3 | 8651 | 1 | 878 | 428 | 48.7% |
-| 4 | 11678 | 1 | 799 | 380 | 47.6% |
-
-### mean-reversion
-
-| Fold | Train count | Best expiry | Test decided | Test wins | Fold accuracy |
-|---|---|---|---|---|---|
-| 1 | 65 | 15 | 54 | 21 | 38.9% |
-| 2 | 126 | 15 | 63 | 30 | 47.6% |
-| 3 | 208 | 15 | 65 | 29 | 44.6% |
-| 4 | 285 | 15 | 36 | 20 | 55.6% |
-
-### impulse-breakout
-
-| Fold | Train count | Best expiry | Test decided | Test wins | Fold accuracy |
-|---|---|---|---|---|---|
-| 1 | 3345 | 2 | 2032 | 930 | 45.8% |
-| 2 | 6646 | 2 | 1894 | 811 | 42.8% |
-| 3 | 10107 | 2 | 1937 | 869 | 44.9% |
-| 4 | 13851 | 2 | 1647 | 774 | 47.0% |
-
-### fvg-breaker-block
-
-| Fold | Train count | Best expiry | Test decided | Test wins | Fold accuracy |
-|---|---|---|---|---|---|
-| 1 | 644 | 5 | 390 | 181 | 46.4% |
-| 2 | 1210 | 5 | 373 | 179 | 48.0% |
-| 3 | 1865 | 5 | 413 | 198 | 47.9% |
-| 4 | 2523 | 5 | 371 | 170 | 45.8% |
-
-### fvg-htf-mss
-
-| Fold | Train count | Best expiry | Test decided | Test wins | Fold accuracy |
-|---|---|---|---|---|---|
-| 1 | 99 | 1 | 40 | 12 | 30.0% |
-| 2 | 188 | 20 | 84 | 40 | 47.6% |
-| 3 | 290 | 1 | 31 | 12 | 38.7% |
-| 4 | 376 | 20 | 65 | 34 | 52.3% |
-
-### bearish-engulfing
-
-| Fold | Train count | Best expiry | Test decided | Test wins | Fold accuracy |
-|---|---|---|---|---|---|
-| 1 | 13 | пропущен (мало train) | 0 | 0 | — |
-| 2 | 21 | пропущен (мало train) | 0 | 0 | — |
-| 3 | 34 | 1 | 10 | 4 | 40.0% |
-| 4 | 52 | 1 | 4 | 2 | 50.0% |
-
-### consolidation-breakout
-
-| Fold | Train count | Best expiry | Test decided | Test wins | Fold accuracy |
-|---|---|---|---|---|---|
-| 1 | 366 | 2 | 247 | 111 | 44.9% |
-| 2 | 826 | 2 | 249 | 111 | 44.6% |
-| 3 | 1388 | 2 | 241 | 97 | 40.2% |
-| 4 | 1891 | 2 | 181 | 76 | 42.0% |
+| 4 | 40 | 1 | 12 | 5 | 41.7% |

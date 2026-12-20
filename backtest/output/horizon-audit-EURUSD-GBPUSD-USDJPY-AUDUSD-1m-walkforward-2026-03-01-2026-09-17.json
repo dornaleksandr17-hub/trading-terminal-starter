@@ -21,13 +21,13 @@
     "minSamplesForSignificance": 200,
     "alpha": 0.05,
     "auditSchemaVersion": 2,
-    "algorithmVersion": 18,
-    "commitHash": "1aa76125561a297866085ae68750585a5cb7ce6f",
+    "algorithmVersion": 19,
+    "commitHash": "ff82c61ca3c40dda171a453afc87a1d2372c28f5",
     "payoutPercent": 80,
     "breakevenRate": 0.5555555555555556,
     "dedupeScope": "pool",
     "indicators": "live",
-    "generatedAt": "2026-10-05T06:02:08.759Z"
+    "generatedAt": "2026-12-20T07:24:05.245Z"
   },
   "poolMeta": {
     "symbols": [
@@ -75,50 +75,50 @@
   },
   "gateFunnel": {
     "abandoned-baby-bottom:00-evaluated": 781244,
-    "abandoned-baby-bottom:01-trend": 126550,
-    "abandoned-baby-bottom:02-candle-a": 24494,
+    "abandoned-baby-bottom:01-trend": 126549,
+    "abandoned-baby-bottom:02-candle-a": 24492,
     "abandoned-baby-bottom:03-doji": 1619,
     "abandoned-baby-bottom:04-gaps-and-candle-c": 9,
     "abandoned-baby-bottom:05-session": 5,
     "abandoned-baby-bottom:06-volume": 5,
     "abandoned-baby-bottom:07-fourth-candle": 3,
     "abandoned-baby-top:00-evaluated": 781244,
-    "abandoned-baby-top:01-trend": 129908,
-    "abandoned-baby-top:02-candle-a": 25015,
+    "abandoned-baby-top:01-trend": 129907,
+    "abandoned-baby-top:02-candle-a": 25014,
     "abandoned-baby-top:03-doji": 1681,
     "abandoned-baby-top:04-gaps-and-candle-c": 5,
     "abandoned-baby-top:05-session": 2,
     "abandoned-baby-top:06-volume": 2,
     "abandoned-baby-top:07-fourth-candle": 1,
     "falling-three-methods:00-evaluated": 781244,
-    "falling-three-methods:01-trend": 126550,
-    "falling-three-methods:02-session": 77729,
-    "falling-three-methods:03-candle1": 5161,
+    "falling-three-methods:01-trend": 126549,
+    "falling-three-methods:02-session": 77728,
+    "falling-three-methods:03-candle1": 5160,
     "falling-three-methods:04-consolidation": 11,
     "hammer:00-evaluated": 781244,
-    "hammer:01-context": 452440,
-    "hammer:02-session": 271034,
-    "hammer:03-rsi": 78258,
-    "hammer:04-geometry": 2938,
+    "hammer:01-context": 452433,
+    "hammer:02-session": 271027,
+    "hammer:03-rsi": 78260,
+    "hammer:04-geometry": 2941,
     "hammer:05-confirmation": 747,
     "hammer:06-confidence": 8,
     "hanging-man:00-evaluated": 781244,
-    "hanging-man:01-context": 456408,
-    "hanging-man:02-session": 275464,
+    "hanging-man:01-context": 456414,
+    "hanging-man:02-session": 275461,
     "hanging-man:03-rsi": 82691,
     "hanging-man:04-geometry": 3105,
     "hanging-man:05-confirmation": 729,
     "hanging-man:06-confidence": 6,
     "inverted-hammer:00-evaluated": 781244,
-    "inverted-hammer:01-context": 452440,
-    "inverted-hammer:02-session": 271034,
-    "inverted-hammer:03-rsi": 78258,
-    "inverted-hammer:04-geometry": 3047,
+    "inverted-hammer:01-context": 452433,
+    "inverted-hammer:02-session": 271027,
+    "inverted-hammer:03-rsi": 78260,
+    "inverted-hammer:04-geometry": 3050,
     "inverted-hammer:05-confirmation": 736,
     "inverted-hammer:06-confidence": 8,
     "liquidity-sweep-inner:00-evaluated": 1562329,
     "liquidity-sweep-inner:01-indicators": 1562329,
-    "liquidity-sweep-inner:02-sweep-geometry": 111135,
+    "liquidity-sweep-inner:02-sweep-geometry": 111137,
     "liquidity-sweep-inner:02b-rejection": 85900,
     "liquidity-sweep-inner:03-context": 65169,
     "liquidity-sweep-inner:04-depth": 64972,
@@ -134,31 +134,31 @@
     "liquidity-sweep-reaction:07-confidence": 29,
     "liquidity-sweep:00-evaluated": 781244,
     "liquidity-sweep:01-indicators": 781244,
-    "liquidity-sweep:02-sweep-geometry": 55571,
+    "liquidity-sweep:02-sweep-geometry": 55572,
     "liquidity-sweep:02b-rejection": 42950,
     "liquidity-sweep:03-context": 27470,
     "liquidity-sweep:04-depth": 27418,
     "liquidity-sweep:05-volume": 27418,
     "liquidity-sweep:06-confidence": 156,
     "macd-deceleration-continuation:00-evaluated": 781244,
-    "macd-deceleration-continuation:01-trend": 523537,
-    "macd-deceleration-continuation:02-histogram-flip": 36220,
-    "macd-deceleration-continuation:03-flip-direction": 13953,
+    "macd-deceleration-continuation:01-trend": 523540,
+    "macd-deceleration-continuation:02-histogram-flip": 36221,
+    "macd-deceleration-continuation:03-flip-direction": 13952,
     "macd-deceleration-continuation:04-old-series": 5446,
     "macd-deceleration-continuation:05-decay": 156,
     "macd-deceleration-continuation:06-pause-candle": 112,
-    "macd-deceleration-continuation:07-rsi-adx": 59,
+    "macd-deceleration-continuation:07-rsi-adx": 58,
     "macd-deceleration-continuation:08-confidence": 13,
     "mean-reversion:00-evaluated": 781244,
     "mean-reversion:01-indicators": 781244,
     "mean-reversion:02-no-bos-block": 778931,
-    "mean-reversion:03-adx": 458618,
-    "mean-reversion:04-bar-geometry": 54567,
-    "mean-reversion:05-band-exit-rsi": 1454,
-    "mean-reversion:06-confidence": 332,
+    "mean-reversion:03-adx": 458582,
+    "mean-reversion:04-bar-geometry": 54561,
+    "mean-reversion:05-band-exit-rsi": 1453,
+    "mean-reversion:06-confidence": 331,
     "rising-three-methods:00-evaluated": 781244,
-    "rising-three-methods:01-trend": 129910,
-    "rising-three-methods:02-session": 81040,
+    "rising-three-methods:01-trend": 129909,
+    "rising-three-methods:02-session": 81038,
     "rising-three-methods:03-candle1": 5352,
     "rising-three-methods:04-consolidation": 13,
     "rising-three-methods:05-candle5": 1,
@@ -168,32 +168,32 @@
     "rising-three-methods:09-soft-filters": 1,
     "rising-three-methods:10-confidence": 1,
     "shooting-star:00-evaluated": 781244,
-    "shooting-star:01-context": 456408,
-    "shooting-star:02-session": 257007,
+    "shooting-star:01-context": 456414,
+    "shooting-star:02-session": 257010,
     "shooting-star:03-rsi": 82121,
-    "shooting-star:04-geometry": 3147,
+    "shooting-star:04-geometry": 3148,
     "shooting-star:05-confirmation": 782,
     "shooting-star:06-confidence": 6,
     "tweezer-bottom:00-evaluated": 781244,
     "tweezer-bottom:01-twin-extreme": 780613,
     "tweezer-bottom:02-body-direction": 360508,
-    "tweezer-bottom:03-trend-context": 207925,
-    "tweezer-bottom:04-session": 126400,
-    "tweezer-bottom:05-rsi": 67612,
-    "tweezer-bottom:06-confirmation": 32155,
+    "tweezer-bottom:03-trend-context": 207918,
+    "tweezer-bottom:04-session": 126392,
+    "tweezer-bottom:05-rsi": 67605,
+    "tweezer-bottom:06-confirmation": 32154,
     "tweezer-top:00-evaluated": 781244,
     "tweezer-top:01-twin-extreme": 780662,
     "tweezer-top:02-body-direction": 357951,
-    "tweezer-top:03-trend-context": 208398,
-    "tweezer-top:04-session": 127312,
-    "tweezer-top:05-rsi": 69732,
-    "tweezer-top:06-confirmation": 32764
+    "tweezer-top:03-trend-context": 208403,
+    "tweezer-top:04-session": 127311,
+    "tweezer-top:05-rsi": 69731,
+    "tweezer-top:06-confirmation": 32763
   },
   "diagnosticFunnel": {
-    "falling-three-methods:04-fail-at-candle-2": 4825,
+    "falling-three-methods:04-fail-at-candle-2": 4824,
     "falling-three-methods:04-fail-at-candle-3": 279,
     "falling-three-methods:04-fail-at-candle-4": 46,
-    "falling-three-methods:04-fail-body-vs-avg": 4103,
+    "falling-three-methods:04-fail-body-vs-avg": 4102,
     "falling-three-methods:04-fail-range-breach": 1047,
     "hammer:htf-pass-0.40-range": 3,
     "hammer:htf-pass-other": 5,
@@ -204,26 +204,26 @@
     "hanging-man:htf-seen-0.40-range": 228,
     "hanging-man:htf-seen-other": 501,
     "htf-baseline:bars": 781244,
-    "htf-baseline:buy-0.40-range": 263643,
+    "htf-baseline:buy-0.40-range": 263642,
     "htf-baseline:buy-0.75-choch": 9005,
-    "htf-baseline:buy-1.00-bos": 9937,
+    "htf-baseline:buy-1.00-bos": 9938,
     "htf-baseline:buy-other": 498659,
-    "htf-baseline:flag-bos": 37794,
+    "htf-baseline:flag-bos": 37796,
     "htf-baseline:flag-choch": 17236,
-    "htf-baseline:sell-0.40-range": 263643,
+    "htf-baseline:sell-0.40-range": 263642,
     "htf-baseline:sell-0.75-choch": 8231,
-    "htf-baseline:sell-1.00-bos": 9959,
+    "htf-baseline:sell-1.00-bos": 9960,
     "htf-baseline:sell-other": 499411,
     "htf-baseline:trend-down": 258131,
-    "htf-baseline:trend-range": 263643,
-    "htf-baseline:trend-up": 259470,
+    "htf-baseline:trend-range": 263642,
+    "htf-baseline:trend-up": 259471,
     "inverted-hammer:htf-pass-0.40-range": 3,
     "inverted-hammer:htf-pass-other": 5,
     "inverted-hammer:htf-seen-0.40-range": 230,
     "inverted-hammer:htf-seen-other": 506,
     "macd-deceleration-continuation:04-series-len-4": 891,
-    "macd-deceleration-continuation:04-series-len-5": 637,
-    "macd-deceleration-continuation:04-series-len-6": 500,
+    "macd-deceleration-continuation:04-series-len-5": 638,
+    "macd-deceleration-continuation:04-series-len-6": 499,
     "macd-deceleration-continuation:04-series-len-7": 513,
     "macd-deceleration-continuation:04-series-len-8+": 2905,
     "macd-deceleration-continuation:05-fail-chain-step-1": 2769,
@@ -243,20 +243,20 @@
     "macd-deceleration-continuation:08pre-confidence-0.70": 1,
     "macd-deceleration-continuation:08pre-fail-confidence": 14,
     "macd-deceleration-continuation:08pre-fail-fib-786": 29,
-    "macd-deceleration-continuation:08pre-fail-news-atr": 3,
-    "mean-reversion:05a-band-exit-only-buy": 3326,
+    "macd-deceleration-continuation:08pre-fail-news-atr": 2,
+    "mean-reversion:05a-band-exit-only-buy": 3324,
     "mean-reversion:05a-band-exit-only-sell": 3173,
-    "mean-reversion:05b-band-exit-and-rsi-buy": 742,
+    "mean-reversion:05b-band-exit-and-rsi-buy": 741,
     "mean-reversion:05b-band-exit-and-rsi-sell": 712,
     "mean-reversion:05c-band-walk-blocked-buy": 746,
     "mean-reversion:05c-band-walk-blocked-sell": 720,
-    "mean-reversion:05d-htf-against-buy": 1028,
+    "mean-reversion:05d-htf-against-buy": 1027,
     "mean-reversion:05d-htf-against-sell": 1033,
     "mean-reversion:06pre-base-0.1": 16,
     "mean-reversion:06pre-base-0.2": 137,
     "mean-reversion:06pre-base-0.3": 303,
     "mean-reversion:06pre-base-0.4": 325,
-    "mean-reversion:06pre-base-0.5": 289,
+    "mean-reversion:06pre-base-0.5": 288,
     "mean-reversion:06pre-base-0.6": 221,
     "mean-reversion:06pre-base-0.7": 96,
     "mean-reversion:06pre-base-0.8": 45,
@@ -267,12 +267,12 @@
     "mean-reversion:06pre-confidence-0.3": 260,
     "mean-reversion:06pre-confidence-0.4": 252,
     "mean-reversion:06pre-confidence-0.5": 166,
-    "mean-reversion:06pre-confidence-0.6": 176,
+    "mean-reversion:06pre-confidence-0.6": 175,
     "mean-reversion:06pre-confidence-0.7": 112,
     "mean-reversion:06pre-confidence-0.8": 70,
     "mean-reversion:06pre-confidence-0.9": 34,
     "mean-reversion:06pre-confidence-1.0": 37,
-    "mean-reversion:06pre-idealFlat-false": 1312,
+    "mean-reversion:06pre-idealFlat-false": 1311,
     "mean-reversion:06pre-idealFlat-true": 142,
     "rising-three-methods:04-fail-at-candle-2": 4999,
     "rising-three-methods:04-fail-at-candle-3": 301,
@@ -284,61 +284,61 @@
     "shooting-star:htf-seen-0.40-range": 247,
     "shooting-star:htf-seen-other": 535,
     "tweezer-bottom:07pre-confidence-0.1": 15474,
-    "tweezer-bottom:07pre-confidence-0.2": 16659,
+    "tweezer-bottom:07pre-confidence-0.2": 16658,
     "tweezer-bottom:07pre-confidence-0.3": 15,
     "tweezer-bottom:07pre-confidence-0.4": 7,
     "tweezer-bottom:07pre-confidence-volneutral-0.1": 12743,
-    "tweezer-bottom:07pre-confidence-volneutral-0.2": 19197,
+    "tweezer-bottom:07pre-confidence-volneutral-0.2": 19196,
     "tweezer-bottom:07pre-confidence-volneutral-0.3": 206,
     "tweezer-bottom:07pre-confidence-volneutral-0.4": 9,
-    "tweezer-bottom:07pre-confirm-strong": 23203,
-    "tweezer-bottom:07pre-confirm-weak": 8952,
+    "tweezer-bottom:07pre-confirm-strong": 23200,
+    "tweezer-bottom:07pre-confirm-weak": 8954,
     "tweezer-bottom:07pre-htf-0.40-range": 10418,
     "tweezer-bottom:07pre-htf-0.75-choch": 14,
     "tweezer-bottom:07pre-htf-1.00-bos": 12,
-    "tweezer-bottom:07pre-htf-other": 21711,
+    "tweezer-bottom:07pre-htf-other": 21710,
     "tweezer-bottom:07pre-joint-htf0.40-range+rsi-30-35": 636,
     "tweezer-bottom:07pre-joint-htf0.40-range+rsi-35-50": 9530,
     "tweezer-bottom:07pre-joint-htf0.40-range+rsi-lt30": 252,
     "tweezer-bottom:07pre-joint-htf0.75-choch+rsi-35-50": 14,
     "tweezer-bottom:07pre-joint-htf1.00-bos+rsi-35-50": 12,
-    "tweezer-bottom:07pre-joint-htfother+rsi-30-35": 1390,
-    "tweezer-bottom:07pre-joint-htfother+rsi-35-50": 19715,
+    "tweezer-bottom:07pre-joint-htfother+rsi-30-35": 1391,
+    "tweezer-bottom:07pre-joint-htfother+rsi-35-50": 19713,
     "tweezer-bottom:07pre-joint-htfother+rsi-lt30": 606,
-    "tweezer-bottom:07pre-passes-actual-false": 32155,
-    "tweezer-bottom:07pre-passes-volneutral-false": 32155,
-    "tweezer-bottom:07pre-rsi-30-35": 2026,
-    "tweezer-bottom:07pre-rsi-35-50": 29271,
+    "tweezer-bottom:07pre-passes-actual-false": 32154,
+    "tweezer-bottom:07pre-passes-volneutral-false": 32154,
+    "tweezer-bottom:07pre-rsi-30-35": 2027,
+    "tweezer-bottom:07pre-rsi-35-50": 29269,
     "tweezer-bottom:07pre-rsi-lt30": 858,
-    "tweezer-bottom:07pre-volume-none": 32155,
-    "tweezer-top:07pre-confidence-0.1": 15792,
+    "tweezer-bottom:07pre-volume-none": 32154,
+    "tweezer-top:07pre-confidence-0.1": 15791,
     "tweezer-top:07pre-confidence-0.2": 16957,
     "tweezer-top:07pre-confidence-0.3": 10,
     "tweezer-top:07pre-confidence-0.4": 5,
     "tweezer-top:07pre-confidence-volneutral-0.1": 12947,
-    "tweezer-top:07pre-confidence-volneutral-0.2": 19600,
+    "tweezer-top:07pre-confidence-volneutral-0.2": 19599,
     "tweezer-top:07pre-confidence-volneutral-0.3": 212,
     "tweezer-top:07pre-confidence-volneutral-0.4": 5,
     "tweezer-top:07pre-confirm-strong": 23522,
-    "tweezer-top:07pre-confirm-weak": 9242,
+    "tweezer-top:07pre-confirm-weak": 9241,
     "tweezer-top:07pre-htf-0.40-range": 10638,
     "tweezer-top:07pre-htf-0.75-choch": 14,
     "tweezer-top:07pre-htf-1.00-bos": 5,
-    "tweezer-top:07pre-htf-other": 22107,
+    "tweezer-top:07pre-htf-other": 22106,
     "tweezer-top:07pre-joint-htf0.40-range+rsi-50-65": 9687,
     "tweezer-top:07pre-joint-htf0.40-range+rsi-65-70": 690,
     "tweezer-top:07pre-joint-htf0.40-range+rsi-gt70": 261,
     "tweezer-top:07pre-joint-htf0.75-choch+rsi-50-65": 14,
     "tweezer-top:07pre-joint-htf1.00-bos+rsi-50-65": 5,
-    "tweezer-top:07pre-joint-htfother+rsi-50-65": 19906,
+    "tweezer-top:07pre-joint-htfother+rsi-50-65": 19905,
     "tweezer-top:07pre-joint-htfother+rsi-65-70": 1577,
     "tweezer-top:07pre-joint-htfother+rsi-gt70": 624,
-    "tweezer-top:07pre-passes-actual-false": 32764,
-    "tweezer-top:07pre-passes-volneutral-false": 32764,
-    "tweezer-top:07pre-rsi-50-65": 29612,
+    "tweezer-top:07pre-passes-actual-false": 32763,
+    "tweezer-top:07pre-passes-volneutral-false": 32763,
+    "tweezer-top:07pre-rsi-50-65": 29611,
     "tweezer-top:07pre-rsi-65-70": 2267,
     "tweezer-top:07pre-rsi-gt70": 885,
-    "tweezer-top:07pre-volume-none": 32764
+    "tweezer-top:07pre-volume-none": 32763
   },
   "results": [
     {
@@ -346,16 +346,16 @@
       "setupType": null,
       "totalOccurrences": 37,
       "trainValCount": 31,
-      "testCount": 5,
+      "testCount": 6,
       "bestExpiryBars": 2,
-      "testAccuracy": 0.8,
-      "testWinCount": 4,
-      "testDecidedCount": 5,
+      "testAccuracy": 0.8333333333333334,
+      "testWinCount": 5,
+      "testDecidedCount": 6,
       "baselineMean": null,
       "baselineStd": null,
       "pValue": null,
       "significant": null,
-      "wilsonLowerBound": 0.37552826411853885,
+      "wilsonLowerBound": 0.4364905634363539,
       "passesWilsonGate": false,
       "status": "insufficient-data",
       "independentCount": null,
@@ -376,55 +376,55 @@
           "symbolId": "USDJPY",
           "totalOccurrences": 12,
           "testCount": 11,
-          "testDecided": 5,
-          "testAccuracy": 1
+          "testDecided": 11,
+          "testAccuracy": 0.6363636363636364
         },
         {
           "symbolId": "GBPUSD",
           "totalOccurrences": 9,
           "testCount": 9,
-          "testDecided": 4,
-          "testAccuracy": 0.75
+          "testDecided": 9,
+          "testAccuracy": 0.8888888888888888
         },
         {
           "symbolId": "EURUSD",
           "totalOccurrences": 8,
           "testCount": 4,
-          "testDecided": 2,
-          "testAccuracy": 1
+          "testDecided": 4,
+          "testAccuracy": 0.75
         },
         {
           "symbolId": "AUDUSD",
           "totalOccurrences": 8,
           "testCount": 7,
-          "testDecided": 3,
-          "testAccuracy": 1
+          "testDecided": 5,
+          "testAccuracy": 0.8
         }
       ],
       "perExpiry": [
         {
           "expiryBars": 2,
           "trainValAccuracy": 0.6666666666666666,
-          "testAccuracy": 0.9285714285714286,
-          "testDecided": 14
+          "testAccuracy": 0.7586206896551724,
+          "testDecided": 29
         },
         {
           "expiryBars": 3,
           "trainValAccuracy": 0.6666666666666666,
-          "testAccuracy": 0.875,
-          "testDecided": 16
+          "testAccuracy": 0.7142857142857143,
+          "testDecided": 28
         },
         {
           "expiryBars": 5,
           "trainValAccuracy": 0.5,
-          "testAccuracy": 0.8333333333333334,
-          "testDecided": 18
+          "testAccuracy": 0.6666666666666666,
+          "testDecided": 30
         },
         {
           "expiryBars": 10,
           "trainValAccuracy": 0.8333333333333334,
-          "testAccuracy": 0.6818181818181818,
-          "testDecided": 22
+          "testAccuracy": 0.6206896551724138,
+          "testDecided": 29
         }
       ],
       "perFold": [
@@ -453,8 +453,8 @@
           "fold": 4,
           "trainCount": 31,
           "bestExpiryBars": 2,
-          "testDecided": 5,
-          "testWins": 4
+          "testDecided": 6,
+          "testWins": 5
         }
       ]
     },
@@ -463,16 +463,16 @@
       "setupType": "reversal-at-key-level",
       "totalOccurrences": 155,
       "trainValCount": 262,
-      "testCount": 50,
+      "testCount": 97,
       "bestExpiryBars": 1,
-      "testAccuracy": 0.52,
-      "testWinCount": 26,
-      "testDecidedCount": 50,
+      "testAccuracy": 0.5154639175257731,
+      "testWinCount": 50,
+      "testDecidedCount": 97,
       "baselineMean": null,
       "baselineStd": null,
       "pValue": null,
       "significant": null,
-      "wilsonLowerBound": 0.38511512258808434,
+      "wilsonLowerBound": 0.41732951901522114,
       "passesWilsonGate": false,
       "status": "insufficient-data",
       "independentCount": null,
@@ -493,49 +493,49 @@
           "symbolId": "USDJPY",
           "totalOccurrences": 59,
           "testCount": 51,
-          "testDecided": 20,
-          "testAccuracy": 0.4
+          "testDecided": 48,
+          "testAccuracy": 0.5
         },
         {
           "symbolId": "EURUSD",
           "totalOccurrences": 35,
           "testCount": 26,
-          "testDecided": 15,
-          "testAccuracy": 0.4666666666666667
+          "testDecided": 25,
+          "testAccuracy": 0.4
         },
         {
           "symbolId": "GBPUSD",
           "totalOccurrences": 33,
           "testCount": 25,
-          "testDecided": 12,
-          "testAccuracy": 0.5
+          "testDecided": 25,
+          "testAccuracy": 0.56
         },
         {
           "symbolId": "AUDUSD",
           "totalOccurrences": 28,
           "testCount": 27,
-          "testDecided": 8,
-          "testAccuracy": 0.875
+          "testDecided": 26,
+          "testAccuracy": 0.6538461538461539
         }
       ],
       "perExpiry": [
         {
           "expiryBars": 1,
-          "trainValAccuracy": 0.47058823529411764,
-          "testAccuracy": 0.509090909090909,
-          "testDecided": 55
+          "trainValAccuracy": 0.44,
+          "testAccuracy": 0.5241935483870968,
+          "testDecided": 124
         },
         {
           "expiryBars": 2,
           "trainValAccuracy": 0.5,
-          "testAccuracy": 0.5285714285714286,
-          "testDecided": 70
+          "testAccuracy": 0.5470085470085471,
+          "testDecided": 117
         },
         {
           "expiryBars": 3,
-          "trainValAccuracy": 0.5789473684210527,
-          "testAccuracy": 0.5641025641025641,
-          "testDecided": 78
+          "trainValAccuracy": 0.5416666666666666,
+          "testAccuracy": 0.5691056910569106,
+          "testDecided": 123
         }
       ],
       "perFold": [
@@ -550,278 +550,50 @@
           "fold": 2,
           "trainCount": 53,
           "bestExpiryBars": 1,
-          "testDecided": 14,
-          "testWins": 7
+          "testDecided": 33,
+          "testWins": 17
         },
         {
           "fold": 3,
           "trainCount": 87,
-          "bestExpiryBars": 1,
-          "testDecided": 17,
-          "testWins": 6
+          "bestExpiryBars": 3,
+          "testDecided": 33,
+          "testWins": 15
         },
         {
           "fold": 4,
           "trainCount": 122,
-          "bestExpiryBars": 3,
-          "testDecided": 19,
-          "testWins": 13
-        }
-      ]
-    },
-    {
-      "patternName": "marubozu-bullish",
-      "setupType": null,
-      "totalOccurrences": 470,
-      "trainValCount": 938,
-      "testCount": 218,
-      "bestExpiryBars": 3,
-      "testAccuracy": 0.518348623853211,
-      "testWinCount": 113,
-      "testDecidedCount": 218,
-      "baselineMean": 0.5,
-      "baselineStd": null,
-      "pValue": 0.6355297753805583,
-      "significant": false,
-      "wilsonLowerBound": 0.45227766332481395,
-      "passesWilsonGate": false,
-      "status": "ok",
-      "independentCount": 415,
-      "independentTestDecided": 203,
-      "testAccuracyDeduped": 0.5123152709359606,
-      "pValueDeduped": 0.7789880814172994,
-      "independentTestWins": 104,
-      "wilsonLowerBoundDeduped": 0.4439660470846975,
-      "passesWilsonGateDeduped": false,
-      "driftBaseline": 0.5123152709359606,
-      "requiredWinRate": 0.5555555555555556,
-      "passesBreakevenGate": false,
-      "significantDeduped": false,
-      "verdict": "no-evidence",
-      "verdictNote": "not distinguishable from baseline (deduplicated)",
-      "perSymbol": [
-        {
-          "symbolId": "USDJPY",
-          "totalOccurrences": 155,
-          "testCount": 123,
-          "testDecided": 77,
-          "testAccuracy": 0.5584415584415584
-        },
-        {
-          "symbolId": "AUDUSD",
-          "totalOccurrences": 115,
-          "testCount": 95,
-          "testDecided": 46,
-          "testAccuracy": 0.43478260869565216
-        },
-        {
-          "symbolId": "GBPUSD",
-          "totalOccurrences": 114,
-          "testCount": 85,
-          "testDecided": 55,
-          "testAccuracy": 0.6181818181818182
-        },
-        {
-          "symbolId": "EURUSD",
-          "totalOccurrences": 86,
-          "testCount": 66,
-          "testDecided": 49,
-          "testAccuracy": 0.46938775510204084
-        }
-      ],
-      "perExpiry": [
-        {
-          "expiryBars": 1,
-          "trainValAccuracy": 0.5,
-          "testAccuracy": 0.5644171779141104,
-          "testDecided": 163
-        },
-        {
-          "expiryBars": 2,
-          "trainValAccuracy": 0.5616438356164384,
-          "testAccuracy": 0.5130890052356021,
-          "testDecided": 191
-        },
-        {
-          "expiryBars": 3,
-          "trainValAccuracy": 0.5365853658536586,
-          "testAccuracy": 0.5286343612334802,
-          "testDecided": 227
-        }
-      ],
-      "perFold": [
-        {
-          "fold": 1,
-          "trainCount": 101,
           "bestExpiryBars": 2,
-          "testDecided": 55,
-          "testWins": 21
-        },
-        {
-          "fold": 2,
-          "trainCount": 197,
-          "bestExpiryBars": 3,
-          "testDecided": 44,
-          "testWins": 27
-        },
-        {
-          "fold": 3,
-          "trainCount": 272,
-          "bestExpiryBars": 3,
-          "testDecided": 56,
-          "testWins": 25
-        },
-        {
-          "fold": 4,
-          "trainCount": 368,
-          "bestExpiryBars": 3,
-          "testDecided": 63,
-          "testWins": 40
-        }
-      ]
-    },
-    {
-      "patternName": "fvg-rejection",
-      "setupType": null,
-      "totalOccurrences": 6118,
-      "trainValCount": 12156,
-      "testCount": 1549,
-      "bestExpiryBars": 1,
-      "testAccuracy": 0.5067785668173015,
-      "testWinCount": 785,
-      "testDecidedCount": 1549,
-      "baselineMean": 0.5,
-      "baselineStd": null,
-      "pValue": 0.6113522521206038,
-      "significant": false,
-      "wilsonLowerBound": 0.48189483803041533,
-      "passesWilsonGate": false,
-      "status": "ok",
-      "independentCount": 5192,
-      "independentTestDecided": 1317,
-      "testAccuracyDeduped": 0.5087319665907365,
-      "pValueDeduped": 0.5443852434149962,
-      "independentTestWins": 670,
-      "wilsonLowerBoundDeduped": 0.48174565298800254,
-      "passesWilsonGateDeduped": false,
-      "driftBaseline": 0.49988325091712893,
-      "requiredWinRate": 0.5555555555555556,
-      "passesBreakevenGate": false,
-      "significantDeduped": false,
-      "verdict": "no-evidence",
-      "verdictNote": "not distinguishable from baseline (deduplicated)",
-      "perSymbol": [
-        {
-          "symbolId": "USDJPY",
-          "totalOccurrences": 1584,
-          "testCount": 1251,
-          "testDecided": 448,
-          "testAccuracy": 0.5245535714285714
-        },
-        {
-          "symbolId": "EURUSD",
-          "totalOccurrences": 1542,
-          "testCount": 1217,
-          "testDecided": 381,
-          "testAccuracy": 0.48556430446194226
-        },
-        {
-          "symbolId": "GBPUSD",
-          "totalOccurrences": 1508,
-          "testCount": 1213,
-          "testDecided": 402,
-          "testAccuracy": 0.5373134328358209
-        },
-        {
-          "symbolId": "AUDUSD",
-          "totalOccurrences": 1484,
-          "testCount": 1197,
-          "testDecided": 318,
-          "testAccuracy": 0.46855345911949686
-        }
-      ],
-      "perExpiry": [
-        {
-          "expiryBars": 1,
-          "trainValAccuracy": 0.5266666666666666,
-          "testAccuracy": 0.5067785668173015,
-          "testDecided": 1549
-        },
-        {
-          "expiryBars": 2,
-          "trainValAccuracy": 0.504054054054054,
-          "testAccuracy": 0.4850849013308857,
-          "testDecided": 2179
-        },
-        {
-          "expiryBars": 3,
-          "trainValAccuracy": 0.493491124260355,
-          "testAccuracy": 0.47548058061985093,
-          "testDecided": 2549
-        },
-        {
-          "expiryBars": 5,
-          "trainValAccuracy": 0.4950711938663746,
-          "testAccuracy": 0.48003992015968067,
-          "testDecided": 3006
-        }
-      ],
-      "perFold": [
-        {
-          "fold": 1,
-          "trainCount": 1240,
-          "bestExpiryBars": 1,
-          "testDecided": 425,
-          "testWins": 211
-        },
-        {
-          "fold": 2,
-          "trainCount": 2380,
-          "bestExpiryBars": 1,
-          "testDecided": 370,
-          "testWins": 175
-        },
-        {
-          "fold": 3,
-          "trainCount": 3628,
-          "bestExpiryBars": 1,
-          "testDecided": 393,
-          "testWins": 212
-        },
-        {
-          "fold": 4,
-          "trainCount": 4908,
-          "bestExpiryBars": 1,
-          "testDecided": 361,
-          "testWins": 187
+          "testDecided": 31,
+          "testWins": 18
         }
       ]
     },
     {
       "patternName": "strong-order-block-reaction",
       "setupType": null,
-      "totalOccurrences": 28394,
-      "trainValCount": 56308,
-      "testCount": 16021,
+      "totalOccurrences": 28395,
+      "trainValCount": 56309,
+      "testCount": 22333,
       "bestExpiryBars": 10,
-      "testAccuracy": 0.500280881343237,
-      "testWinCount": 8015,
-      "testDecidedCount": 16021,
+      "testAccuracy": 0.5002014955447096,
+      "testWinCount": 11171,
+      "testDecidedCount": 22333,
       "baselineMean": 0.5,
       "baselineStd": null,
-      "pValue": 0.949604249407147,
+      "pValue": 0.9573079004862636,
       "significant": false,
-      "wilsonLowerBound": 0.4925392424140864,
+      "wilsonLowerBound": 0.493644310292667,
       "passesWilsonGate": false,
       "status": "ok",
       "independentCount": 5373,
-      "independentTestDecided": 1262,
-      "testAccuracyDeduped": 0.5031695721077655,
-      "pValueDeduped": 0.8438010763848347,
-      "independentTestWins": 635,
-      "wilsonLowerBoundDeduped": 0.4756159096311946,
+      "independentTestDecided": 4170,
+      "testAccuracyDeduped": 0.5052757793764988,
+      "pValueDeduped": 0.5054881740483943,
+      "independentTestWins": 2107,
+      "wilsonLowerBoundDeduped": 0.49010272731298715,
       "passesWilsonGateDeduped": false,
-      "driftBaseline": 0.49926160523004515,
+      "driftBaseline": 0.5001055845970706,
       "requiredWinRate": 0.5555555555555556,
       "passesBreakevenGate": false,
       "significantDeduped": false,
@@ -832,73 +604,73 @@
           "symbolId": "AUDUSD",
           "totalOccurrences": 7248,
           "testCount": 5843,
-          "testDecided": 3872,
-          "testAccuracy": 0.5036157024793388
+          "testDecided": 5715,
+          "testAccuracy": 0.5032370953630796
         },
         {
           "symbolId": "GBPUSD",
           "totalOccurrences": 7079,
           "testCount": 5660,
-          "testDecided": 4119,
-          "testAccuracy": 0.48555474629764506
+          "testDecided": 5549,
+          "testAccuracy": 0.4838709677419355
         },
         {
           "symbolId": "EURUSD",
-          "totalOccurrences": 7048,
-          "testCount": 5606,
-          "testDecided": 3925,
-          "testAccuracy": 0.5080254777070063
+          "totalOccurrences": 7049,
+          "testCount": 5607,
+          "testDecided": 5495,
+          "testAccuracy": 0.5122838944494995
         },
         {
           "symbolId": "USDJPY",
           "totalOccurrences": 7019,
           "testCount": 5689,
-          "testDecided": 4105,
-          "testAccuracy": 0.5045066991473812
+          "testDecided": 5574,
+          "testAccuracy": 0.5014352350197345
         }
       ],
       "perExpiry": [
         {
           "expiryBars": 1,
-          "trainValAccuracy": 0.5040263543191801,
-          "testAccuracy": 0.4974679773607388,
-          "testDecided": 6714
+          "trainValAccuracy": 0.4942701484125493,
+          "testAccuracy": 0.49603174603174605,
+          "testDecided": 20916
         },
         {
           "expiryBars": 2,
-          "trainValAccuracy": 0.49623624782860454,
-          "testAccuracy": 0.49857491856677527,
-          "testDecided": 9824
+          "trainValAccuracy": 0.4982456140350877,
+          "testAccuracy": 0.49371200519745695,
+          "testDecided": 21549
         },
         {
           "expiryBars": 3,
-          "trainValAccuracy": 0.4990733386285412,
-          "testAccuracy": 0.49982638888888886,
-          "testDecided": 11520
+          "trainValAccuracy": 0.4954128440366973,
+          "testAccuracy": 0.500411823922394,
+          "testDecided": 21854
         },
         {
           "expiryBars": 5,
-          "trainValAccuracy": 0.5091951277764509,
-          "testAccuracy": 0.5027189888300999,
-          "testDecided": 13608
+          "trainValAccuracy": 0.5060197008391099,
+          "testAccuracy": 0.49950154069240527,
+          "testDecided": 22068
         },
         {
           "expiryBars": 10,
-          "trainValAccuracy": 0.5206040992448759,
-          "testAccuracy": 0.500280881343237,
-          "testDecided": 16021
+          "trainValAccuracy": 0.5145228215767634,
+          "testAccuracy": 0.5002014955447096,
+          "testDecided": 22333
         },
         {
           "expiryBars": 20,
-          "trainValAccuracy": 0.5078748210267948,
-          "testAccuracy": 0.49758641735560116,
-          "testDecided": 18023
+          "trainValAccuracy": 0.5071286771340913,
+          "testAccuracy": 0.4989104816115978,
+          "testDecided": 22487
         },
         {
           "expiryBars": 30,
-          "trainValAccuracy": 0.5005935892362485,
-          "testAccuracy": 0.4951959005017615,
-          "testDecided": 18734
+          "trainValAccuracy": 0.5,
+          "testAccuracy": 0.4955811164897633,
+          "testDecided": 22517
         }
       ],
       "perFold": [
@@ -906,57 +678,57 @@
           "fold": 1,
           "trainCount": 5596,
           "bestExpiryBars": 10,
-          "testDecided": 4160,
-          "testWins": 2081
+          "testDecided": 5540,
+          "testWins": 2762
         },
         {
           "fold": 2,
           "trainCount": 11231,
           "bestExpiryBars": 10,
-          "testDecided": 3883,
-          "testWins": 1891
+          "testDecided": 5537,
+          "testWins": 2716
         },
         {
           "fold": 3,
           "trainCount": 16901,
           "bestExpiryBars": 10,
-          "testDecided": 4035,
-          "testWins": 2060
+          "testDecided": 5571,
+          "testWins": 2844
         },
         {
           "fold": 4,
-          "trainCount": 22580,
+          "trainCount": 22581,
           "bestExpiryBars": 10,
-          "testDecided": 3943,
-          "testWins": 1983
+          "testDecided": 5685,
+          "testWins": 2849
         }
       ]
     },
     {
-      "patternName": "order-block-nested",
+      "patternName": "fvg-sweep-return",
       "setupType": null,
-      "totalOccurrences": 2253,
-      "trainValCount": 4635,
-      "testCount": 1422,
-      "bestExpiryBars": 30,
-      "testAccuracy": 0.4929676511954993,
-      "testWinCount": 701,
-      "testDecidedCount": 1422,
+      "totalOccurrences": 1973,
+      "trainValCount": 3993,
+      "testCount": 1455,
+      "bestExpiryBars": 3,
+      "testAccuracy": 0.48934707903780067,
+      "testWinCount": 712,
+      "testDecidedCount": 1455,
       "baselineMean": 0.5,
       "baselineStd": null,
-      "pValue": 0.614380222175951,
+      "pValue": 0.43159421935241693,
       "significant": false,
-      "wilsonLowerBound": 0.46703598700988963,
+      "wilsonLowerBound": 0.4637229874519241,
       "passesWilsonGate": false,
       "status": "ok",
-      "independentCount": 883,
-      "independentTestDecided": 556,
-      "testAccuracyDeduped": 0.5017985611510791,
-      "pValueDeduped": 0.9661773688475319,
-      "independentTestWins": 279,
-      "wilsonLowerBoundDeduped": 0.4603680690117292,
+      "independentCount": 1565,
+      "independentTestDecided": 1170,
+      "testAccuracyDeduped": 0.4931623931623932,
+      "pValueDeduped": 0.6610211573512501,
+      "independentTestWins": 577,
+      "wilsonLowerBoundDeduped": 0.46458379481103124,
       "passesWilsonGateDeduped": false,
-      "driftBaseline": 0.5015656539516589,
+      "driftBaseline": 0.5006837606837606,
       "requiredWinRate": 0.5555555555555556,
       "passesBreakevenGate": false,
       "significantDeduped": false,
@@ -965,57 +737,420 @@
       "perSymbol": [
         {
           "symbolId": "EURUSD",
-          "totalOccurrences": 635,
-          "testCount": 510,
-          "testDecided": 432,
-          "testAccuracy": 0.5370370370370371
+          "totalOccurrences": 534,
+          "testCount": 404,
+          "testDecided": 377,
+          "testAccuracy": 0.4562334217506631
         },
         {
           "symbolId": "GBPUSD",
-          "totalOccurrences": 565,
-          "testCount": 432,
-          "testDecided": 378,
-          "testAccuracy": 0.5423280423280423
+          "totalOccurrences": 510,
+          "testCount": 412,
+          "testDecided": 397,
+          "testAccuracy": 0.44836272040302266
         },
         {
           "symbolId": "AUDUSD",
-          "totalOccurrences": 545,
-          "testCount": 429,
-          "testDecided": 352,
-          "testAccuracy": 0.4090909090909091
+          "totalOccurrences": 479,
+          "testCount": 376,
+          "testDecided": 359,
+          "testAccuracy": 0.5013927576601671
         },
         {
           "symbolId": "USDJPY",
-          "totalOccurrences": 508,
-          "testCount": 349,
-          "testDecided": 286,
-          "testAccuracy": 0.506993006993007
+          "totalOccurrences": 450,
+          "testCount": 347,
+          "testDecided": 340,
+          "testAccuracy": 0.5117647058823529
+        }
+      ],
+      "perExpiry": [
+        {
+          "expiryBars": 1,
+          "trainValAccuracy": 0.4844124700239808,
+          "testAccuracy": 0.5010511562718991,
+          "testDecided": 1427
+        },
+        {
+          "expiryBars": 2,
+          "trainValAccuracy": 0.48936170212765956,
+          "testAccuracy": 0.47959183673469385,
+          "testDecided": 1470
+        },
+        {
+          "expiryBars": 3,
+          "trainValAccuracy": 0.5175644028103045,
+          "testAccuracy": 0.47793618465716226,
+          "testDecided": 1473
+        },
+        {
+          "expiryBars": 5,
+          "trainValAccuracy": 0.47183098591549294,
+          "testAccuracy": 0.481358189081225,
+          "testDecided": 1502
+        },
+        {
+          "expiryBars": 10,
+          "trainValAccuracy": 0.4513888888888889,
+          "testAccuracy": 0.4669749009247028,
+          "testDecided": 1514
+        },
+        {
+          "expiryBars": 20,
+          "trainValAccuracy": 0.45496535796766746,
+          "testAccuracy": 0.46885245901639344,
+          "testDecided": 1525
+        }
+      ],
+      "perFold": [
+        {
+          "fold": 1,
+          "trainCount": 434,
+          "bestExpiryBars": 3,
+          "testDecided": 362,
+          "testWins": 175
+        },
+        {
+          "fold": 2,
+          "trainCount": 804,
+          "bestExpiryBars": 3,
+          "testDecided": 345,
+          "testWins": 163
+        },
+        {
+          "fold": 3,
+          "trainCount": 1166,
+          "bestExpiryBars": 1,
+          "testDecided": 388,
+          "testWins": 190
+        },
+        {
+          "fold": 4,
+          "trainCount": 1589,
+          "bestExpiryBars": 1,
+          "testDecided": 360,
+          "testWins": 184
+        }
+      ]
+    },
+    {
+      "patternName": "order-block-continuation",
+      "setupType": null,
+      "totalOccurrences": 7761,
+      "trainValCount": 15759,
+      "testCount": 6107,
+      "bestExpiryBars": 30,
+      "testAccuracy": 0.48567217946618635,
+      "testWinCount": 2966,
+      "testDecidedCount": 6107,
+      "baselineMean": 0.5,
+      "baselineStd": null,
+      "pValue": 0.02596834611196145,
+      "significant": false,
+      "wilsonLowerBound": 0.4731498530887293,
+      "passesWilsonGate": false,
+      "status": "ok",
+      "independentCount": 3164,
+      "independentTestDecided": 2518,
+      "testAccuracyDeduped": 0.4880857823669579,
+      "pValueDeduped": 0.23967893616875025,
+      "independentTestWins": 1229,
+      "wilsonLowerBoundDeduped": 0.4685945263548716,
+      "passesWilsonGateDeduped": false,
+      "driftBaseline": 0.5000283897163615,
+      "requiredWinRate": 0.5555555555555556,
+      "passesBreakevenGate": false,
+      "significantDeduped": false,
+      "verdict": "no-evidence",
+      "verdictNote": "not distinguishable from baseline (deduplicated)",
+      "perSymbol": [
+        {
+          "symbolId": "USDJPY",
+          "totalOccurrences": 2005,
+          "testCount": 1580,
+          "testDecided": 1567,
+          "testAccuracy": 0.4594767070835992
+        },
+        {
+          "symbolId": "GBPUSD",
+          "totalOccurrences": 1972,
+          "testCount": 1577,
+          "testDecided": 1563,
+          "testAccuracy": 0.49776071657069737
+        },
+        {
+          "symbolId": "EURUSD",
+          "totalOccurrences": 1960,
+          "testCount": 1535,
+          "testDecided": 1519,
+          "testAccuracy": 0.47662936142198814
+        },
+        {
+          "symbolId": "AUDUSD",
+          "totalOccurrences": 1824,
+          "testCount": 1467,
+          "testDecided": 1458,
+          "testAccuracy": 0.5102880658436214
         }
       ],
       "perExpiry": [
         {
           "expiryBars": 5,
-          "trainValAccuracy": 0.48737373737373735,
-          "testAccuracy": 0.5138226882745471,
-          "testDecided": 1049
+          "trainValAccuracy": 0.4910828025477707,
+          "testAccuracy": 0.47576723125943315,
+          "testDecided": 5963
         },
         {
           "expiryBars": 10,
-          "trainValAccuracy": 0.49514563106796117,
-          "testAccuracy": 0.5107438016528926,
-          "testDecided": 1210
+          "trainValAccuracy": 0.5025188916876574,
+          "testAccuracy": 0.47755237778516796,
+          "testDecided": 6014
         },
         {
           "expiryBars": 20,
-          "trainValAccuracy": 0.5509761388286334,
-          "testAccuracy": 0.49928469241773965,
-          "testDecided": 1398
+          "trainValAccuracy": 0.5163111668757842,
+          "testAccuracy": 0.47271228359439404,
+          "testDecided": 6065
         },
         {
           "expiryBars": 30,
-          "trainValAccuracy": 0.5534979423868313,
-          "testAccuracy": 0.5013812154696132,
-          "testDecided": 1448
+          "trainValAccuracy": 0.518170426065163,
+          "testAccuracy": 0.48567217946618635,
+          "testDecided": 6107
+        }
+      ],
+      "perFold": [
+        {
+          "fold": 1,
+          "trainCount": 1602,
+          "bestExpiryBars": 30,
+          "testDecided": 1581,
+          "testWins": 766
+        },
+        {
+          "fold": 2,
+          "trainCount": 3197,
+          "bestExpiryBars": 30,
+          "testDecided": 1476,
+          "testWins": 732
+        },
+        {
+          "fold": 3,
+          "trainCount": 4685,
+          "bestExpiryBars": 30,
+          "testDecided": 1576,
+          "testWins": 764
+        },
+        {
+          "fold": 4,
+          "trainCount": 6275,
+          "bestExpiryBars": 30,
+          "testDecided": 1474,
+          "testWins": 704
+        }
+      ]
+    },
+    {
+      "patternName": "inside-bar",
+      "setupType": null,
+      "totalOccurrences": 63998,
+      "trainValCount": 124452,
+      "testCount": 49534,
+      "bestExpiryBars": 5,
+      "testAccuracy": 0.48336496144062663,
+      "testWinCount": 23943,
+      "testDecidedCount": 49534,
+      "baselineMean": 0.5,
+      "baselineStd": null,
+      "pValue": 1.353226044000727e-13,
+      "significant": false,
+      "wilsonLowerBound": 0.4789655991127648,
+      "passesWilsonGate": false,
+      "status": "ok",
+      "independentCount": 32654,
+      "independentTestDecided": 25159,
+      "testAccuracyDeduped": 0.48614809809610876,
+      "pValueDeduped": 0.000011427988844664789,
+      "independentTestWins": 12231,
+      "wilsonLowerBoundDeduped": 0.47997460751188087,
+      "passesWilsonGateDeduped": false,
+      "driftBaseline": 0.49999500849386247,
+      "requiredWinRate": 0.5555555555555556,
+      "passesBreakevenGate": false,
+      "significantDeduped": false,
+      "verdict": "rejected",
+      "verdictNote": "significant below baseline (deduplicated)",
+      "perSymbol": [
+        {
+          "symbolId": "USDJPY",
+          "totalOccurrences": 16451,
+          "testCount": 13251,
+          "testDecided": 12826,
+          "testAccuracy": 0.48308124122875407
+        },
+        {
+          "symbolId": "EURUSD",
+          "totalOccurrences": 16438,
+          "testCount": 13349,
+          "testDecided": 12860,
+          "testAccuracy": 0.4867807153965785
+        },
+        {
+          "symbolId": "AUDUSD",
+          "totalOccurrences": 16043,
+          "testCount": 13225,
+          "testDecided": 12725,
+          "testAccuracy": 0.48919449901768175
+        },
+        {
+          "symbolId": "GBPUSD",
+          "totalOccurrences": 15066,
+          "testCount": 12227,
+          "testDecided": 11862,
+          "testAccuracy": 0.48752318327432137
+        }
+      ],
+      "perExpiry": [
+        {
+          "expiryBars": 1,
+          "trainValAccuracy": 0.4892879367054849,
+          "testAccuracy": 0.486445337280609,
+          "testDecided": 47290
+        },
+        {
+          "expiryBars": 2,
+          "trainValAccuracy": 0.4875065525074262,
+          "testAccuracy": 0.48816888181131457,
+          "testDecided": 48981
+        },
+        {
+          "expiryBars": 3,
+          "trainValAccuracy": 0.48750756462349787,
+          "testAccuracy": 0.48730954249944647,
+          "testDecided": 49683
+        },
+        {
+          "expiryBars": 5,
+          "trainValAccuracy": 0.4920376712328767,
+          "testAccuracy": 0.48662303821136593,
+          "testDecided": 50273
+        }
+      ],
+      "perFold": [
+        {
+          "fold": 1,
+          "trainCount": 11946,
+          "bestExpiryBars": 5,
+          "testDecided": 12074,
+          "testWins": 5888
+        },
+        {
+          "fold": 2,
+          "trainCount": 24396,
+          "bestExpiryBars": 1,
+          "testDecided": 11596,
+          "testWins": 5406
+        },
+        {
+          "fold": 3,
+          "trainCount": 37209,
+          "bestExpiryBars": 5,
+          "testDecided": 13216,
+          "testWins": 6544
+        },
+        {
+          "fold": 4,
+          "trainCount": 50901,
+          "bestExpiryBars": 5,
+          "testDecided": 12648,
+          "testWins": 6105
+        }
+      ]
+    },
+    {
+      "patternName": "order-block-nested",
+      "setupType": null,
+      "totalOccurrences": 2261,
+      "trainValCount": 4643,
+      "testCount": 1707,
+      "bestExpiryBars": 30,
+      "testAccuracy": 0.49502050380785,
+      "testWinCount": 845,
+      "testDecidedCount": 1707,
+      "baselineMean": 0.5,
+      "baselineStd": null,
+      "pValue": 0.6985752593681992,
+      "significant": false,
+      "wilsonLowerBound": 0.4713397962169993,
+      "passesWilsonGate": false,
+      "status": "ok",
+      "independentCount": 885,
+      "independentTestDecided": 681,
+      "testAccuracyDeduped": 0.48604992657856094,
+      "pValueDeduped": 0.49037212865133933,
+      "independentTestWins": 331,
+      "wilsonLowerBoundDeduped": 0.44869447005476765,
+      "passesWilsonGateDeduped": false,
+      "driftBaseline": 0.5005660243099355,
+      "requiredWinRate": 0.5555555555555556,
+      "passesBreakevenGate": false,
+      "significantDeduped": false,
+      "verdict": "no-evidence",
+      "verdictNote": "not distinguishable from baseline (deduplicated)",
+      "perSymbol": [
+        {
+          "symbolId": "EURUSD",
+          "totalOccurrences": 641,
+          "testCount": 516,
+          "testDecided": 508,
+          "testAccuracy": 0.5492125984251969
+        },
+        {
+          "symbolId": "GBPUSD",
+          "totalOccurrences": 564,
+          "testCount": 431,
+          "testDecided": 428,
+          "testAccuracy": 0.544392523364486
+        },
+        {
+          "symbolId": "AUDUSD",
+          "totalOccurrences": 547,
+          "testCount": 431,
+          "testDecided": 426,
+          "testAccuracy": 0.42018779342723006
+        },
+        {
+          "symbolId": "USDJPY",
+          "totalOccurrences": 509,
+          "testCount": 350,
+          "testDecided": 344,
+          "testAccuracy": 0.5
+        }
+      ],
+      "perExpiry": [
+        {
+          "expiryBars": 5,
+          "trainValAccuracy": 0.5105162523900574,
+          "testAccuracy": 0.5056988602279544,
+          "testDecided": 1667
+        },
+        {
+          "expiryBars": 10,
+          "trainValAccuracy": 0.49615384615384617,
+          "testAccuracy": 0.5145056246299585,
+          "testDecided": 1689
+        },
+        {
+          "expiryBars": 20,
+          "trainValAccuracy": 0.5454545454545454,
+          "testAccuracy": 0.5011723329425557,
+          "testDecided": 1706
+        },
+        {
+          "expiryBars": 30,
+          "trainValAccuracy": 0.5482041587901701,
+          "testAccuracy": 0.5058616647127784,
+          "testDecided": 1706
         }
       ],
       "perFold": [
@@ -1023,29 +1158,1802 @@
           "fold": 1,
           "trainCount": 533,
           "bestExpiryBars": 30,
-          "testDecided": 350,
-          "testWins": 189
+          "testDecided": 397,
+          "testWins": 213
         },
         {
           "fold": 2,
           "trainCount": 936,
           "bestExpiryBars": 30,
-          "testDecided": 334,
-          "testWins": 166
+          "testDecided": 411,
+          "testWins": 206
         },
         {
           "fold": 3,
           "trainCount": 1354,
           "bestExpiryBars": 30,
-          "testDecided": 375,
-          "testWins": 174
+          "testDecided": 461,
+          "testWins": 221
         },
         {
           "fold": 4,
-          "trainCount": 1812,
+          "trainCount": 1820,
           "bestExpiryBars": 20,
-          "testDecided": 363,
-          "testWins": 172
+          "testDecided": 438,
+          "testWins": 205
+        }
+      ]
+    },
+    {
+      "patternName": "fvg-inversion-retest",
+      "setupType": null,
+      "totalOccurrences": 14673,
+      "trainValCount": 29069,
+      "testCount": 10862,
+      "bestExpiryBars": 1,
+      "testAccuracy": 0.4907935923402688,
+      "testWinCount": 5331,
+      "testDecidedCount": 10862,
+      "baselineMean": 0.5,
+      "baselineStd": null,
+      "pValue": 0.05620480100995833,
+      "significant": false,
+      "wilsonLowerBound": 0.48139700025272,
+      "passesWilsonGate": false,
+      "status": "ok",
+      "independentCount": 7289,
+      "independentTestDecided": 5303,
+      "testAccuracyDeduped": 0.485385630775033,
+      "pValueDeduped": 0.0344410567304081,
+      "independentTestWins": 2574,
+      "wilsonLowerBoundDeduped": 0.4719492982846909,
+      "passesWilsonGateDeduped": false,
+      "driftBaseline": 0.5003104174414953,
+      "requiredWinRate": 0.5555555555555556,
+      "passesBreakevenGate": false,
+      "significantDeduped": false,
+      "verdict": "rejected",
+      "verdictNote": "significant below baseline (deduplicated)",
+      "perSymbol": [
+        {
+          "symbolId": "GBPUSD",
+          "totalOccurrences": 3767,
+          "testCount": 3010,
+          "testDecided": 2810,
+          "testAccuracy": 0.49537366548042705
+        },
+        {
+          "symbolId": "EURUSD",
+          "totalOccurrences": 3756,
+          "testCount": 2999,
+          "testDecided": 2703,
+          "testAccuracy": 0.5057343692193859
+        },
+        {
+          "symbolId": "USDJPY",
+          "totalOccurrences": 3613,
+          "testCount": 2830,
+          "testDecided": 2626,
+          "testAccuracy": 0.48743335872048743
+        },
+        {
+          "symbolId": "AUDUSD",
+          "totalOccurrences": 3537,
+          "testCount": 2832,
+          "testDecided": 2598,
+          "testAccuracy": 0.4857582755966128
+        }
+      ],
+      "perExpiry": [
+        {
+          "expiryBars": 1,
+          "trainValAccuracy": 0.4945709281961471,
+          "testAccuracy": 0.49371332774518023,
+          "testDecided": 10737
+        },
+        {
+          "expiryBars": 2,
+          "trainValAccuracy": 0.4813420061622732,
+          "testAccuracy": 0.4923174258857556,
+          "testDecided": 11064
+        },
+        {
+          "expiryBars": 3,
+          "trainValAccuracy": 0.4877384196185286,
+          "testAccuracy": 0.48505191550304333,
+          "testDecided": 11172
+        },
+        {
+          "expiryBars": 5,
+          "trainValAccuracy": 0.49966124661246614,
+          "testAccuracy": 0.4809402236112334,
+          "testDecided": 11359
+        },
+        {
+          "expiryBars": 10,
+          "trainValAccuracy": 0.4836314546068174,
+          "testAccuracy": 0.47987371744277824,
+          "testDecided": 11403
+        },
+        {
+          "expiryBars": 20,
+          "trainValAccuracy": 0.4830252100840336,
+          "testAccuracy": 0.4739221140472879,
+          "testDecided": 11504
+        }
+      ],
+      "perFold": [
+        {
+          "fold": 1,
+          "trainCount": 3002,
+          "bestExpiryBars": 5,
+          "testDecided": 2675,
+          "testWins": 1288
+        },
+        {
+          "fold": 2,
+          "trainCount": 5738,
+          "bestExpiryBars": 1,
+          "testDecided": 2676,
+          "testWins": 1358
+        },
+        {
+          "fold": 3,
+          "trainCount": 8651,
+          "bestExpiryBars": 1,
+          "testDecided": 2776,
+          "testWins": 1376
+        },
+        {
+          "fold": 4,
+          "trainCount": 11678,
+          "bestExpiryBars": 1,
+          "testDecided": 2735,
+          "testWins": 1309
+        }
+      ]
+    },
+    {
+      "patternName": "fvg-nested",
+      "setupType": null,
+      "totalOccurrences": 3416,
+      "trainValCount": 6778,
+      "testCount": 2736,
+      "bestExpiryBars": 20,
+      "testAccuracy": 0.48903508771929827,
+      "testWinCount": 1338,
+      "testDecidedCount": 2736,
+      "baselineMean": 0.5,
+      "baselineStd": null,
+      "pValue": 0.2593325755329619,
+      "significant": false,
+      "wilsonLowerBound": 0.47033247928326094,
+      "passesWilsonGate": false,
+      "status": "ok",
+      "independentCount": 1779,
+      "independentTestDecided": 1399,
+      "testAccuracyDeduped": 0.4853466761972838,
+      "pValueDeduped": 0.28487322109793256,
+      "independentTestWins": 679,
+      "wilsonLowerBoundDeduped": 0.45923295005153436,
+      "passesWilsonGateDeduped": false,
+      "driftBaseline": 0.4999747087805494,
+      "requiredWinRate": 0.5555555555555556,
+      "passesBreakevenGate": false,
+      "significantDeduped": false,
+      "verdict": "no-evidence",
+      "verdictNote": "not distinguishable from baseline (deduplicated)",
+      "perSymbol": [
+        {
+          "symbolId": "EURUSD",
+          "totalOccurrences": 890,
+          "testCount": 698,
+          "testDecided": 687,
+          "testAccuracy": 0.5167394468704513
+        },
+        {
+          "symbolId": "GBPUSD",
+          "totalOccurrences": 874,
+          "testCount": 700,
+          "testDecided": 695,
+          "testAccuracy": 0.4892086330935252
+        },
+        {
+          "symbolId": "USDJPY",
+          "totalOccurrences": 869,
+          "testCount": 733,
+          "testDecided": 721,
+          "testAccuracy": 0.4590846047156727
+        },
+        {
+          "symbolId": "AUDUSD",
+          "totalOccurrences": 783,
+          "testCount": 642,
+          "testDecided": 633,
+          "testAccuracy": 0.4881516587677725
+        }
+      ],
+      "perExpiry": [
+        {
+          "expiryBars": 5,
+          "trainValAccuracy": 0.47385103011093505,
+          "testAccuracy": 0.4806547619047619,
+          "testDecided": 2688
+        },
+        {
+          "expiryBars": 10,
+          "trainValAccuracy": 0.46214511041009465,
+          "testAccuracy": 0.4863669859985262,
+          "testDecided": 2714
+        },
+        {
+          "expiryBars": 20,
+          "trainValAccuracy": 0.4945054945054945,
+          "testAccuracy": 0.48793859649122806,
+          "testDecided": 2736
+        },
+        {
+          "expiryBars": 30,
+          "trainValAccuracy": 0.46021840873634945,
+          "testAccuracy": 0.5014577259475219,
+          "testDecided": 2744
+        }
+      ],
+      "perFold": [
+        {
+          "fold": 1,
+          "trainCount": 643,
+          "bestExpiryBars": 20,
+          "testDecided": 689,
+          "testWins": 314
+        },
+        {
+          "fold": 2,
+          "trainCount": 1339,
+          "bestExpiryBars": 30,
+          "testDecided": 682,
+          "testWins": 323
+        },
+        {
+          "fold": 3,
+          "trainCount": 2031,
+          "bestExpiryBars": 20,
+          "testDecided": 720,
+          "testWins": 363
+        },
+        {
+          "fold": 4,
+          "trainCount": 2765,
+          "bestExpiryBars": 30,
+          "testDecided": 645,
+          "testWins": 338
+        }
+      ]
+    },
+    {
+      "patternName": "fvg-rejection",
+      "setupType": null,
+      "totalOccurrences": 6118,
+      "trainValCount": 12156,
+      "testCount": 4515,
+      "bestExpiryBars": 1,
+      "testAccuracy": 0.48416389811738647,
+      "testWinCount": 2186,
+      "testDecidedCount": 4515,
+      "baselineMean": 0.5,
+      "baselineStd": null,
+      "pValue": 0.03456423465046006,
+      "significant": false,
+      "wilsonLowerBound": 0.4696061794124835,
+      "passesWilsonGate": false,
+      "status": "ok",
+      "independentCount": 5192,
+      "independentTestDecided": 3827,
+      "testAccuracyDeduped": 0.48392997125685916,
+      "pValueDeduped": 0.04858316555681835,
+      "independentTestWins": 1852,
+      "wilsonLowerBoundDeduped": 0.4681206834265989,
+      "passesWilsonGateDeduped": false,
+      "driftBaseline": 0.49996691913500324,
+      "requiredWinRate": 0.5555555555555556,
+      "passesBreakevenGate": false,
+      "significantDeduped": false,
+      "verdict": "rejected",
+      "verdictNote": "significant below baseline (deduplicated)",
+      "perSymbol": [
+        {
+          "symbolId": "USDJPY",
+          "totalOccurrences": 1584,
+          "testCount": 1251,
+          "testDecided": 1152,
+          "testAccuracy": 0.4652777777777778
+        },
+        {
+          "symbolId": "EURUSD",
+          "totalOccurrences": 1542,
+          "testCount": 1217,
+          "testDecided": 1099,
+          "testAccuracy": 0.5040946314831665
+        },
+        {
+          "symbolId": "GBPUSD",
+          "totalOccurrences": 1508,
+          "testCount": 1213,
+          "testDecided": 1126,
+          "testAccuracy": 0.5133214920071048
+        },
+        {
+          "symbolId": "AUDUSD",
+          "totalOccurrences": 1484,
+          "testCount": 1197,
+          "testDecided": 1085,
+          "testAccuracy": 0.47557603686635946
+        }
+      ],
+      "perExpiry": [
+        {
+          "expiryBars": 1,
+          "trainValAccuracy": 0.5081127241673783,
+          "testAccuracy": 0.4894666069027342,
+          "testDecided": 4462
+        },
+        {
+          "expiryBars": 2,
+          "trainValAccuracy": 0.49247491638795987,
+          "testAccuracy": 0.47992185804210985,
+          "testDecided": 4607
+        },
+        {
+          "expiryBars": 3,
+          "trainValAccuracy": 0.49667774086378735,
+          "testAccuracy": 0.4753152382987818,
+          "testDecided": 4679
+        },
+        {
+          "expiryBars": 5,
+          "trainValAccuracy": 0.5037098103874691,
+          "testAccuracy": 0.4764930114358323,
+          "testDecided": 4722
+        }
+      ],
+      "perFold": [
+        {
+          "fold": 1,
+          "trainCount": 1240,
+          "bestExpiryBars": 1,
+          "testDecided": 1054,
+          "testWins": 504
+        },
+        {
+          "fold": 2,
+          "trainCount": 2380,
+          "bestExpiryBars": 1,
+          "testDecided": 1124,
+          "testWins": 525
+        },
+        {
+          "fold": 3,
+          "trainCount": 3628,
+          "bestExpiryBars": 5,
+          "testDecided": 1235,
+          "testWins": 595
+        },
+        {
+          "fold": 4,
+          "trainCount": 4908,
+          "bestExpiryBars": 1,
+          "testDecided": 1102,
+          "testWins": 562
+        }
+      ]
+    },
+    {
+      "patternName": "bearish-engulfing",
+      "setupType": null,
+      "totalOccurrences": 63,
+      "trainValCount": 86,
+      "testCount": 29,
+      "bestExpiryBars": 5,
+      "testAccuracy": 0.4827586206896552,
+      "testWinCount": 14,
+      "testDecidedCount": 29,
+      "baselineMean": null,
+      "baselineStd": null,
+      "pValue": null,
+      "significant": null,
+      "wilsonLowerBound": 0.3138581933079522,
+      "passesWilsonGate": false,
+      "status": "insufficient-data",
+      "independentCount": null,
+      "independentTestDecided": null,
+      "testAccuracyDeduped": null,
+      "pValueDeduped": null,
+      "independentTestWins": null,
+      "wilsonLowerBoundDeduped": null,
+      "passesWilsonGateDeduped": null,
+      "driftBaseline": null,
+      "requiredWinRate": null,
+      "passesBreakevenGate": null,
+      "significantDeduped": null,
+      "verdict": null,
+      "verdictNote": null,
+      "perSymbol": [
+        {
+          "symbolId": "GBPUSD",
+          "totalOccurrences": 19,
+          "testCount": 15,
+          "testDecided": 15,
+          "testAccuracy": 0.3333333333333333
+        },
+        {
+          "symbolId": "EURUSD",
+          "totalOccurrences": 16,
+          "testCount": 13,
+          "testDecided": 13,
+          "testAccuracy": 0.6153846153846154
+        },
+        {
+          "symbolId": "AUDUSD",
+          "totalOccurrences": 15,
+          "testCount": 12,
+          "testDecided": 11,
+          "testAccuracy": 0.18181818181818182
+        },
+        {
+          "symbolId": "USDJPY",
+          "totalOccurrences": 13,
+          "testCount": 10,
+          "testDecided": 10,
+          "testAccuracy": 0.8
+        }
+      ],
+      "perExpiry": [
+        {
+          "expiryBars": 1,
+          "trainValAccuracy": 0.5833333333333334,
+          "testAccuracy": 0.41304347826086957,
+          "testDecided": 46
+        },
+        {
+          "expiryBars": 2,
+          "trainValAccuracy": 0.6666666666666666,
+          "testAccuracy": 0.3877551020408163,
+          "testDecided": 49
+        },
+        {
+          "expiryBars": 3,
+          "trainValAccuracy": 0.5384615384615384,
+          "testAccuracy": 0.34,
+          "testDecided": 50
+        },
+        {
+          "expiryBars": 5,
+          "trainValAccuracy": 0.7692307692307693,
+          "testAccuracy": 0.46938775510204084,
+          "testDecided": 49
+        }
+      ],
+      "perFold": [
+        {
+          "fold": 1,
+          "trainCount": 13,
+          "bestExpiryBars": null,
+          "testDecided": 0,
+          "testWins": 0
+        },
+        {
+          "fold": 2,
+          "trainCount": 21,
+          "bestExpiryBars": null,
+          "testDecided": 0,
+          "testWins": 0
+        },
+        {
+          "fold": 3,
+          "trainCount": 34,
+          "bestExpiryBars": 5,
+          "testDecided": 18,
+          "testWins": 8
+        },
+        {
+          "fold": 4,
+          "trainCount": 52,
+          "bestExpiryBars": 5,
+          "testDecided": 11,
+          "testWins": 6
+        }
+      ]
+    },
+    {
+      "patternName": "marubozu-bullish",
+      "setupType": null,
+      "totalOccurrences": 470,
+      "trainValCount": 938,
+      "testCount": 352,
+      "bestExpiryBars": 2,
+      "testAccuracy": 0.4914772727272727,
+      "testWinCount": 173,
+      "testDecidedCount": 352,
+      "baselineMean": 0.5,
+      "baselineStd": null,
+      "pValue": 0.7898988020623414,
+      "significant": false,
+      "wilsonLowerBound": 0.4396252936082852,
+      "passesWilsonGate": false,
+      "status": "ok",
+      "independentCount": 415,
+      "independentTestDecided": 313,
+      "testAccuracyDeduped": 0.4792332268370607,
+      "pValueDeduped": 0.4976564576310505,
+      "independentTestWins": 150,
+      "wilsonLowerBoundDeduped": 0.4244759074085672,
+      "passesWilsonGateDeduped": false,
+      "driftBaseline": 0.4792332268370607,
+      "requiredWinRate": 0.5555555555555556,
+      "passesBreakevenGate": false,
+      "significantDeduped": false,
+      "verdict": "no-evidence",
+      "verdictNote": "not distinguishable from baseline (deduplicated)",
+      "perSymbol": [
+        {
+          "symbolId": "USDJPY",
+          "totalOccurrences": 155,
+          "testCount": 123,
+          "testDecided": 119,
+          "testAccuracy": 0.4957983193277311
+        },
+        {
+          "symbolId": "AUDUSD",
+          "totalOccurrences": 115,
+          "testCount": 95,
+          "testDecided": 85,
+          "testAccuracy": 0.43529411764705883
+        },
+        {
+          "symbolId": "GBPUSD",
+          "totalOccurrences": 114,
+          "testCount": 85,
+          "testDecided": 83,
+          "testAccuracy": 0.5783132530120482
+        },
+        {
+          "symbolId": "EURUSD",
+          "totalOccurrences": 86,
+          "testCount": 66,
+          "testDecided": 65,
+          "testAccuracy": 0.4461538461538462
+        }
+      ],
+      "perExpiry": [
+        {
+          "expiryBars": 1,
+          "trainValAccuracy": 0.5353535353535354,
+          "testAccuracy": 0.4624277456647399,
+          "testDecided": 346
+        },
+        {
+          "expiryBars": 2,
+          "trainValAccuracy": 0.5959595959595959,
+          "testAccuracy": 0.4914772727272727,
+          "testDecided": 352
+        },
+        {
+          "expiryBars": 3,
+          "trainValAccuracy": 0.52,
+          "testAccuracy": 0.48158640226628896,
+          "testDecided": 353
+        }
+      ],
+      "perFold": [
+        {
+          "fold": 1,
+          "trainCount": 101,
+          "bestExpiryBars": 2,
+          "testDecided": 90,
+          "testWins": 35
+        },
+        {
+          "fold": 2,
+          "trainCount": 197,
+          "bestExpiryBars": 2,
+          "testDecided": 70,
+          "testWins": 39
+        },
+        {
+          "fold": 3,
+          "trainCount": 272,
+          "bestExpiryBars": 2,
+          "testDecided": 93,
+          "testWins": 42
+        },
+        {
+          "fold": 4,
+          "trainCount": 368,
+          "bestExpiryBars": 2,
+          "testDecided": 99,
+          "testWins": 57
+        }
+      ]
+    },
+    {
+      "patternName": "fvg-htf-mss",
+      "setupType": null,
+      "totalOccurrences": 457,
+      "trainValCount": 954,
+      "testCount": 356,
+      "bestExpiryBars": 20,
+      "testAccuracy": 0.4747191011235955,
+      "testWinCount": 169,
+      "testDecidedCount": 356,
+      "baselineMean": 0.5,
+      "baselineStd": null,
+      "pValue": 0.3676108174950823,
+      "significant": false,
+      "wilsonLowerBound": 0.4233924662464103,
+      "passesWilsonGate": false,
+      "status": "ok",
+      "independentCount": 425,
+      "independentTestDecided": 331,
+      "testAccuracyDeduped": 0.4773413897280967,
+      "pValueDeduped": 0.44163824105136346,
+      "independentTestWins": 158,
+      "wilsonLowerBoundDeduped": 0.42409995575466625,
+      "passesWilsonGateDeduped": false,
+      "driftBaseline": 0.500342275079636,
+      "requiredWinRate": 0.5555555555555556,
+      "passesBreakevenGate": false,
+      "significantDeduped": false,
+      "verdict": "no-evidence",
+      "verdictNote": "not distinguishable from baseline (deduplicated)",
+      "perSymbol": [
+        {
+          "symbolId": "EURUSD",
+          "totalOccurrences": 135,
+          "testCount": 104,
+          "testDecided": 103,
+          "testAccuracy": 0.47572815533980584
+        },
+        {
+          "symbolId": "GBPUSD",
+          "totalOccurrences": 116,
+          "testCount": 91,
+          "testDecided": 91,
+          "testAccuracy": 0.3956043956043956
+        },
+        {
+          "symbolId": "AUDUSD",
+          "totalOccurrences": 107,
+          "testCount": 93,
+          "testDecided": 92,
+          "testAccuracy": 0.45652173913043476
+        },
+        {
+          "symbolId": "USDJPY",
+          "totalOccurrences": 99,
+          "testCount": 70,
+          "testDecided": 70,
+          "testAccuracy": 0.6
+        }
+      ],
+      "perExpiry": [
+        {
+          "expiryBars": 1,
+          "trainValAccuracy": 0.5,
+          "testAccuracy": 0.47904191616766467,
+          "testDecided": 334
+        },
+        {
+          "expiryBars": 2,
+          "trainValAccuracy": 0.42391304347826086,
+          "testAccuracy": 0.45671641791044776,
+          "testDecided": 335
+        },
+        {
+          "expiryBars": 3,
+          "trainValAccuracy": 0.38144329896907214,
+          "testAccuracy": 0.45321637426900585,
+          "testDecided": 342
+        },
+        {
+          "expiryBars": 5,
+          "trainValAccuracy": 0.44329896907216493,
+          "testAccuracy": 0.4584527220630373,
+          "testDecided": 349
+        },
+        {
+          "expiryBars": 10,
+          "trainValAccuracy": 0.45918367346938777,
+          "testAccuracy": 0.4772727272727273,
+          "testDecided": 352
+        },
+        {
+          "expiryBars": 20,
+          "trainValAccuracy": 0.5102040816326531,
+          "testAccuracy": 0.4747191011235955,
+          "testDecided": 356
+        }
+      ],
+      "perFold": [
+        {
+          "fold": 1,
+          "trainCount": 99,
+          "bestExpiryBars": 20,
+          "testDecided": 88,
+          "testWins": 37
+        },
+        {
+          "fold": 2,
+          "trainCount": 188,
+          "bestExpiryBars": 20,
+          "testDecided": 102,
+          "testWins": 55
+        },
+        {
+          "fold": 3,
+          "trainCount": 290,
+          "bestExpiryBars": 20,
+          "testDecided": 86,
+          "testWins": 34
+        },
+        {
+          "fold": 4,
+          "trainCount": 377,
+          "bestExpiryBars": 20,
+          "testDecided": 80,
+          "testWins": 43
+        }
+      ]
+    },
+    {
+      "patternName": "pin-bar",
+      "setupType": null,
+      "totalOccurrences": 418,
+      "trainValCount": 802,
+      "testCount": 332,
+      "bestExpiryBars": 3,
+      "testAccuracy": 0.49698795180722893,
+      "testWinCount": 165,
+      "testDecidedCount": 332,
+      "baselineMean": 0.5,
+      "baselineStd": null,
+      "pValue": 0.9562433574511087,
+      "significant": false,
+      "wilsonLowerBound": 0.443547375376608,
+      "passesWilsonGate": false,
+      "status": "ok",
+      "independentCount": 373,
+      "independentTestDecided": 296,
+      "testAccuracyDeduped": 0.47635135135135137,
+      "pValueDeduped": 0.4499386299378445,
+      "independentTestWins": 141,
+      "wilsonLowerBoundDeduped": 0.42012159693221457,
+      "passesWilsonGateDeduped": false,
+      "driftBaseline": 0.49894996347699055,
+      "requiredWinRate": 0.5555555555555556,
+      "passesBreakevenGate": false,
+      "significantDeduped": false,
+      "verdict": "no-evidence",
+      "verdictNote": "not distinguishable from baseline (deduplicated)",
+      "perSymbol": [
+        {
+          "symbolId": "USDJPY",
+          "totalOccurrences": 122,
+          "testCount": 95,
+          "testDecided": 91,
+          "testAccuracy": 0.5274725274725275
+        },
+        {
+          "symbolId": "AUDUSD",
+          "totalOccurrences": 110,
+          "testCount": 91,
+          "testDecided": 88,
+          "testAccuracy": 0.4318181818181818
+        },
+        {
+          "symbolId": "GBPUSD",
+          "totalOccurrences": 97,
+          "testCount": 83,
+          "testDecided": 82,
+          "testAccuracy": 0.5121951219512195
+        },
+        {
+          "symbolId": "EURUSD",
+          "totalOccurrences": 89,
+          "testCount": 74,
+          "testDecided": 71,
+          "testAccuracy": 0.5211267605633803
+        }
+      ],
+      "perExpiry": [
+        {
+          "expiryBars": 1,
+          "trainValAccuracy": 0.4027777777777778,
+          "testAccuracy": 0.47678018575851394,
+          "testDecided": 323
+        },
+        {
+          "expiryBars": 2,
+          "trainValAccuracy": 0.4864864864864865,
+          "testAccuracy": 0.4819277108433735,
+          "testDecided": 332
+        },
+        {
+          "expiryBars": 3,
+          "trainValAccuracy": 0.5,
+          "testAccuracy": 0.49698795180722893,
+          "testDecided": 332
+        },
+        {
+          "expiryBars": 5,
+          "trainValAccuracy": 0.4520547945205479,
+          "testAccuracy": 0.4851190476190476,
+          "testDecided": 336
+        }
+      ],
+      "perFold": [
+        {
+          "fold": 1,
+          "trainCount": 75,
+          "bestExpiryBars": 3,
+          "testDecided": 75,
+          "testWins": 37
+        },
+        {
+          "fold": 2,
+          "trainCount": 153,
+          "bestExpiryBars": 3,
+          "testDecided": 84,
+          "testWins": 42
+        },
+        {
+          "fold": 3,
+          "trainCount": 240,
+          "bestExpiryBars": 3,
+          "testDecided": 90,
+          "testWins": 48
+        },
+        {
+          "fold": 4,
+          "trainCount": 334,
+          "bestExpiryBars": 3,
+          "testDecided": 83,
+          "testWins": 38
+        }
+      ]
+    },
+    {
+      "patternName": "order-block-breaker",
+      "setupType": null,
+      "totalOccurrences": 3137,
+      "trainValCount": 6377,
+      "testCount": 2421,
+      "bestExpiryBars": 20,
+      "testAccuracy": 0.4795539033457249,
+      "testWinCount": 1161,
+      "testDecidedCount": 2421,
+      "baselineMean": 0.5,
+      "baselineStd": null,
+      "pValue": 0.046379252613188655,
+      "significant": false,
+      "wilsonLowerBound": 0.4597014805116107,
+      "passesWilsonGate": false,
+      "status": "ok",
+      "independentCount": 2009,
+      "independentTestDecided": 1553,
+      "testAccuracyDeduped": 0.4752092723760464,
+      "pValueDeduped": 0.053753449872482206,
+      "independentTestWins": 738,
+      "wilsonLowerBoundDeduped": 0.45046364713927156,
+      "passesWilsonGateDeduped": false,
+      "driftBaseline": 0.5004981737774425,
+      "requiredWinRate": 0.5555555555555556,
+      "passesBreakevenGate": false,
+      "significantDeduped": false,
+      "verdict": "no-evidence",
+      "verdictNote": "not distinguishable from baseline (deduplicated)",
+      "perSymbol": [
+        {
+          "symbolId": "GBPUSD",
+          "totalOccurrences": 806,
+          "testCount": 640,
+          "testDecided": 633,
+          "testAccuracy": 0.4802527646129542
+        },
+        {
+          "symbolId": "AUDUSD",
+          "totalOccurrences": 790,
+          "testCount": 630,
+          "testDecided": 612,
+          "testAccuracy": 0.5147058823529411
+        },
+        {
+          "symbolId": "EURUSD",
+          "totalOccurrences": 785,
+          "testCount": 619,
+          "testDecided": 615,
+          "testAccuracy": 0.47479674796747967
+        },
+        {
+          "symbolId": "USDJPY",
+          "totalOccurrences": 756,
+          "testCount": 576,
+          "testDecided": 570,
+          "testAccuracy": 0.49122807017543857
+        }
+      ],
+      "perExpiry": [
+        {
+          "expiryBars": 5,
+          "trainValAccuracy": 0.5022900763358779,
+          "testAccuracy": 0.482367758186398,
+          "testDecided": 2382
+        },
+        {
+          "expiryBars": 10,
+          "trainValAccuracy": 0.5045045045045045,
+          "testAccuracy": 0.4694640631491483,
+          "testDecided": 2407
+        },
+        {
+          "expiryBars": 20,
+          "trainValAccuracy": 0.48406676783004554,
+          "testAccuracy": 0.4901234567901235,
+          "testDecided": 2430
+        },
+        {
+          "expiryBars": 30,
+          "trainValAccuracy": 0.48425787106446777,
+          "testAccuracy": 0.4841628959276018,
+          "testDecided": 2431
+        }
+      ],
+      "perFold": [
+        {
+          "fold": 1,
+          "trainCount": 672,
+          "bestExpiryBars": 10,
+          "testDecided": 574,
+          "testWins": 289
+        },
+        {
+          "fold": 2,
+          "trainCount": 1259,
+          "bestExpiryBars": 30,
+          "testDecided": 639,
+          "testWins": 293
+        },
+        {
+          "fold": 3,
+          "trainCount": 1903,
+          "bestExpiryBars": 20,
+          "testDecided": 622,
+          "testWins": 303
+        },
+        {
+          "fold": 4,
+          "trainCount": 2543,
+          "bestExpiryBars": 20,
+          "testDecided": 586,
+          "testWins": 276
+        }
+      ]
+    },
+    {
+      "patternName": "fvg-return",
+      "setupType": null,
+      "totalOccurrences": 22937,
+      "trainValCount": 45767,
+      "testCount": 16939,
+      "bestExpiryBars": 1,
+      "testAccuracy": 0.48314540409705414,
+      "testWinCount": 8184,
+      "testDecidedCount": 16939,
+      "baselineMean": 0.5,
+      "baselineStd": null,
+      "pValue": 0.000011870282413314116,
+      "significant": false,
+      "wilsonLowerBound": 0.47562457888406556,
+      "passesWilsonGate": false,
+      "status": "ok",
+      "independentCount": 5726,
+      "independentTestDecided": 4309,
+      "testAccuracyDeduped": 0.4750522162914829,
+      "pValueDeduped": 0.0011115047074358533,
+      "independentTestWins": 2047,
+      "wilsonLowerBoundDeduped": 0.4601704146264037,
+      "passesWilsonGateDeduped": false,
+      "driftBaseline": 0.49987680073565177,
+      "requiredWinRate": 0.5555555555555556,
+      "passesBreakevenGate": false,
+      "significantDeduped": false,
+      "verdict": "rejected",
+      "verdictNote": "significant below baseline (deduplicated)",
+      "perSymbol": [
+        {
+          "symbolId": "GBPUSD",
+          "totalOccurrences": 6012,
+          "testCount": 4831,
+          "testDecided": 4552,
+          "testAccuracy": 0.4872583479789104
+        },
+        {
+          "symbolId": "USDJPY",
+          "totalOccurrences": 5902,
+          "testCount": 4629,
+          "testDecided": 4261,
+          "testAccuracy": 0.4858014550574982
+        },
+        {
+          "symbolId": "EURUSD",
+          "totalOccurrences": 5736,
+          "testCount": 4599,
+          "testDecided": 4213,
+          "testAccuracy": 0.47044861144077854
+        },
+        {
+          "symbolId": "AUDUSD",
+          "totalOccurrences": 5287,
+          "testCount": 4253,
+          "testDecided": 3913,
+          "testAccuracy": 0.48913876820853563
+        }
+      ],
+      "perExpiry": [
+        {
+          "expiryBars": 1,
+          "trainValAccuracy": 0.5143901324805847,
+          "testAccuracy": 0.48314540409705414,
+          "testDecided": 16939
+        },
+        {
+          "expiryBars": 2,
+          "trainValAccuracy": 0.5057803468208093,
+          "testAccuracy": 0.47884659481770236,
+          "testDecided": 17444
+        },
+        {
+          "expiryBars": 3,
+          "trainValAccuracy": 0.49822380106571934,
+          "testAccuracy": 0.482797839067387,
+          "testDecided": 17585
+        },
+        {
+          "expiryBars": 5,
+          "trainValAccuracy": 0.4871287128712871,
+          "testAccuracy": 0.48008091251334495,
+          "testDecided": 17797
+        },
+        {
+          "expiryBars": 10,
+          "trainValAccuracy": 0.4801926023199825,
+          "testAccuracy": 0.47233355600089066,
+          "testDecided": 17964
+        },
+        {
+          "expiryBars": 20,
+          "trainValAccuracy": 0.48810822605280385,
+          "testAccuracy": 0.46706851739202565,
+          "testDecided": 18083
+        },
+        {
+          "expiryBars": 30,
+          "trainValAccuracy": 0.4942378777995216,
+          "testAccuracy": 0.46612600684100186,
+          "testDecided": 18126
+        }
+      ],
+      "perFold": [
+        {
+          "fold": 1,
+          "trainCount": 4625,
+          "bestExpiryBars": 1,
+          "testDecided": 4235,
+          "testWins": 2084
+        },
+        {
+          "fold": 2,
+          "trainCount": 9143,
+          "bestExpiryBars": 1,
+          "testDecided": 4160,
+          "testWins": 1995
+        },
+        {
+          "fold": 3,
+          "trainCount": 13675,
+          "bestExpiryBars": 1,
+          "testDecided": 4288,
+          "testWins": 2125
+        },
+        {
+          "fold": 4,
+          "trainCount": 18324,
+          "bestExpiryBars": 1,
+          "testDecided": 4256,
+          "testWins": 1980
+        }
+      ]
+    },
+    {
+      "patternName": "marubozu-bearish",
+      "setupType": null,
+      "totalOccurrences": 440,
+      "trainValCount": 821,
+      "testCount": 334,
+      "bestExpiryBars": 1,
+      "testAccuracy": 0.46706586826347307,
+      "testWinCount": 156,
+      "testDecidedCount": 334,
+      "baselineMean": 0.5,
+      "baselineStd": null,
+      "pValue": 0.2504901076410982,
+      "significant": false,
+      "wilsonLowerBound": 0.41423736507631964,
+      "passesWilsonGate": false,
+      "status": "ok",
+      "independentCount": 381,
+      "independentTestDecided": 286,
+      "testAccuracyDeduped": 0.47202797202797203,
+      "pValueDeduped": 0.37512616357812706,
+      "independentTestWins": 135,
+      "wilsonLowerBoundDeduped": 0.41492436652055575,
+      "passesWilsonGateDeduped": false,
+      "driftBaseline": 0.472027972027972,
+      "requiredWinRate": 0.5555555555555556,
+      "passesBreakevenGate": false,
+      "significantDeduped": false,
+      "verdict": "no-evidence",
+      "verdictNote": "not distinguishable from baseline (deduplicated)",
+      "perSymbol": [
+        {
+          "symbolId": "GBPUSD",
+          "totalOccurrences": 122,
+          "testCount": 103,
+          "testDecided": 97,
+          "testAccuracy": 0.4536082474226804
+        },
+        {
+          "symbolId": "EURUSD",
+          "totalOccurrences": 115,
+          "testCount": 99,
+          "testDecided": 93,
+          "testAccuracy": 0.5053763440860215
+        },
+        {
+          "symbolId": "AUDUSD",
+          "totalOccurrences": 104,
+          "testCount": 84,
+          "testDecided": 77,
+          "testAccuracy": 0.5324675324675324
+        },
+        {
+          "symbolId": "USDJPY",
+          "totalOccurrences": 99,
+          "testCount": 72,
+          "testDecided": 66,
+          "testAccuracy": 0.3333333333333333
+        }
+      ],
+      "perExpiry": [
+        {
+          "expiryBars": 1,
+          "trainValAccuracy": 0.6125,
+          "testAccuracy": 0.4624624624624625,
+          "testDecided": 333
+        },
+        {
+          "expiryBars": 2,
+          "trainValAccuracy": 0.575,
+          "testAccuracy": 0.48546511627906974,
+          "testDecided": 344
+        },
+        {
+          "expiryBars": 3,
+          "trainValAccuracy": 0.5189873417721519,
+          "testAccuracy": 0.4796511627906977,
+          "testDecided": 344
+        }
+      ],
+      "perFold": [
+        {
+          "fold": 1,
+          "trainCount": 82,
+          "bestExpiryBars": 1,
+          "testDecided": 66,
+          "testWins": 34
+        },
+        {
+          "fold": 2,
+          "trainCount": 151,
+          "bestExpiryBars": 1,
+          "testDecided": 89,
+          "testWins": 41
+        },
+        {
+          "fold": 3,
+          "trainCount": 246,
+          "bestExpiryBars": 1,
+          "testDecided": 90,
+          "testWins": 39
+        },
+        {
+          "fold": 4,
+          "trainCount": 342,
+          "bestExpiryBars": 2,
+          "testDecided": 89,
+          "testWins": 42
+        }
+      ]
+    },
+    {
+      "patternName": "harmonic-pattern",
+      "setupType": null,
+      "totalOccurrences": 7602,
+      "trainValCount": 15872,
+      "testCount": 5879,
+      "bestExpiryBars": 30,
+      "testAccuracy": 0.5113114475250893,
+      "testWinCount": 3006,
+      "testDecidedCount": 5879,
+      "baselineMean": 0.5,
+      "baselineStd": null,
+      "pValue": 0.08514053941003298,
+      "significant": false,
+      "wilsonLowerBound": 0.4985302228484015,
+      "passesWilsonGate": false,
+      "status": "ok",
+      "independentCount": 692,
+      "independentTestDecided": 541,
+      "testAccuracyDeduped": 0.4713493530499076,
+      "pValueDeduped": 0.19707417295210727,
+      "independentTestWins": 255,
+      "wilsonLowerBoundDeduped": 0.42963517208382357,
+      "passesWilsonGateDeduped": false,
+      "driftBaseline": 0.5002818768556893,
+      "requiredWinRate": 0.5555555555555556,
+      "passesBreakevenGate": false,
+      "significantDeduped": false,
+      "verdict": "no-evidence",
+      "verdictNote": "not distinguishable from baseline (deduplicated)",
+      "perSymbol": [
+        {
+          "symbolId": "USDJPY",
+          "totalOccurrences": 2165,
+          "testCount": 1584,
+          "testDecided": 1565,
+          "testAccuracy": 0.5130990415335464
+        },
+        {
+          "symbolId": "AUDUSD",
+          "totalOccurrences": 1969,
+          "testCount": 1553,
+          "testDecided": 1531,
+          "testAccuracy": 0.5369039843239712
+        },
+        {
+          "symbolId": "EURUSD",
+          "totalOccurrences": 1809,
+          "testCount": 1434,
+          "testDecided": 1416,
+          "testAccuracy": 0.5162429378531074
+        },
+        {
+          "symbolId": "GBPUSD",
+          "totalOccurrences": 1659,
+          "testCount": 1382,
+          "testDecided": 1367,
+          "testAccuracy": 0.4754937820043892
+        }
+      ],
+      "perExpiry": [
+        {
+          "expiryBars": 10,
+          "trainValAccuracy": 0.4857849196538937,
+          "testAccuracy": 0.48496305207080254,
+          "testDecided": 5819
+        },
+        {
+          "expiryBars": 20,
+          "trainValAccuracy": 0.5064456721915286,
+          "testAccuracy": 0.5013623978201635,
+          "testDecided": 5872
+        },
+        {
+          "expiryBars": 30,
+          "trainValAccuracy": 0.5241000610128127,
+          "testAccuracy": 0.5113114475250893,
+          "testDecided": 5879
+        }
+      ],
+      "perFold": [
+        {
+          "fold": 1,
+          "trainCount": 1649,
+          "bestExpiryBars": 30,
+          "testDecided": 1632,
+          "testWins": 782
+        },
+        {
+          "fold": 2,
+          "trainCount": 3287,
+          "bestExpiryBars": 30,
+          "testDecided": 1406,
+          "testWins": 767
+        },
+        {
+          "fold": 3,
+          "trainCount": 4724,
+          "bestExpiryBars": 30,
+          "testDecided": 1470,
+          "testWins": 803
+        },
+        {
+          "fold": 4,
+          "trainCount": 6212,
+          "bestExpiryBars": 30,
+          "testDecided": 1371,
+          "testWins": 654
+        }
+      ]
+    },
+    {
+      "patternName": "fvg-breaker-block",
+      "setupType": null,
+      "totalOccurrences": 3123,
+      "trainValCount": 6242,
+      "testCount": 2407,
+      "bestExpiryBars": 5,
+      "testAccuracy": 0.4707104279185708,
+      "testWinCount": 1133,
+      "testDecidedCount": 2407,
+      "baselineMean": 0.5,
+      "baselineStd": null,
+      "pValue": 0.0043133665430503875,
+      "significant": false,
+      "wilsonLowerBound": 0.4508321837478391,
+      "passesWilsonGate": false,
+      "status": "ok",
+      "independentCount": 2266,
+      "independentTestDecided": 1743,
+      "testAccuracyDeduped": 0.46471600688468157,
+      "pValueDeduped": 0.0034638354818485317,
+      "independentTestWins": 810,
+      "wilsonLowerBoundDeduped": 0.44140427982416175,
+      "passesWilsonGateDeduped": false,
+      "driftBaseline": 0.49954493821528223,
+      "requiredWinRate": 0.5555555555555556,
+      "passesBreakevenGate": false,
+      "significantDeduped": false,
+      "verdict": "rejected",
+      "verdictNote": "significant below baseline (deduplicated)",
+      "perSymbol": [
+        {
+          "symbolId": "USDJPY",
+          "totalOccurrences": 829,
+          "testCount": 651,
+          "testDecided": 630,
+          "testAccuracy": 0.45714285714285713
+        },
+        {
+          "symbolId": "EURUSD",
+          "totalOccurrences": 800,
+          "testCount": 619,
+          "testDecided": 596,
+          "testAccuracy": 0.47818791946308725
+        },
+        {
+          "symbolId": "GBPUSD",
+          "totalOccurrences": 761,
+          "testCount": 619,
+          "testDecided": 605,
+          "testAccuracy": 0.47603305785123967
+        },
+        {
+          "symbolId": "AUDUSD",
+          "totalOccurrences": 733,
+          "testCount": 590,
+          "testDecided": 576,
+          "testAccuracy": 0.4722222222222222
+        }
+      ],
+      "perExpiry": [
+        {
+          "expiryBars": 5,
+          "trainValAccuracy": 0.5238853503184714,
+          "testAccuracy": 0.4707104279185708,
+          "testDecided": 2407
+        },
+        {
+          "expiryBars": 10,
+          "trainValAccuracy": 0.5015723270440252,
+          "testAccuracy": 0.45768282662284304,
+          "testDecided": 2434
+        },
+        {
+          "expiryBars": 20,
+          "trainValAccuracy": 0.5102685624012638,
+          "testAccuracy": 0.46285714285714286,
+          "testDecided": 2450
+        },
+        {
+          "expiryBars": 30,
+          "trainValAccuracy": 0.5109717868338558,
+          "testAccuracy": 0.4593379648549244,
+          "testDecided": 2447
+        }
+      ],
+      "perFold": [
+        {
+          "fold": 1,
+          "trainCount": 644,
+          "bestExpiryBars": 5,
+          "testDecided": 556,
+          "testWins": 255
+        },
+        {
+          "fold": 2,
+          "trainCount": 1210,
+          "bestExpiryBars": 5,
+          "testDecided": 635,
+          "testWins": 321
+        },
+        {
+          "fold": 3,
+          "trainCount": 1865,
+          "bestExpiryBars": 5,
+          "testDecided": 635,
+          "testWins": 290
+        },
+        {
+          "fold": 4,
+          "trainCount": 2523,
+          "bestExpiryBars": 5,
+          "testDecided": 581,
+          "testWins": 267
+        }
+      ]
+    },
+    {
+      "patternName": "impulse-breakout",
+      "setupType": null,
+      "totalOccurrences": 17112,
+      "trainValCount": 33949,
+      "testCount": 13213,
+      "bestExpiryBars": 2,
+      "testAccuracy": 0.45538484825550596,
+      "testWinCount": 6017,
+      "testDecidedCount": 13213,
+      "baselineMean": 0.5,
+      "baselineStd": null,
+      "pValue": 1.1252551480183427e-24,
+      "significant": false,
+      "wilsonLowerBound": 0.4469074408560962,
+      "passesWilsonGate": false,
+      "status": "ok",
+      "independentCount": 11053,
+      "independentTestDecided": 8496,
+      "testAccuracyDeduped": 0.4611581920903955,
+      "pValueDeduped": 8.486255387322777e-13,
+      "independentTestWins": 3918,
+      "wilsonLowerBoundDeduped": 0.45057816333963135,
+      "passesWilsonGateDeduped": false,
+      "driftBaseline": 0.5000201712293544,
+      "requiredWinRate": 0.5555555555555556,
+      "passesBreakevenGate": false,
+      "significantDeduped": false,
+      "verdict": "rejected",
+      "verdictNote": "significant below baseline (deduplicated)",
+      "perSymbol": [
+        {
+          "symbolId": "USDJPY",
+          "totalOccurrences": 4571,
+          "testCount": 3677,
+          "testDecided": 3518,
+          "testAccuracy": 0.4488345650938033
+        },
+        {
+          "symbolId": "GBPUSD",
+          "totalOccurrences": 4356,
+          "testCount": 3498,
+          "testDecided": 3369,
+          "testAccuracy": 0.4636390620362125
+        },
+        {
+          "symbolId": "EURUSD",
+          "totalOccurrences": 4179,
+          "testCount": 3368,
+          "testDecided": 3242,
+          "testAccuracy": 0.46699568167797656
+        },
+        {
+          "symbolId": "AUDUSD",
+          "totalOccurrences": 4006,
+          "testCount": 3224,
+          "testDecided": 3089,
+          "testAccuracy": 0.455487212690191
+        }
+      ],
+      "perExpiry": [
+        {
+          "expiryBars": 1,
+          "trainValAccuracy": 0.4810126582278481,
+          "testAccuracy": 0.4545875810936052,
+          "testDecided": 12948
+        },
+        {
+          "expiryBars": 2,
+          "trainValAccuracy": 0.48619631901840493,
+          "testAccuracy": 0.45861703737327886,
+          "testDecided": 13218
+        },
+        {
+          "expiryBars": 3,
+          "trainValAccuracy": 0.4815267175572519,
+          "testAccuracy": 0.45733814030344,
+          "testDecided": 13314
+        }
+      ],
+      "perFold": [
+        {
+          "fold": 1,
+          "trainCount": 3345,
+          "bestExpiryBars": 2,
+          "testDecided": 3182,
+          "testWins": 1460
+        },
+        {
+          "fold": 2,
+          "trainCount": 6646,
+          "bestExpiryBars": 2,
+          "testDecided": 3323,
+          "testWins": 1463
+        },
+        {
+          "fold": 3,
+          "trainCount": 10107,
+          "bestExpiryBars": 2,
+          "testDecided": 3579,
+          "testWins": 1643
+        },
+        {
+          "fold": 4,
+          "trainCount": 13851,
+          "bestExpiryBars": 3,
+          "testDecided": 3129,
+          "testWins": 1451
+        }
+      ]
+    },
+    {
+      "patternName": "mean-reversion",
+      "setupType": null,
+      "totalOccurrences": 331,
+      "trainValCount": 683,
+      "testCount": 262,
+      "bestExpiryBars": 15,
+      "testAccuracy": 0.45038167938931295,
+      "testWinCount": 118,
+      "testDecidedCount": 262,
+      "baselineMean": 0.5,
+      "baselineStd": null,
+      "pValue": 0.12230130671770795,
+      "significant": false,
+      "wilsonLowerBound": 0.3912855368223445,
+      "passesWilsonGate": false,
+      "status": "ok",
+      "independentCount": 291,
+      "independentTestDecided": 237,
+      "testAccuracyDeduped": 0.45569620253164556,
+      "pValueDeduped": 0.1937887787706335,
+      "independentTestWins": 108,
+      "wilsonLowerBoundDeduped": 0.3934991917682378,
+      "passesWilsonGateDeduped": false,
+      "driftBaseline": 0.49735619291780164,
+      "requiredWinRate": 0.5555555555555556,
+      "passesBreakevenGate": false,
+      "significantDeduped": false,
+      "verdict": "no-evidence",
+      "verdictNote": "not distinguishable from baseline (deduplicated)",
+      "perSymbol": [
+        {
+          "symbolId": "USDJPY",
+          "totalOccurrences": 92,
+          "testCount": 78,
+          "testDecided": 78,
+          "testAccuracy": 0.4358974358974359
+        },
+        {
+          "symbolId": "GBPUSD",
+          "totalOccurrences": 87,
+          "testCount": 71,
+          "testDecided": 70,
+          "testAccuracy": 0.5142857142857142
+        },
+        {
+          "symbolId": "EURUSD",
+          "totalOccurrences": 76,
+          "testCount": 57,
+          "testDecided": 55,
+          "testAccuracy": 0.4727272727272727
+        },
+        {
+          "symbolId": "AUDUSD",
+          "totalOccurrences": 76,
+          "testCount": 60,
+          "testDecided": 60,
+          "testAccuracy": 0.5
+        }
+      ],
+      "perExpiry": [
+        {
+          "expiryBars": 5,
+          "trainValAccuracy": 0.5076923076923077,
+          "testAccuracy": 0.4061302681992337,
+          "testDecided": 261
+        },
+        {
+          "expiryBars": 10,
+          "trainValAccuracy": 0.42857142857142855,
+          "testAccuracy": 0.44015444015444016,
+          "testDecided": 259
+        },
+        {
+          "expiryBars": 15,
+          "trainValAccuracy": 0.47692307692307695,
+          "testAccuracy": 0.4790874524714829,
+          "testDecided": 263
+        },
+        {
+          "expiryBars": 20,
+          "trainValAccuracy": 0.49230769230769234,
+          "testAccuracy": 0.46387832699619774,
+          "testDecided": 263
+        }
+      ],
+      "perFold": [
+        {
+          "fold": 1,
+          "trainCount": 65,
+          "bestExpiryBars": 5,
+          "testDecided": 59,
+          "testWins": 22
+        },
+        {
+          "fold": 2,
+          "trainCount": 126,
+          "bestExpiryBars": 15,
+          "testDecided": 82,
+          "testWins": 41
+        },
+        {
+          "fold": 3,
+          "trainCount": 208,
+          "bestExpiryBars": 15,
+          "testDecided": 74,
+          "testWins": 32
+        },
+        {
+          "fold": 4,
+          "trainCount": 284,
+          "bestExpiryBars": 20,
+          "testDecided": 47,
+          "testWins": 23
+        }
+      ]
+    },
+    {
+      "patternName": "consolidation-breakout",
+      "setupType": null,
+      "totalOccurrences": 2336,
+      "trainValCount": 4471,
+      "testCount": 1853,
+      "bestExpiryBars": 2,
+      "testAccuracy": 0.4468429573664328,
+      "testWinCount": 828,
+      "testDecidedCount": 1853,
+      "baselineMean": 0.5,
+      "baselineStd": null,
+      "pValue": 0.000005182180426624674,
+      "significant": false,
+      "wilsonLowerBound": 0.42433903378309046,
+      "passesWilsonGate": false,
+      "status": "ok",
+      "independentCount": 1817,
+      "independentTestDecided": 1444,
+      "testAccuracyDeduped": 0.44321329639889195,
+      "pValueDeduped": 0.000017564005563756995,
+      "independentTestWins": 640,
+      "wilsonLowerBoundDeduped": 0.41777493610744004,
+      "passesWilsonGateDeduped": false,
+      "driftBaseline": 0.49974965661712234,
+      "requiredWinRate": 0.5555555555555556,
+      "passesBreakevenGate": false,
+      "significantDeduped": false,
+      "verdict": "rejected",
+      "verdictNote": "significant below baseline (deduplicated)",
+      "perSymbol": [
+        {
+          "symbolId": "USDJPY",
+          "totalOccurrences": 899,
+          "testCount": 765,
+          "testDecided": 713,
+          "testAccuracy": 0.4221598877980365
+        },
+        {
+          "symbolId": "GBPUSD",
+          "totalOccurrences": 523,
+          "testCount": 450,
+          "testDecided": 434,
+          "testAccuracy": 0.4861751152073733
+        },
+        {
+          "symbolId": "EURUSD",
+          "totalOccurrences": 479,
+          "testCount": 396,
+          "testDecided": 369,
+          "testAccuracy": 0.46070460704607047
+        },
+        {
+          "symbolId": "AUDUSD",
+          "totalOccurrences": 435,
+          "testCount": 359,
+          "testDecided": 337,
+          "testAccuracy": 0.4332344213649852
+        }
+      ],
+      "perExpiry": [
+        {
+          "expiryBars": 1,
+          "trainValAccuracy": 0.4604105571847507,
+          "testAccuracy": 0.4280973451327434,
+          "testDecided": 1808
+        },
+        {
+          "expiryBars": 2,
+          "trainValAccuracy": 0.48405797101449277,
+          "testAccuracy": 0.4468429573664328,
+          "testDecided": 1853
+        },
+        {
+          "expiryBars": 3,
+          "trainValAccuracy": 0.4702549575070821,
+          "testAccuracy": 0.44092373791621914,
+          "testDecided": 1862
+        },
+        {
+          "expiryBars": 5,
+          "trainValAccuracy": 0.48044692737430167,
+          "testAccuracy": 0.4405263157894737,
+          "testDecided": 1900
+        }
+      ],
+      "perFold": [
+        {
+          "fold": 1,
+          "trainCount": 366,
+          "bestExpiryBars": 2,
+          "testDecided": 441,
+          "testWins": 195
+        },
+        {
+          "fold": 2,
+          "trainCount": 826,
+          "bestExpiryBars": 2,
+          "testDecided": 525,
+          "testWins": 239
+        },
+        {
+          "fold": 3,
+          "trainCount": 1388,
+          "bestExpiryBars": 2,
+          "testDecided": 469,
+          "testWins": 214
+        },
+        {
+          "fold": 4,
+          "trainCount": 1891,
+          "bestExpiryBars": 2,
+          "testDecided": 418,
+          "testWins": 180
         }
       ]
     },
@@ -1054,16 +2962,16 @@
       "setupType": null,
       "totalOccurrences": 52,
       "trainValCount": 40,
-      "testCount": 6,
+      "testCount": 12,
       "bestExpiryBars": 1,
-      "testAccuracy": 0.5,
-      "testWinCount": 3,
-      "testDecidedCount": 6,
+      "testAccuracy": 0.4166666666666667,
+      "testWinCount": 5,
+      "testDecidedCount": 12,
       "baselineMean": null,
       "baselineStd": null,
       "pValue": null,
       "significant": null,
-      "wilsonLowerBound": 0.1876128068994087,
+      "wilsonLowerBound": 0.19325746190524654,
       "passesWilsonGate": false,
       "status": "insufficient-data",
       "independentCount": null,
@@ -1084,55 +2992,55 @@
           "symbolId": "AUDUSD",
           "totalOccurrences": 17,
           "testCount": 15,
-          "testDecided": 5,
-          "testAccuracy": 0.4
+          "testDecided": 13,
+          "testAccuracy": 0.5384615384615384
         },
         {
           "symbolId": "GBPUSD",
           "totalOccurrences": 12,
           "testCount": 8,
-          "testDecided": 3,
-          "testAccuracy": 0.3333333333333333
+          "testDecided": 8,
+          "testAccuracy": 0.25
         },
         {
           "symbolId": "USDJPY",
           "totalOccurrences": 12,
           "testCount": 11,
-          "testDecided": 5,
-          "testAccuracy": 0.8
+          "testDecided": 11,
+          "testAccuracy": 0.8181818181818182
         },
         {
           "symbolId": "EURUSD",
           "totalOccurrences": 11,
           "testCount": 9,
-          "testDecided": 5,
-          "testAccuracy": 0
+          "testDecided": 9,
+          "testAccuracy": 0.3333333333333333
         }
       ],
       "perExpiry": [
         {
           "expiryBars": 1,
-          "trainValAccuracy": 0.6666666666666666,
-          "testAccuracy": 0.3888888888888889,
-          "testDecided": 18
+          "trainValAccuracy": 0.4444444444444444,
+          "testAccuracy": 0.5121951219512195,
+          "testDecided": 41
         },
         {
           "expiryBars": 2,
-          "trainValAccuracy": 0.25,
-          "testAccuracy": 0.2857142857142857,
-          "testDecided": 21
+          "trainValAccuracy": 0.2222222222222222,
+          "testAccuracy": 0.4146341463414634,
+          "testDecided": 41
         },
         {
           "expiryBars": 3,
-          "trainValAccuracy": 0.2857142857142857,
-          "testAccuracy": 0.38095238095238093,
-          "testDecided": 21
+          "trainValAccuracy": 0.3333333333333333,
+          "testAccuracy": 0.36585365853658536,
+          "testDecided": 41
         },
         {
           "expiryBars": 5,
-          "trainValAccuracy": 0.42857142857142855,
-          "testAccuracy": 0.41935483870967744,
-          "testDecided": 31
+          "trainValAccuracy": 0.3333333333333333,
+          "testAccuracy": 0.46511627906976744,
+          "testDecided": 43
         }
       ],
       "perFold": [
@@ -1161,1916 +3069,8 @@
           "fold": 4,
           "trainCount": 40,
           "bestExpiryBars": 1,
-          "testDecided": 6,
-          "testWins": 3
-        }
-      ]
-    },
-    {
-      "patternName": "pin-bar",
-      "setupType": null,
-      "totalOccurrences": 419,
-      "trainValCount": 803,
-      "testCount": 213,
-      "bestExpiryBars": 3,
-      "testAccuracy": 0.49765258215962443,
-      "testWinCount": 106,
-      "testDecidedCount": 213,
-      "baselineMean": 0.5,
-      "baselineStd": null,
-      "pValue": 0.9999999999998961,
-      "significant": false,
-      "wilsonLowerBound": 0.43114386094634993,
-      "passesWilsonGate": false,
-      "status": "ok",
-      "independentCount": 374,
-      "independentTestDecided": 188,
-      "testAccuracyDeduped": null,
-      "pValueDeduped": null,
-      "independentTestWins": null,
-      "wilsonLowerBoundDeduped": null,
-      "passesWilsonGateDeduped": null,
-      "driftBaseline": null,
-      "requiredWinRate": null,
-      "passesBreakevenGate": null,
-      "significantDeduped": null,
-      "verdict": "no-evidence",
-      "verdictNote": "fewer independent observations than the significance threshold",
-      "perSymbol": [
-        {
-          "symbolId": "USDJPY",
-          "totalOccurrences": 123,
-          "testCount": 96,
-          "testDecided": 56,
-          "testAccuracy": 0.5
-        },
-        {
-          "symbolId": "AUDUSD",
-          "totalOccurrences": 110,
-          "testCount": 91,
-          "testDecided": 55,
-          "testAccuracy": 0.4727272727272727
-        },
-        {
-          "symbolId": "GBPUSD",
-          "totalOccurrences": 97,
-          "testCount": 83,
-          "testDecided": 55,
-          "testAccuracy": 0.5272727272727272
-        },
-        {
-          "symbolId": "EURUSD",
-          "totalOccurrences": 89,
-          "testCount": 74,
-          "testDecided": 47,
-          "testAccuracy": 0.48936170212765956
-        }
-      ],
-      "perExpiry": [
-        {
-          "expiryBars": 1,
-          "trainValAccuracy": 0.425531914893617,
-          "testAccuracy": 0.5133333333333333,
-          "testDecided": 150
-        },
-        {
-          "expiryBars": 2,
-          "trainValAccuracy": 0.4909090909090909,
-          "testAccuracy": 0.5025380710659898,
-          "testDecided": 197
-        },
-        {
-          "expiryBars": 3,
-          "trainValAccuracy": 0.5,
-          "testAccuracy": 0.49765258215962443,
-          "testDecided": 213
-        },
-        {
-          "expiryBars": 5,
-          "trainValAccuracy": 0.46153846153846156,
-          "testAccuracy": 0.4807692307692308,
-          "testDecided": 260
-        }
-      ],
-      "perFold": [
-        {
-          "fold": 1,
-          "trainCount": 75,
-          "bestExpiryBars": 3,
-          "testDecided": 49,
-          "testWins": 24
-        },
-        {
-          "fold": 2,
-          "trainCount": 153,
-          "bestExpiryBars": 3,
-          "testDecided": 50,
-          "testWins": 23
-        },
-        {
-          "fold": 3,
-          "trainCount": 240,
-          "bestExpiryBars": 3,
-          "testDecided": 65,
-          "testWins": 36
-        },
-        {
-          "fold": 4,
-          "trainCount": 335,
-          "bestExpiryBars": 3,
-          "testDecided": 49,
-          "testWins": 23
-        }
-      ]
-    },
-    {
-      "patternName": "inside-bar",
-      "setupType": null,
-      "totalOccurrences": 63997,
-      "trainValCount": 124451,
-      "testCount": 14669,
-      "bestExpiryBars": 1,
-      "testAccuracy": 0.5019428727247938,
-      "testWinCount": 7363,
-      "testDecidedCount": 14669,
-      "baselineMean": 0.5,
-      "baselineStd": null,
-      "pValue": 0.6438189214044415,
-      "significant": false,
-      "wilsonLowerBound": 0.49385204435604,
-      "passesWilsonGate": false,
-      "status": "ok",
-      "independentCount": 32655,
-      "independentTestDecided": 13680,
-      "testAccuracyDeduped": 0.4899122807017544,
-      "pValueDeduped": 0.01870969097385007,
-      "independentTestWins": 6702,
-      "wilsonLowerBoundDeduped": 0.4815391704839317,
-      "passesWilsonGateDeduped": false,
-      "driftBaseline": 0.4999326715912588,
-      "requiredWinRate": 0.5555555555555556,
-      "passesBreakevenGate": false,
-      "significantDeduped": false,
-      "verdict": "rejected",
-      "verdictNote": "significant below baseline (deduplicated)",
-      "perSymbol": [
-        {
-          "symbolId": "USDJPY",
-          "totalOccurrences": 16452,
-          "testCount": 13252,
-          "testDecided": 4491,
-          "testAccuracy": 0.4945446448452461
-        },
-        {
-          "symbolId": "EURUSD",
-          "totalOccurrences": 16437,
-          "testCount": 13348,
-          "testDecided": 3407,
-          "testAccuracy": 0.4936894628705606
-        },
-        {
-          "symbolId": "AUDUSD",
-          "totalOccurrences": 16043,
-          "testCount": 13225,
-          "testDecided": 2912,
-          "testAccuracy": 0.5147664835164835
-        },
-        {
-          "symbolId": "GBPUSD",
-          "totalOccurrences": 15065,
-          "testCount": 12226,
-          "testDecided": 3859,
-          "testAccuracy": 0.5081627364602228
-        }
-      ],
-      "perExpiry": [
-        {
-          "expiryBars": 1,
-          "trainValAccuracy": 0.4960995542347697,
-          "testAccuracy": 0.5019428727247938,
-          "testDecided": 14669
-        },
-        {
-          "expiryBars": 2,
-          "trainValAccuracy": 0.4920081371694275,
-          "testAccuracy": 0.48960037391913996,
-          "testDecided": 21395
-        },
-        {
-          "expiryBars": 3,
-          "trainValAccuracy": 0.4904056664520283,
-          "testAccuracy": 0.49123427672955977,
-          "testDecided": 25440
-        },
-        {
-          "expiryBars": 5,
-          "trainValAccuracy": 0.4917120667671265,
-          "testAccuracy": 0.4905129308917514,
-          "testDecided": 30199
-        }
-      ],
-      "perFold": [
-        {
-          "fold": 1,
-          "trainCount": 11946,
-          "bestExpiryBars": 1,
-          "testDecided": 4254,
-          "testWins": 2132
-        },
-        {
-          "fold": 2,
-          "trainCount": 24396,
-          "bestExpiryBars": 1,
-          "testDecided": 3433,
-          "testWins": 1678
-        },
-        {
-          "fold": 3,
-          "trainCount": 37209,
-          "bestExpiryBars": 1,
-          "testDecided": 3722,
-          "testWins": 1860
-        },
-        {
-          "fold": 4,
-          "trainCount": 50900,
-          "bestExpiryBars": 1,
-          "testDecided": 3260,
-          "testWins": 1693
-        }
-      ]
-    },
-    {
-      "patternName": "harmonic-pattern",
-      "setupType": null,
-      "totalOccurrences": 7612,
-      "trainValCount": 15882,
-      "testCount": 4866,
-      "bestExpiryBars": 30,
-      "testAccuracy": 0.5156185778873819,
-      "testWinCount": 2509,
-      "testDecidedCount": 4866,
-      "baselineMean": 0.5,
-      "baselineStd": null,
-      "pValue": 0.030402800020564495,
-      "significant": false,
-      "wilsonLowerBound": 0.5015698214609284,
-      "passesWilsonGate": true,
-      "status": "ok",
-      "independentCount": 693,
-      "independentTestDecided": 441,
-      "testAccuracyDeduped": 0.4875283446712018,
-      "pValueDeduped": 0.633988461956036,
-      "independentTestWins": 215,
-      "wilsonLowerBoundDeduped": 0.44118565445978725,
-      "passesWilsonGateDeduped": false,
-      "driftBaseline": 0.4997454764218613,
-      "requiredWinRate": 0.5555555555555556,
-      "passesBreakevenGate": false,
-      "significantDeduped": false,
-      "verdict": "no-evidence",
-      "verdictNote": "not distinguishable from baseline (deduplicated)",
-      "perSymbol": [
-        {
-          "symbolId": "USDJPY",
-          "totalOccurrences": 2165,
-          "testCount": 1584,
-          "testDecided": 1267,
-          "testAccuracy": 0.5224940805051302
-        },
-        {
-          "symbolId": "AUDUSD",
-          "totalOccurrences": 1969,
-          "testCount": 1553,
-          "testDecided": 1272,
-          "testAccuracy": 0.5526729559748428
-        },
-        {
-          "symbolId": "EURUSD",
-          "totalOccurrences": 1815,
-          "testCount": 1440,
-          "testDecided": 1187,
-          "testAccuracy": 0.514743049705139
-        },
-        {
-          "symbolId": "GBPUSD",
-          "totalOccurrences": 1663,
-          "testCount": 1386,
-          "testDecided": 1140,
-          "testAccuracy": 0.4675438596491228
-        }
-      ],
-      "perExpiry": [
-        {
-          "expiryBars": 10,
-          "trainValAccuracy": 0.4706319702602231,
-          "testAccuracy": 0.4889096427737567,
-          "testDecided": 4283
-        },
-        {
-          "expiryBars": 20,
-          "trainValAccuracy": 0.5063649222065064,
-          "testAccuracy": 0.506031746031746,
-          "testDecided": 4725
-        },
-        {
-          "expiryBars": 30,
-          "trainValAccuracy": 0.5219150370869858,
-          "testAccuracy": 0.5156185778873819,
-          "testDecided": 4866
-        }
-      ],
-      "perFold": [
-        {
-          "fold": 1,
-          "trainCount": 1649,
-          "bestExpiryBars": 30,
-          "testDecided": 1424,
-          "testWins": 689
-        },
-        {
-          "fold": 2,
-          "trainCount": 3287,
-          "bestExpiryBars": 30,
-          "testDecided": 1068,
-          "testWins": 593
-        },
-        {
-          "fold": 3,
-          "trainCount": 4724,
-          "bestExpiryBars": 30,
-          "testDecided": 1214,
-          "testWins": 678
-        },
-        {
-          "fold": 4,
-          "trainCount": 6222,
-          "bestExpiryBars": 30,
-          "testDecided": 1160,
-          "testWins": 549
-        }
-      ]
-    },
-    {
-      "patternName": "fvg-return",
-      "setupType": null,
-      "totalOccurrences": 22932,
-      "trainValCount": 45762,
-      "testCount": 6229,
-      "bestExpiryBars": 1,
-      "testAccuracy": 0.4841868678760636,
-      "testWinCount": 3016,
-      "testDecidedCount": 6229,
-      "baselineMean": 0.5,
-      "baselineStd": null,
-      "pValue": 0.013007165549093352,
-      "significant": false,
-      "wilsonLowerBound": 0.4717896405912165,
-      "passesWilsonGate": false,
-      "status": "ok",
-      "independentCount": 5725,
-      "independentTestDecided": 2150,
-      "testAccuracyDeduped": 0.4804651162790698,
-      "pValueDeduped": 0.07342545942850313,
-      "independentTestWins": 1033,
-      "wilsonLowerBoundDeduped": 0.4593996859596883,
-      "passesWilsonGateDeduped": false,
-      "driftBaseline": 0.4998191454840454,
-      "requiredWinRate": 0.5555555555555556,
-      "passesBreakevenGate": false,
-      "significantDeduped": false,
-      "verdict": "no-evidence",
-      "verdictNote": "not distinguishable from baseline (deduplicated)",
-      "perSymbol": [
-        {
-          "symbolId": "GBPUSD",
-          "totalOccurrences": 6008,
-          "testCount": 4827,
-          "testDecided": 1742,
-          "testAccuracy": 0.48679678530424797
-        },
-        {
-          "symbolId": "USDJPY",
-          "totalOccurrences": 5902,
-          "testCount": 4629,
-          "testDecided": 1819,
-          "testAccuracy": 0.4953271028037383
-        },
-        {
-          "symbolId": "EURUSD",
-          "totalOccurrences": 5735,
-          "testCount": 4598,
-          "testDecided": 1430,
-          "testAccuracy": 0.4825174825174825
-        },
-        {
-          "symbolId": "AUDUSD",
-          "totalOccurrences": 5287,
-          "testCount": 4253,
-          "testDecided": 1238,
-          "testAccuracy": 0.46607431340872374
-        }
-      ],
-      "perExpiry": [
-        {
-          "expiryBars": 1,
-          "trainValAccuracy": 0.5146299483648882,
-          "testAccuracy": 0.4841868678760636,
-          "testDecided": 6229
-        },
-        {
-          "expiryBars": 2,
-          "trainValAccuracy": 0.49743589743589745,
-          "testAccuracy": 0.48188405797101447,
-          "testDecided": 8556
-        },
-        {
-          "expiryBars": 3,
-          "trainValAccuracy": 0.49683544303797467,
-          "testAccuracy": 0.4804274016377072,
-          "testDecided": 10014
-        },
-        {
-          "expiryBars": 5,
-          "trainValAccuracy": 0.49608582197738477,
-          "testAccuracy": 0.4763711624698172,
-          "testDecided": 11596
-        },
-        {
-          "expiryBars": 10,
-          "trainValAccuracy": 0.4769068355766693,
-          "testAccuracy": 0.4659406684190762,
-          "testDecided": 13315
-        },
-        {
-          "expiryBars": 20,
-          "trainValAccuracy": 0.48943048992787863,
-          "testAccuracy": 0.4633024419941825,
-          "testDecided": 14783
-        },
-        {
-          "expiryBars": 30,
-          "trainValAccuracy": 0.49408641081342025,
-          "testAccuracy": 0.46175877107335805,
-          "testDecided": 15363
-        }
-      ],
-      "perFold": [
-        {
-          "fold": 1,
-          "trainCount": 4625,
-          "bestExpiryBars": 1,
-          "testDecided": 1820,
-          "testWins": 901
-        },
-        {
-          "fold": 2,
-          "trainCount": 9143,
-          "bestExpiryBars": 1,
-          "testDecided": 1450,
-          "testWins": 707
-        },
-        {
-          "fold": 3,
-          "trainCount": 13675,
-          "bestExpiryBars": 1,
-          "testDecided": 1522,
-          "testWins": 761
-        },
-        {
-          "fold": 4,
-          "trainCount": 18319,
-          "bestExpiryBars": 1,
-          "testDecided": 1437,
-          "testWins": 647
-        }
-      ]
-    },
-    {
-      "patternName": "order-block-continuation",
-      "setupType": null,
-      "totalOccurrences": 7761,
-      "trainValCount": 15759,
-      "testCount": 4871,
-      "bestExpiryBars": 30,
-      "testAccuracy": 0.4734140833504414,
-      "testWinCount": 2306,
-      "testDecidedCount": 4871,
-      "baselineMean": 0.5,
-      "baselineStd": null,
-      "pValue": 0.00021775770336975164,
-      "significant": false,
-      "wilsonLowerBound": 0.4594187948092575,
-      "passesWilsonGate": false,
-      "status": "ok",
-      "independentCount": 3164,
-      "independentTestDecided": 1878,
-      "testAccuracyDeduped": 0.47976570820021297,
-      "pValueDeduped": 0.0834838565958218,
-      "independentTestWins": 901,
-      "wilsonLowerBoundDeduped": 0.45723453048863855,
-      "passesWilsonGateDeduped": false,
-      "driftBaseline": 0.5,
-      "requiredWinRate": 0.5555555555555556,
-      "passesBreakevenGate": false,
-      "significantDeduped": false,
-      "verdict": "no-evidence",
-      "verdictNote": "not distinguishable from baseline (deduplicated)",
-      "perSymbol": [
-        {
-          "symbolId": "USDJPY",
-          "totalOccurrences": 2005,
-          "testCount": 1580,
-          "testDecided": 1338,
-          "testAccuracy": 0.44469357249626307
-        },
-        {
-          "symbolId": "GBPUSD",
-          "totalOccurrences": 1972,
-          "testCount": 1577,
-          "testDecided": 1343,
-          "testAccuracy": 0.5070737155621743
-        },
-        {
-          "symbolId": "EURUSD",
-          "totalOccurrences": 1960,
-          "testCount": 1535,
-          "testDecided": 1247,
-          "testAccuracy": 0.4867682437850842
-        },
-        {
-          "symbolId": "AUDUSD",
-          "totalOccurrences": 1824,
-          "testCount": 1467,
-          "testDecided": 1181,
-          "testAccuracy": 0.4995766299745978
-        }
-      ],
-      "perExpiry": [
-        {
-          "expiryBars": 5,
-          "trainValAccuracy": 0.5051107325383305,
-          "testAccuracy": 0.4717616580310881,
-          "testDecided": 3860
-        },
-        {
-          "expiryBars": 10,
-          "trainValAccuracy": 0.5093023255813953,
-          "testAccuracy": 0.4748920699840945,
-          "testDecided": 4401
-        },
-        {
-          "expiryBars": 20,
-          "trainValAccuracy": 0.5115942028985507,
-          "testAccuracy": 0.4698745630269381,
-          "testDecided": 4863
-        },
-        {
-          "expiryBars": 30,
-          "trainValAccuracy": 0.5075862068965518,
-          "testAccuracy": 0.48404775885691914,
-          "testDecided": 5109
-        }
-      ],
-      "perFold": [
-        {
-          "fold": 1,
-          "trainCount": 1602,
-          "bestExpiryBars": 20,
-          "testDecided": 1313,
-          "testWins": 624
-        },
-        {
-          "fold": 2,
-          "trainCount": 3197,
-          "bestExpiryBars": 10,
-          "testDecided": 1037,
-          "testWins": 472
-        },
-        {
-          "fold": 3,
-          "trainCount": 4685,
-          "bestExpiryBars": 30,
-          "testDecided": 1314,
-          "testWins": 629
-        },
-        {
-          "fold": 4,
-          "trainCount": 6275,
-          "bestExpiryBars": 30,
-          "testDecided": 1207,
-          "testWins": 581
-        }
-      ]
-    },
-    {
-      "patternName": "fvg-sweep-return",
-      "setupType": null,
-      "totalOccurrences": 1973,
-      "trainValCount": 3993,
-      "testCount": 644,
-      "bestExpiryBars": 3,
-      "testAccuracy": 0.4860248447204969,
-      "testWinCount": 313,
-      "testDecidedCount": 644,
-      "baselineMean": 0.5,
-      "baselineStd": null,
-      "pValue": 0.5029560522136707,
-      "significant": false,
-      "wilsonLowerBound": 0.44761992645122506,
-      "passesWilsonGate": false,
-      "status": "ok",
-      "independentCount": 1565,
-      "independentTestDecided": 654,
-      "testAccuracyDeduped": 0.4785932721712538,
-      "pValueDeduped": 0.291060183274959,
-      "independentTestWins": 313,
-      "wilsonLowerBoundDeduped": 0.44054413397597036,
-      "passesWilsonGateDeduped": false,
-      "driftBaseline": 0.4995885120032919,
-      "requiredWinRate": 0.5555555555555556,
-      "passesBreakevenGate": false,
-      "significantDeduped": false,
-      "verdict": "no-evidence",
-      "verdictNote": "not distinguishable from baseline (deduplicated)",
-      "perSymbol": [
-        {
-          "symbolId": "EURUSD",
-          "totalOccurrences": 534,
-          "testCount": 404,
-          "testDecided": 210,
-          "testAccuracy": 0.43333333333333335
-        },
-        {
-          "symbolId": "GBPUSD",
-          "totalOccurrences": 510,
-          "testCount": 412,
-          "testDecided": 231,
-          "testAccuracy": 0.46320346320346323
-        },
-        {
-          "symbolId": "AUDUSD",
-          "totalOccurrences": 479,
-          "testCount": 376,
-          "testDecided": 203,
-          "testAccuracy": 0.5123152709359606
-        },
-        {
-          "symbolId": "USDJPY",
-          "totalOccurrences": 450,
-          "testCount": 347,
-          "testDecided": 185,
-          "testAccuracy": 0.4810810810810811
-        }
-      ],
-      "perExpiry": [
-        {
-          "expiryBars": 1,
-          "trainValAccuracy": 0.4663677130044843,
-          "testAccuracy": 0.5103305785123967,
-          "testDecided": 484
-        },
-        {
-          "expiryBars": 2,
-          "trainValAccuracy": 0.4823943661971831,
-          "testAccuracy": 0.4662756598240469,
-          "testDecided": 682
-        },
-        {
-          "expiryBars": 3,
-          "trainValAccuracy": 0.5172413793103449,
-          "testAccuracy": 0.47165259348612787,
-          "testDecided": 829
-        },
-        {
-          "expiryBars": 5,
-          "trainValAccuracy": 0.48089171974522293,
-          "testAccuracy": 0.46632124352331605,
-          "testDecided": 965
-        },
-        {
-          "expiryBars": 10,
-          "trainValAccuracy": 0.44715447154471544,
-          "testAccuracy": 0.4672131147540984,
-          "testDecided": 1098
-        },
-        {
-          "expiryBars": 20,
-          "trainValAccuracy": 0.4689119170984456,
-          "testAccuracy": 0.4601990049751244,
-          "testDecided": 1206
-        }
-      ],
-      "perFold": [
-        {
-          "fold": 1,
-          "trainCount": 434,
-          "bestExpiryBars": 3,
-          "testDecided": 218,
-          "testWins": 103
-        },
-        {
-          "fold": 2,
-          "trainCount": 804,
-          "bestExpiryBars": 3,
-          "testDecided": 185,
-          "testWins": 90
-        },
-        {
-          "fold": 3,
-          "trainCount": 1166,
-          "bestExpiryBars": 1,
-          "testDecided": 125,
-          "testWins": 59
-        },
-        {
-          "fold": 4,
-          "trainCount": 1589,
-          "bestExpiryBars": 1,
-          "testDecided": 116,
-          "testWins": 61
-        }
-      ]
-    },
-    {
-      "patternName": "fvg-nested",
-      "setupType": null,
-      "totalOccurrences": 3419,
-      "trainValCount": 6781,
-      "testCount": 2136,
-      "bestExpiryBars": 20,
-      "testAccuracy": 0.48174157303370785,
-      "testWinCount": 1029,
-      "testDecidedCount": 2136,
-      "baselineMean": 0.5,
-      "baselineStd": null,
-      "pValue": 0.09567888551910124,
-      "significant": false,
-      "wilsonLowerBound": 0.460603124920141,
-      "passesWilsonGate": false,
-      "status": "ok",
-      "independentCount": 1779,
-      "independentTestDecided": 1077,
-      "testAccuracyDeduped": 0.47725162488393685,
-      "pValueDeduped": 0.14353436803624317,
-      "independentTestWins": 514,
-      "wilsonLowerBoundDeduped": 0.4475543981625783,
-      "passesWilsonGateDeduped": false,
-      "driftBaseline": 0.5000116386433997,
-      "requiredWinRate": 0.5555555555555556,
-      "passesBreakevenGate": false,
-      "significantDeduped": false,
-      "verdict": "no-evidence",
-      "verdictNote": "not distinguishable from baseline (deduplicated)",
-      "perSymbol": [
-        {
-          "symbolId": "EURUSD",
-          "totalOccurrences": 889,
-          "testCount": 697,
-          "testDecided": 556,
-          "testAccuracy": 0.512589928057554
-        },
-        {
-          "symbolId": "GBPUSD",
-          "totalOccurrences": 875,
-          "testCount": 701,
-          "testDecided": 578,
-          "testAccuracy": 0.4982698961937716
-        },
-        {
-          "symbolId": "USDJPY",
-          "totalOccurrences": 870,
-          "testCount": 734,
-          "testDecided": 597,
-          "testAccuracy": 0.4656616415410385
-        },
-        {
-          "symbolId": "AUDUSD",
-          "totalOccurrences": 785,
-          "testCount": 644,
-          "testDecided": 506,
-          "testAccuracy": 0.4901185770750988
-        }
-      ],
-      "perExpiry": [
-        {
-          "expiryBars": 5,
-          "trainValAccuracy": 0.48106904231625836,
-          "testAccuracy": 0.4763801935116676,
-          "testDecided": 1757
-        },
-        {
-          "expiryBars": 10,
-          "trainValAccuracy": 0.46551724137931033,
-          "testAccuracy": 0.48533872598584427,
-          "testDecided": 1978
-        },
-        {
-          "expiryBars": 20,
-          "trainValAccuracy": 0.47282608695652173,
-          "testAccuracy": 0.49128296826106393,
-          "testDecided": 2237
-        },
-        {
-          "expiryBars": 30,
-          "trainValAccuracy": 0.45694200351493847,
-          "testAccuracy": 0.49828030954428204,
-          "testDecided": 2326
-        }
-      ],
-      "perFold": [
-        {
-          "fold": 1,
-          "trainCount": 643,
-          "bestExpiryBars": 5,
-          "testDecided": 478,
-          "testWins": 212
-        },
-        {
-          "fold": 2,
-          "trainCount": 1339,
-          "bestExpiryBars": 30,
-          "testDecided": 572,
-          "testWins": 266
-        },
-        {
-          "fold": 3,
-          "trainCount": 2031,
-          "bestExpiryBars": 20,
-          "testDecided": 574,
-          "testWins": 287
-        },
-        {
-          "fold": 4,
-          "trainCount": 2768,
-          "bestExpiryBars": 20,
-          "testDecided": 512,
-          "testWins": 264
-        }
-      ]
-    },
-    {
-      "patternName": "marubozu-bearish",
-      "setupType": null,
-      "totalOccurrences": 440,
-      "trainValCount": 821,
-      "testCount": 164,
-      "bestExpiryBars": 1,
-      "testAccuracy": 0.47560975609756095,
-      "testWinCount": 78,
-      "testDecidedCount": 164,
-      "baselineMean": null,
-      "baselineStd": null,
-      "pValue": null,
-      "significant": null,
-      "wilsonLowerBound": 0.4006116856765146,
-      "passesWilsonGate": false,
-      "status": "insufficient-data",
-      "independentCount": null,
-      "independentTestDecided": null,
-      "testAccuracyDeduped": null,
-      "pValueDeduped": null,
-      "independentTestWins": null,
-      "wilsonLowerBoundDeduped": null,
-      "passesWilsonGateDeduped": null,
-      "driftBaseline": null,
-      "requiredWinRate": null,
-      "passesBreakevenGate": null,
-      "significantDeduped": null,
-      "verdict": null,
-      "verdictNote": null,
-      "perSymbol": [
-        {
-          "symbolId": "GBPUSD",
-          "totalOccurrences": 122,
-          "testCount": 103,
-          "testDecided": 47,
-          "testAccuracy": 0.46808510638297873
-        },
-        {
-          "symbolId": "EURUSD",
-          "totalOccurrences": 115,
-          "testCount": 99,
-          "testDecided": 48,
-          "testAccuracy": 0.5625
-        },
-        {
-          "symbolId": "AUDUSD",
-          "totalOccurrences": 104,
-          "testCount": 84,
-          "testDecided": 23,
-          "testAccuracy": 0.4782608695652174
-        },
-        {
-          "symbolId": "USDJPY",
-          "totalOccurrences": 99,
-          "testCount": 72,
-          "testDecided": 46,
-          "testAccuracy": 0.391304347826087
-        }
-      ],
-      "perExpiry": [
-        {
-          "expiryBars": 1,
-          "trainValAccuracy": 0.68,
-          "testAccuracy": 0.47560975609756095,
-          "testDecided": 164
-        },
-        {
-          "expiryBars": 2,
-          "trainValAccuracy": 0.6,
-          "testAccuracy": 0.4797979797979798,
-          "testDecided": 198
-        },
-        {
-          "expiryBars": 3,
-          "trainValAccuracy": 0.4915254237288136,
-          "testAccuracy": 0.47572815533980584,
-          "testDecided": 206
-        }
-      ],
-      "perFold": [
-        {
-          "fold": 1,
-          "trainCount": 82,
-          "bestExpiryBars": 1,
-          "testDecided": 35,
-          "testWins": 18
-        },
-        {
-          "fold": 2,
-          "trainCount": 151,
-          "bestExpiryBars": 1,
-          "testDecided": 52,
-          "testWins": 24
-        },
-        {
-          "fold": 3,
-          "trainCount": 246,
-          "bestExpiryBars": 1,
-          "testDecided": 37,
-          "testWins": 20
-        },
-        {
-          "fold": 4,
-          "trainCount": 342,
-          "bestExpiryBars": 1,
-          "testDecided": 40,
-          "testWins": 16
-        }
-      ]
-    },
-    {
-      "patternName": "order-block-breaker",
-      "setupType": null,
-      "totalOccurrences": 3137,
-      "trainValCount": 6377,
-      "testCount": 1820,
-      "bestExpiryBars": 5,
-      "testAccuracy": 0.47527472527472525,
-      "testWinCount": 865,
-      "testDecidedCount": 1820,
-      "baselineMean": 0.5,
-      "baselineStd": null,
-      "pValue": 0.036932213852698216,
-      "significant": false,
-      "wilsonLowerBound": 0.45240747112454305,
-      "passesWilsonGate": false,
-      "status": "ok",
-      "independentCount": 2009,
-      "independentTestDecided": 1100,
-      "testAccuracyDeduped": 0.47454545454545455,
-      "pValueDeduped": 0.0972100694787218,
-      "independentTestWins": 522,
-      "wilsonLowerBoundDeduped": 0.4451755069075987,
-      "passesWilsonGateDeduped": false,
-      "driftBaseline": 0.5002380165289256,
-      "requiredWinRate": 0.5555555555555556,
-      "passesBreakevenGate": false,
-      "significantDeduped": false,
-      "verdict": "no-evidence",
-      "verdictNote": "not distinguishable from baseline (deduplicated)",
-      "perSymbol": [
-        {
-          "symbolId": "GBPUSD",
-          "totalOccurrences": 806,
-          "testCount": 640,
-          "testDecided": 437,
-          "testAccuracy": 0.43478260869565216
-        },
-        {
-          "symbolId": "AUDUSD",
-          "totalOccurrences": 790,
-          "testCount": 630,
-          "testDecided": 358,
-          "testAccuracy": 0.4748603351955307
-        },
-        {
-          "symbolId": "EURUSD",
-          "totalOccurrences": 785,
-          "testCount": 619,
-          "testDecided": 369,
-          "testAccuracy": 0.5121951219512195
-        },
-        {
-          "symbolId": "USDJPY",
-          "totalOccurrences": 756,
-          "testCount": 576,
-          "testDecided": 379,
-          "testAccuracy": 0.49340369393139843
-        }
-      ],
-      "perExpiry": [
-        {
-          "expiryBars": 5,
-          "trainValAccuracy": 0.515686274509804,
-          "testAccuracy": 0.4769928710304601,
-          "testDecided": 1543
-        },
-        {
-          "expiryBars": 10,
-          "trainValAccuracy": 0.5009041591320073,
-          "testAccuracy": 0.4827195467422096,
-          "testDecided": 1765
-        },
-        {
-          "expiryBars": 20,
-          "trainValAccuracy": 0.4794520547945205,
-          "testAccuracy": 0.4952712792434047,
-          "testDecided": 2009
-        },
-        {
-          "expiryBars": 30,
-          "trainValAccuracy": 0.4827018121911038,
-          "testAccuracy": 0.48705656759348037,
-          "testDecided": 2086
-        }
-      ],
-      "perFold": [
-        {
-          "fold": 1,
-          "trainCount": 672,
-          "bestExpiryBars": 5,
-          "testDecided": 397,
-          "testWins": 199
-        },
-        {
-          "fold": 2,
-          "trainCount": 1259,
-          "bestExpiryBars": 30,
-          "testDecided": 540,
-          "testWins": 246
-        },
-        {
-          "fold": 3,
-          "trainCount": 1903,
-          "bestExpiryBars": 5,
-          "testDecided": 396,
-          "testWins": 188
-        },
-        {
-          "fold": 4,
-          "trainCount": 2543,
-          "bestExpiryBars": 20,
-          "testDecided": 487,
-          "testWins": 232
-        }
-      ]
-    },
-    {
-      "patternName": "fvg-inversion-retest",
-      "setupType": null,
-      "totalOccurrences": 14673,
-      "trainValCount": 29069,
-      "testCount": 4342,
-      "bestExpiryBars": 1,
-      "testAccuracy": 0.4820359281437126,
-      "testWinCount": 2093,
-      "testDecidedCount": 4342,
-      "baselineMean": 0.5,
-      "baselineStd": null,
-      "pValue": 0.018649059965052214,
-      "significant": false,
-      "wilsonLowerBound": 0.4671955682447867,
-      "passesWilsonGate": false,
-      "status": "ok",
-      "independentCount": 7289,
-      "independentTestDecided": 2136,
-      "testAccuracyDeduped": 0.46676029962546817,
-      "pValueDeduped": 0.0022745564357340305,
-      "independentTestWins": 997,
-      "wilsonLowerBoundDeduped": 0.4456814245451901,
-      "passesWilsonGateDeduped": false,
-      "driftBaseline": 0.5002209317005428,
-      "requiredWinRate": 0.5555555555555556,
-      "passesBreakevenGate": false,
-      "significantDeduped": false,
-      "verdict": "rejected",
-      "verdictNote": "significant below baseline (deduplicated)",
-      "perSymbol": [
-        {
-          "symbolId": "GBPUSD",
-          "totalOccurrences": 3767,
-          "testCount": 3010,
-          "testDecided": 1034,
-          "testAccuracy": 0.4874274661508704
-        },
-        {
-          "symbolId": "EURUSD",
-          "totalOccurrences": 3756,
-          "testCount": 2999,
-          "testDecided": 848,
-          "testAccuracy": 0.5011792452830188
-        },
-        {
-          "symbolId": "USDJPY",
-          "totalOccurrences": 3613,
-          "testCount": 2830,
-          "testDecided": 1014,
-          "testAccuracy": 0.4940828402366864
-        },
-        {
-          "symbolId": "AUDUSD",
-          "totalOccurrences": 3537,
-          "testCount": 2832,
-          "testDecided": 705,
-          "testAccuracy": 0.49929078014184397
-        }
-      ],
-      "perExpiry": [
-        {
-          "expiryBars": 1,
-          "trainValAccuracy": 0.49081364829396323,
-          "testAccuracy": 0.4948625381838378,
-          "testDecided": 3601
-        },
-        {
-          "expiryBars": 2,
-          "trainValAccuracy": 0.4715969989281886,
-          "testAccuracy": 0.4872093023255814,
-          "testDecided": 5160
-        },
-        {
-          "expiryBars": 3,
-          "trainValAccuracy": 0.4871046228710462,
-          "testAccuracy": 0.4818257261410788,
-          "testDecided": 6025
-        },
-        {
-          "expiryBars": 5,
-          "trainValAccuracy": 0.4975347377857463,
-          "testAccuracy": 0.4767719298245614,
-          "testDecided": 7125
-        },
-        {
-          "expiryBars": 10,
-          "trainValAccuracy": 0.4790468364831553,
-          "testAccuracy": 0.47363996637444455,
-          "testDecided": 8327
-        },
-        {
-          "expiryBars": 20,
-          "trainValAccuracy": 0.4789915966386555,
-          "testAccuracy": 0.4702457956015524,
-          "testDecided": 9276
-        }
-      ],
-      "perFold": [
-        {
-          "fold": 1,
-          "trainCount": 3002,
-          "bestExpiryBars": 5,
-          "testDecided": 1791,
-          "testWins": 841
-        },
-        {
-          "fold": 2,
-          "trainCount": 5738,
-          "bestExpiryBars": 1,
-          "testDecided": 874,
-          "testWins": 444
-        },
-        {
-          "fold": 3,
-          "trainCount": 8651,
-          "bestExpiryBars": 1,
-          "testDecided": 878,
-          "testWins": 428
-        },
-        {
-          "fold": 4,
-          "trainCount": 11678,
-          "bestExpiryBars": 1,
-          "testDecided": 799,
-          "testWins": 380
-        }
-      ]
-    },
-    {
-      "patternName": "mean-reversion",
-      "setupType": null,
-      "totalOccurrences": 332,
-      "trainValCount": 684,
-      "testCount": 218,
-      "bestExpiryBars": 15,
-      "testAccuracy": 0.45871559633027525,
-      "testWinCount": 100,
-      "testDecidedCount": 218,
-      "baselineMean": 0.5,
-      "baselineStd": null,
-      "pValue": 0.2495157452864125,
-      "significant": false,
-      "wilsonLowerBound": 0.3938545162592789,
-      "passesWilsonGate": false,
-      "status": "ok",
-      "independentCount": 292,
-      "independentTestDecided": 196,
-      "testAccuracyDeduped": null,
-      "pValueDeduped": null,
-      "independentTestWins": null,
-      "wilsonLowerBoundDeduped": null,
-      "passesWilsonGateDeduped": null,
-      "driftBaseline": null,
-      "requiredWinRate": null,
-      "passesBreakevenGate": null,
-      "significantDeduped": null,
-      "verdict": "no-evidence",
-      "verdictNote": "fewer independent observations than the significance threshold",
-      "perSymbol": [
-        {
-          "symbolId": "USDJPY",
-          "totalOccurrences": 92,
-          "testCount": 78,
-          "testDecided": 67,
-          "testAccuracy": 0.417910447761194
-        },
-        {
-          "symbolId": "GBPUSD",
-          "totalOccurrences": 87,
-          "testCount": 71,
-          "testDecided": 60,
-          "testAccuracy": 0.5166666666666667
-        },
-        {
-          "symbolId": "AUDUSD",
-          "totalOccurrences": 77,
-          "testCount": 61,
-          "testDecided": 43,
-          "testAccuracy": 0.4883720930232558
-        },
-        {
-          "symbolId": "EURUSD",
-          "totalOccurrences": 76,
-          "testCount": 57,
-          "testDecided": 48,
-          "testAccuracy": 0.4166666666666667
-        }
-      ],
-      "perExpiry": [
-        {
-          "expiryBars": 5,
-          "trainValAccuracy": 0.46938775510204084,
-          "testAccuracy": 0.38922155688622756,
-          "testDecided": 167
-        },
-        {
-          "expiryBars": 10,
-          "trainValAccuracy": 0.42592592592592593,
-          "testAccuracy": 0.4396135265700483,
-          "testDecided": 207
-        },
-        {
-          "expiryBars": 15,
-          "trainValAccuracy": 0.4909090909090909,
-          "testAccuracy": 0.45871559633027525,
-          "testDecided": 218
-        },
-        {
-          "expiryBars": 20,
-          "trainValAccuracy": 0.48214285714285715,
-          "testAccuracy": 0.4423963133640553,
-          "testDecided": 217
-        }
-      ],
-      "perFold": [
-        {
-          "fold": 1,
-          "trainCount": 65,
-          "bestExpiryBars": 15,
-          "testDecided": 54,
-          "testWins": 21
-        },
-        {
-          "fold": 2,
-          "trainCount": 126,
-          "bestExpiryBars": 15,
-          "testDecided": 63,
-          "testWins": 30
-        },
-        {
-          "fold": 3,
-          "trainCount": 208,
-          "bestExpiryBars": 15,
-          "testDecided": 65,
-          "testWins": 29
-        },
-        {
-          "fold": 4,
-          "trainCount": 285,
-          "bestExpiryBars": 15,
-          "testDecided": 36,
-          "testWins": 20
-        }
-      ]
-    },
-    {
-      "patternName": "impulse-breakout",
-      "setupType": null,
-      "totalOccurrences": 17112,
-      "trainValCount": 33949,
-      "testCount": 7510,
-      "bestExpiryBars": 2,
-      "testAccuracy": 0.4505992010652463,
-      "testWinCount": 3384,
-      "testDecidedCount": 7510,
-      "baselineMean": 0.5,
-      "baselineStd": null,
-      "pValue": 1.1534267677634947e-17,
-      "significant": false,
-      "wilsonLowerBound": 0.4393741090687224,
-      "passesWilsonGate": false,
-      "status": "ok",
-      "independentCount": 11052,
-      "independentTestDecided": 4695,
-      "testAccuracyDeduped": 0.45857294994675185,
-      "pValueDeduped": 1.4642173352289503e-8,
-      "independentTestWins": 2153,
-      "wilsonLowerBoundDeduped": 0.444359403760202,
-      "passesWilsonGateDeduped": false,
-      "driftBaseline": 0.49989568128693773,
-      "requiredWinRate": 0.5555555555555556,
-      "passesBreakevenGate": false,
-      "significantDeduped": false,
-      "verdict": "rejected",
-      "verdictNote": "significant below baseline (deduplicated)",
-      "perSymbol": [
-        {
-          "symbolId": "USDJPY",
-          "totalOccurrences": 4572,
-          "testCount": 3678,
-          "testDecided": 2080,
-          "testAccuracy": 0.4466346153846154
-        },
-        {
-          "symbolId": "GBPUSD",
-          "totalOccurrences": 4355,
-          "testCount": 3497,
-          "testDecided": 2026,
-          "testAccuracy": 0.4600197433366239
-        },
-        {
-          "symbolId": "EURUSD",
-          "totalOccurrences": 4179,
-          "testCount": 3368,
-          "testDecided": 1824,
-          "testAccuracy": 0.44298245614035087
-        },
-        {
-          "symbolId": "AUDUSD",
-          "totalOccurrences": 4006,
-          "testCount": 3224,
-          "testDecided": 1580,
-          "testAccuracy": 0.4525316455696203
-        }
-      ],
-      "perExpiry": [
-        {
-          "expiryBars": 1,
-          "trainValAccuracy": 0.48475909537856443,
-          "testAccuracy": 0.4516452313345582,
-          "testDecided": 5987
-        },
-        {
-          "expiryBars": 2,
-          "trainValAccuracy": 0.4875708678587004,
-          "testAccuracy": 0.4505992010652463,
-          "testDecided": 7510
-        },
-        {
-          "expiryBars": 3,
-          "trainValAccuracy": 0.48074584515606,
-          "testAccuracy": 0.44534897641565907,
-          "testDecided": 8353
-        }
-      ],
-      "perFold": [
-        {
-          "fold": 1,
-          "trainCount": 3345,
-          "bestExpiryBars": 2,
-          "testDecided": 2032,
-          "testWins": 930
-        },
-        {
-          "fold": 2,
-          "trainCount": 6646,
-          "bestExpiryBars": 2,
-          "testDecided": 1894,
-          "testWins": 811
-        },
-        {
-          "fold": 3,
-          "trainCount": 10107,
-          "bestExpiryBars": 2,
-          "testDecided": 1937,
-          "testWins": 869
-        },
-        {
-          "fold": 4,
-          "trainCount": 13851,
-          "bestExpiryBars": 2,
-          "testDecided": 1647,
-          "testWins": 774
-        }
-      ]
-    },
-    {
-      "patternName": "fvg-breaker-block",
-      "setupType": null,
-      "totalOccurrences": 3123,
-      "trainValCount": 6242,
-      "testCount": 1547,
-      "bestExpiryBars": 5,
-      "testAccuracy": 0.47058823529411764,
-      "testWinCount": 728,
-      "testDecidedCount": 1547,
-      "baselineMean": 0.5,
-      "baselineStd": null,
-      "pValue": 0.022094436601027053,
-      "significant": false,
-      "wilsonLowerBound": 0.4458188060861769,
-      "passesWilsonGate": false,
-      "status": "ok",
-      "independentCount": 2266,
-      "independentTestDecided": 1113,
-      "testAccuracyDeduped": 0.4555256064690027,
-      "pValueDeduped": 0.003290747906196178,
-      "independentTestWins": 507,
-      "wilsonLowerBoundDeduped": 0.42646994313544473,
-      "passesWilsonGateDeduped": false,
-      "driftBaseline": 0.4999551974581218,
-      "requiredWinRate": 0.5555555555555556,
-      "passesBreakevenGate": false,
-      "significantDeduped": false,
-      "verdict": "rejected",
-      "verdictNote": "significant below baseline (deduplicated)",
-      "perSymbol": [
-        {
-          "symbolId": "USDJPY",
-          "totalOccurrences": 829,
-          "testCount": 651,
-          "testDecided": 431,
-          "testAccuracy": 0.4408352668213457
-        },
-        {
-          "symbolId": "EURUSD",
-          "totalOccurrences": 800,
-          "testCount": 619,
-          "testDecided": 359,
-          "testAccuracy": 0.479108635097493
-        },
-        {
-          "symbolId": "GBPUSD",
-          "totalOccurrences": 761,
-          "testCount": 619,
-          "testDecided": 426,
-          "testAccuracy": 0.5
-        },
-        {
-          "symbolId": "AUDUSD",
-          "totalOccurrences": 733,
-          "testCount": 590,
-          "testDecided": 331,
-          "testAccuracy": 0.4622356495468278
-        }
-      ],
-      "perExpiry": [
-        {
-          "expiryBars": 5,
-          "trainValAccuracy": 0.5181236673773987,
-          "testAccuracy": 0.47058823529411764,
-          "testDecided": 1547
-        },
-        {
-          "expiryBars": 10,
-          "trainValAccuracy": 0.49335863377609107,
-          "testAccuracy": 0.4545961002785515,
-          "testDecided": 1795
-        },
-        {
-          "expiryBars": 20,
-          "trainValAccuracy": 0.5098743267504489,
-          "testAccuracy": 0.45662100456621,
-          "testDecided": 1971
-        },
-        {
-          "expiryBars": 30,
-          "trainValAccuracy": 0.5026269702276708,
-          "testAccuracy": 0.4635696821515892,
-          "testDecided": 2045
-        }
-      ],
-      "perFold": [
-        {
-          "fold": 1,
-          "trainCount": 644,
-          "bestExpiryBars": 5,
-          "testDecided": 390,
-          "testWins": 181
-        },
-        {
-          "fold": 2,
-          "trainCount": 1210,
-          "bestExpiryBars": 5,
-          "testDecided": 373,
-          "testWins": 179
-        },
-        {
-          "fold": 3,
-          "trainCount": 1865,
-          "bestExpiryBars": 5,
-          "testDecided": 413,
-          "testWins": 198
-        },
-        {
-          "fold": 4,
-          "trainCount": 2523,
-          "bestExpiryBars": 5,
-          "testDecided": 371,
-          "testWins": 170
-        }
-      ]
-    },
-    {
-      "patternName": "fvg-htf-mss",
-      "setupType": null,
-      "totalOccurrences": 456,
-      "trainValCount": 953,
-      "testCount": 220,
-      "bestExpiryBars": 1,
-      "testAccuracy": 0.44545454545454544,
-      "testWinCount": 98,
-      "testDecidedCount": 220,
-      "baselineMean": 0.5,
-      "baselineStd": null,
-      "pValue": 0.12078552644298583,
-      "significant": false,
-      "wilsonLowerBound": 0.3812726964449632,
-      "passesWilsonGate": false,
-      "status": "ok",
-      "independentCount": 424,
-      "independentTestDecided": 247,
-      "testAccuracyDeduped": 0.43724696356275305,
-      "pValueDeduped": 0.05606071440409534,
-      "independentTestWins": 108,
-      "wilsonLowerBoundDeduped": 0.37681318240240397,
-      "passesWilsonGateDeduped": false,
-      "driftBaseline": 0.4998278942451114,
-      "requiredWinRate": 0.5555555555555556,
-      "passesBreakevenGate": false,
-      "significantDeduped": false,
-      "verdict": "no-evidence",
-      "verdictNote": "not distinguishable from baseline (deduplicated)",
-      "perSymbol": [
-        {
-          "symbolId": "EURUSD",
-          "totalOccurrences": 136,
-          "testCount": 105,
-          "testDecided": 40,
-          "testAccuracy": 0.525
-        },
-        {
-          "symbolId": "GBPUSD",
-          "totalOccurrences": 115,
-          "testCount": 90,
-          "testDecided": 36,
-          "testAccuracy": 0.4444444444444444
-        },
-        {
-          "symbolId": "AUDUSD",
-          "totalOccurrences": 107,
-          "testCount": 93,
-          "testDecided": 34,
-          "testAccuracy": 0.5294117647058824
-        },
-        {
-          "symbolId": "USDJPY",
-          "totalOccurrences": 98,
-          "testCount": 69,
-          "testDecided": 24,
-          "testAccuracy": 0.2916666666666667
-        }
-      ],
-      "perExpiry": [
-        {
-          "expiryBars": 1,
-          "trainValAccuracy": 0.5531914893617021,
-          "testAccuracy": 0.4626865671641791,
-          "testDecided": 134
-        },
-        {
-          "expiryBars": 2,
-          "trainValAccuracy": 0.36231884057971014,
-          "testAccuracy": 0.3825136612021858,
-          "testDecided": 183
-        },
-        {
-          "expiryBars": 3,
-          "trainValAccuracy": 0.39705882352941174,
-          "testAccuracy": 0.4019138755980861,
-          "testDecided": 209
-        },
-        {
-          "expiryBars": 5,
-          "trainValAccuracy": 0.4594594594594595,
-          "testAccuracy": 0.43722943722943725,
-          "testDecided": 231
-        },
-        {
-          "expiryBars": 10,
-          "trainValAccuracy": 0.4268292682926829,
-          "testAccuracy": 0.4674329501915709,
-          "testDecided": 261
-        },
-        {
-          "expiryBars": 20,
-          "trainValAccuracy": 0.5340909090909091,
-          "testAccuracy": 0.4489795918367347,
-          "testDecided": 294
-        }
-      ],
-      "perFold": [
-        {
-          "fold": 1,
-          "trainCount": 99,
-          "bestExpiryBars": 1,
-          "testDecided": 40,
-          "testWins": 12
-        },
-        {
-          "fold": 2,
-          "trainCount": 188,
-          "bestExpiryBars": 20,
-          "testDecided": 84,
-          "testWins": 40
-        },
-        {
-          "fold": 3,
-          "trainCount": 290,
-          "bestExpiryBars": 1,
-          "testDecided": 31,
-          "testWins": 12
-        },
-        {
-          "fold": 4,
-          "trainCount": 376,
-          "bestExpiryBars": 20,
-          "testDecided": 65,
-          "testWins": 34
-        }
-      ]
-    },
-    {
-      "patternName": "bearish-engulfing",
-      "setupType": null,
-      "totalOccurrences": 63,
-      "trainValCount": 86,
-      "testCount": 14,
-      "bestExpiryBars": 1,
-      "testAccuracy": 0.42857142857142855,
-      "testWinCount": 6,
-      "testDecidedCount": 14,
-      "baselineMean": null,
-      "baselineStd": null,
-      "pValue": null,
-      "significant": null,
-      "wilsonLowerBound": 0.21380509930400526,
-      "passesWilsonGate": false,
-      "status": "insufficient-data",
-      "independentCount": null,
-      "independentTestDecided": null,
-      "testAccuracyDeduped": null,
-      "pValueDeduped": null,
-      "independentTestWins": null,
-      "wilsonLowerBoundDeduped": null,
-      "passesWilsonGateDeduped": null,
-      "driftBaseline": null,
-      "requiredWinRate": null,
-      "passesBreakevenGate": null,
-      "significantDeduped": null,
-      "verdict": null,
-      "verdictNote": null,
-      "perSymbol": [
-        {
-          "symbolId": "GBPUSD",
-          "totalOccurrences": 19,
-          "testCount": 15,
-          "testDecided": 8,
-          "testAccuracy": 0.5
-        },
-        {
-          "symbolId": "EURUSD",
-          "totalOccurrences": 16,
-          "testCount": 13,
-          "testDecided": 7,
-          "testAccuracy": 0.2857142857142857
-        },
-        {
-          "symbolId": "AUDUSD",
-          "totalOccurrences": 15,
-          "testCount": 12,
-          "testDecided": 3,
-          "testAccuracy": 0.6666666666666666
-        },
-        {
-          "symbolId": "USDJPY",
-          "totalOccurrences": 13,
-          "testCount": 10,
-          "testDecided": 4,
-          "testAccuracy": 0.5
-        }
-      ],
-      "perExpiry": [
-        {
-          "expiryBars": 1,
-          "trainValAccuracy": 0.8,
-          "testAccuracy": 0.45454545454545453,
-          "testDecided": 22
-        },
-        {
-          "expiryBars": 2,
-          "trainValAccuracy": 0.875,
-          "testAccuracy": 0.35714285714285715,
-          "testDecided": 28
-        },
-        {
-          "expiryBars": 3,
-          "trainValAccuracy": 0.875,
-          "testAccuracy": 0.25,
-          "testDecided": 36
-        },
-        {
-          "expiryBars": 5,
-          "trainValAccuracy": 0.7272727272727273,
-          "testAccuracy": 0.39473684210526316,
-          "testDecided": 38
-        }
-      ],
-      "perFold": [
-        {
-          "fold": 1,
-          "trainCount": 13,
-          "bestExpiryBars": null,
-          "testDecided": 0,
-          "testWins": 0
-        },
-        {
-          "fold": 2,
-          "trainCount": 21,
-          "bestExpiryBars": null,
-          "testDecided": 0,
-          "testWins": 0
-        },
-        {
-          "fold": 3,
-          "trainCount": 34,
-          "bestExpiryBars": 1,
-          "testDecided": 10,
-          "testWins": 4
-        },
-        {
-          "fold": 4,
-          "trainCount": 52,
-          "bestExpiryBars": 1,
-          "testDecided": 4,
-          "testWins": 2
-        }
-      ]
-    },
-    {
-      "patternName": "consolidation-breakout",
-      "setupType": null,
-      "totalOccurrences": 2336,
-      "trainValCount": 4471,
-      "testCount": 918,
-      "bestExpiryBars": 2,
-      "testAccuracy": 0.43028322440087147,
-      "testWinCount": 395,
-      "testDecidedCount": 918,
-      "baselineMean": 0.5,
-      "baselineStd": null,
-      "pValue": 0.000026931423264267372,
-      "significant": false,
-      "wilsonLowerBound": 0.3986103850846077,
-      "passesWilsonGate": false,
-      "status": "ok",
-      "independentCount": 1817,
-      "independentTestDecided": 765,
-      "testAccuracyDeduped": 0.40784313725490196,
-      "pValueDeduped": 3.8657318379531455e-7,
-      "independentTestWins": 312,
-      "wilsonLowerBoundDeduped": 0.3735627342281378,
-      "passesWilsonGateDeduped": false,
-      "driftBaseline": 0.49850570293476865,
-      "requiredWinRate": 0.5555555555555556,
-      "passesBreakevenGate": false,
-      "significantDeduped": false,
-      "verdict": "rejected",
-      "verdictNote": "significant below baseline (deduplicated)",
-      "perSymbol": [
-        {
-          "symbolId": "USDJPY",
-          "totalOccurrences": 899,
-          "testCount": 765,
-          "testDecided": 383,
-          "testAccuracy": 0.412532637075718
-        },
-        {
-          "symbolId": "GBPUSD",
-          "totalOccurrences": 523,
-          "testCount": 450,
-          "testDecided": 217,
-          "testAccuracy": 0.45161290322580644
-        },
-        {
-          "symbolId": "EURUSD",
-          "totalOccurrences": 479,
-          "testCount": 396,
-          "testDecided": 166,
-          "testAccuracy": 0.45180722891566266
-        },
-        {
-          "symbolId": "AUDUSD",
-          "totalOccurrences": 435,
-          "testCount": 359,
-          "testDecided": 152,
-          "testAccuracy": 0.42105263157894735
-        }
-      ],
-      "perExpiry": [
-        {
-          "expiryBars": 1,
-          "trainValAccuracy": 0.46111111111111114,
-          "testAccuracy": 0.4337837837837838,
-          "testDecided": 740
-        },
-        {
-          "expiryBars": 2,
-          "trainValAccuracy": 0.4954545454545455,
-          "testAccuracy": 0.43028322440087147,
-          "testDecided": 918
-        },
-        {
-          "expiryBars": 3,
-          "trainValAccuracy": 0.45934959349593496,
-          "testAccuracy": 0.41086749285033364,
-          "testDecided": 1049
-        },
-        {
-          "expiryBars": 5,
-          "trainValAccuracy": 0.4671814671814672,
-          "testAccuracy": 0.42546063651591287,
-          "testDecided": 1194
-        }
-      ],
-      "perFold": [
-        {
-          "fold": 1,
-          "trainCount": 366,
-          "bestExpiryBars": 2,
-          "testDecided": 247,
-          "testWins": 111
-        },
-        {
-          "fold": 2,
-          "trainCount": 826,
-          "bestExpiryBars": 2,
-          "testDecided": 249,
-          "testWins": 111
-        },
-        {
-          "fold": 3,
-          "trainCount": 1388,
-          "bestExpiryBars": 2,
-          "testDecided": 241,
-          "testWins": 97
-        },
-        {
-          "fold": 4,
-          "trainCount": 1891,
-          "bestExpiryBars": 2,
-          "testDecided": 181,
-          "testWins": 76
+          "testDecided": 12,
+          "testWins": 5
         }
       ]
     },
@@ -3137,27 +3137,27 @@
       "perExpiry": [
         {
           "expiryBars": 5,
-          "trainValAccuracy": 0.5,
-          "testAccuracy": 0.4444444444444444,
-          "testDecided": 9
+          "trainValAccuracy": 0.3333333333333333,
+          "testAccuracy": 0.5,
+          "testDecided": 10
         },
         {
           "expiryBars": 10,
           "trainValAccuracy": 0.3333333333333333,
-          "testAccuracy": 0.6666666666666666,
-          "testDecided": 6
+          "testAccuracy": 0.5,
+          "testDecided": 10
         },
         {
           "expiryBars": 20,
           "trainValAccuracy": 0.3333333333333333,
-          "testAccuracy": 0.5,
-          "testDecided": 8
+          "testAccuracy": 0.6,
+          "testDecided": 10
         },
         {
           "expiryBars": 30,
           "trainValAccuracy": 0,
-          "testAccuracy": 0.3333333333333333,
-          "testDecided": 9
+          "testAccuracy": 0.4,
+          "testDecided": 10
         }
       ],
       "perFold": []
@@ -3219,20 +3219,20 @@
         {
           "expiryBars": 1,
           "trainValAccuracy": 1,
-          "testAccuracy": 0,
-          "testDecided": 0
+          "testAccuracy": 0.5,
+          "testDecided": 2
         },
         {
           "expiryBars": 2,
           "trainValAccuracy": 1,
-          "testAccuracy": 1,
-          "testDecided": 1
+          "testAccuracy": 0.5,
+          "testDecided": 2
         },
         {
           "expiryBars": 3,
           "trainValAccuracy": 1,
-          "testAccuracy": 1,
-          "testDecided": 1
+          "testAccuracy": 0.5,
+          "testDecided": 2
         },
         {
           "expiryBars": 5,
@@ -3306,27 +3306,27 @@
       "perExpiry": [
         {
           "expiryBars": 2,
-          "trainValAccuracy": 1,
-          "testAccuracy": 0.6666666666666666,
-          "testDecided": 6
+          "trainValAccuracy": 0.75,
+          "testAccuracy": 0.8,
+          "testDecided": 15
         },
         {
           "expiryBars": 3,
-          "trainValAccuracy": 1,
-          "testAccuracy": 0.875,
-          "testDecided": 8
+          "trainValAccuracy": 0.75,
+          "testAccuracy": 0.5555555555555556,
+          "testDecided": 18
         },
         {
           "expiryBars": 5,
-          "trainValAccuracy": 0.6666666666666666,
-          "testAccuracy": 0.75,
-          "testDecided": 12
+          "trainValAccuracy": 0.75,
+          "testAccuracy": 0.6111111111111112,
+          "testDecided": 18
         },
         {
           "expiryBars": 10,
-          "trainValAccuracy": 1,
-          "testAccuracy": 0.5454545454545454,
-          "testDecided": 11
+          "trainValAccuracy": 0.75,
+          "testAccuracy": 0.3888888888888889,
+          "testDecided": 18
         }
       ],
       "perFold": []
@@ -3456,20 +3456,20 @@
         {
           "expiryBars": 3,
           "trainValAccuracy": 0,
-          "testAccuracy": 0.75,
-          "testDecided": 4
+          "testAccuracy": 0.6,
+          "testDecided": 5
         },
         {
           "expiryBars": 5,
           "trainValAccuracy": 0,
-          "testAccuracy": 0.75,
-          "testDecided": 4
+          "testAccuracy": 0.6,
+          "testDecided": 5
         },
         {
           "expiryBars": 10,
           "trainValAccuracy": 0,
-          "testAccuracy": 0.6666666666666666,
-          "testDecided": 3
+          "testAccuracy": 0.75,
+          "testDecided": 4
         }
       ],
       "perFold": []
@@ -3538,20 +3538,20 @@
         {
           "expiryBars": 1,
           "trainValAccuracy": 0,
-          "testAccuracy": 0.42857142857142855,
-          "testDecided": 7
+          "testAccuracy": 0.6086956521739131,
+          "testDecided": 23
         },
         {
           "expiryBars": 2,
           "trainValAccuracy": 0,
-          "testAccuracy": 0.4444444444444444,
-          "testDecided": 9
+          "testAccuracy": 0.5416666666666666,
+          "testDecided": 24
         },
         {
           "expiryBars": 3,
           "trainValAccuracy": 0,
-          "testAccuracy": 0.375,
-          "testDecided": 16
+          "testAccuracy": 0.5,
+          "testDecided": 24
         }
       ],
       "perFold": []
@@ -3606,26 +3606,26 @@
         {
           "expiryBars": 1,
           "trainValAccuracy": 0,
-          "testAccuracy": 1,
-          "testDecided": 1
+          "testAccuracy": 0.5,
+          "testDecided": 6
         },
         {
           "expiryBars": 2,
           "trainValAccuracy": 0,
-          "testAccuracy": 1,
-          "testDecided": 1
+          "testAccuracy": 0.8,
+          "testDecided": 5
         },
         {
           "expiryBars": 3,
           "trainValAccuracy": 0,
-          "testAccuracy": 1,
-          "testDecided": 1
+          "testAccuracy": 0.6,
+          "testDecided": 5
         },
         {
           "expiryBars": 5,
           "trainValAccuracy": 0,
-          "testAccuracy": 0.6666666666666666,
-          "testDecided": 3
+          "testAccuracy": 0.5,
+          "testDecided": 8
         }
       ],
       "perFold": []
@@ -3680,26 +3680,26 @@
         {
           "expiryBars": 1,
           "trainValAccuracy": 0,
-          "testAccuracy": 1,
-          "testDecided": 1
+          "testAccuracy": 0.5,
+          "testDecided": 6
         },
         {
           "expiryBars": 2,
           "trainValAccuracy": 0,
-          "testAccuracy": 1,
-          "testDecided": 1
+          "testAccuracy": 0.8,
+          "testDecided": 5
         },
         {
           "expiryBars": 3,
           "trainValAccuracy": 0,
-          "testAccuracy": 1,
-          "testDecided": 1
+          "testAccuracy": 0.6,
+          "testDecided": 5
         },
         {
           "expiryBars": 5,
           "trainValAccuracy": 0,
-          "testAccuracy": 0.6666666666666666,
-          "testDecided": 3
+          "testAccuracy": 0.5,
+          "testDecided": 8
         }
       ],
       "perFold": []
@@ -3767,27 +3767,27 @@
       "perExpiry": [
         {
           "expiryBars": 1,
-          "trainValAccuracy": 0,
-          "testAccuracy": 0,
-          "testDecided": 2
+          "trainValAccuracy": 1,
+          "testAccuracy": 0.2,
+          "testDecided": 5
         },
         {
           "expiryBars": 2,
           "trainValAccuracy": 0,
-          "testAccuracy": 0.3333333333333333,
-          "testDecided": 3
+          "testAccuracy": 0.4,
+          "testDecided": 5
         },
         {
           "expiryBars": 3,
           "trainValAccuracy": 0,
-          "testAccuracy": 0.3333333333333333,
-          "testDecided": 3
+          "testAccuracy": 0.4,
+          "testDecided": 5
         },
         {
           "expiryBars": 5,
           "trainValAccuracy": 0,
-          "testAccuracy": 0,
-          "testDecided": 2
+          "testAccuracy": 0.25,
+          "testDecided": 4
         }
       ],
       "perFold": []
@@ -3857,19 +3857,19 @@
           "expiryBars": 1,
           "trainValAccuracy": 0,
           "testAccuracy": 1,
-          "testDecided": 2
+          "testDecided": 4
         },
         {
           "expiryBars": 2,
           "trainValAccuracy": 0,
           "testAccuracy": 1,
-          "testDecided": 3
+          "testDecided": 4
         },
         {
           "expiryBars": 3,
           "trainValAccuracy": 0,
-          "testAccuracy": 0.6666666666666666,
-          "testDecided": 3
+          "testAccuracy": 0.75,
+          "testDecided": 4
         }
       ],
       "perFold": []
@@ -3992,26 +3992,26 @@
         {
           "expiryBars": 1,
           "trainValAccuracy": 0,
-          "testAccuracy": 0,
-          "testDecided": 0
+          "testAccuracy": 0.5,
+          "testDecided": 6
         },
         {
           "expiryBars": 2,
           "trainValAccuracy": 0,
-          "testAccuracy": 0.75,
-          "testDecided": 4
+          "testAccuracy": 0.6666666666666666,
+          "testDecided": 6
         },
         {
           "expiryBars": 3,
           "trainValAccuracy": 0,
-          "testAccuracy": 1,
-          "testDecided": 2
+          "testAccuracy": 0.5,
+          "testDecided": 6
         },
         {
           "expiryBars": 5,
           "trainValAccuracy": 0,
-          "testAccuracy": 1,
-          "testDecided": 2
+          "testAccuracy": 0.8333333333333334,
+          "testDecided": 6
         }
       ],
       "perFold": []
@@ -4066,26 +4066,26 @@
         {
           "expiryBars": 1,
           "trainValAccuracy": 0,
-          "testAccuracy": 0,
-          "testDecided": 0
+          "testAccuracy": 0.5,
+          "testDecided": 6
         },
         {
           "expiryBars": 2,
           "trainValAccuracy": 0,
-          "testAccuracy": 0.75,
-          "testDecided": 4
+          "testAccuracy": 0.6666666666666666,
+          "testDecided": 6
         },
         {
           "expiryBars": 3,
           "trainValAccuracy": 0,
-          "testAccuracy": 1,
-          "testDecided": 2
+          "testAccuracy": 0.5,
+          "testDecided": 6
         },
         {
           "expiryBars": 5,
           "trainValAccuracy": 0,
-          "testAccuracy": 1,
-          "testDecided": 2
+          "testAccuracy": 0.8333333333333334,
+          "testDecided": 6
         }
       ],
       "perFold": []
@@ -4134,13 +4134,13 @@
           "expiryBars": 3,
           "trainValAccuracy": 0,
           "testAccuracy": 0,
-          "testDecided": 0
+          "testDecided": 1
         },
         {
           "expiryBars": 5,
           "trainValAccuracy": 0,
           "testAccuracy": 0,
-          "testDecided": 0
+          "testDecided": 1
         },
         {
           "expiryBars": 10,
@@ -4194,8 +4194,8 @@
         {
           "expiryBars": 10,
           "trainValAccuracy": 0,
-          "testAccuracy": 0,
-          "testDecided": 0
+          "testAccuracy": 1,
+          "testDecided": 1
         },
         {
           "expiryBars": 20,
@@ -4207,7 +4207,7 @@
           "expiryBars": 30,
           "trainValAccuracy": 0,
           "testAccuracy": 0,
-          "testDecided": 0
+          "testDecided": 1
         }
       ],
       "perFold": []
